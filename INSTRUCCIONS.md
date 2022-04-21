@@ -22,5 +22,5 @@ No repositorio hai un arquivo [README.md](README.md) no cal indicaredes a modo d
 
 É fundamental que leades o seguinte:
 
-*  Nesta <a href="https://gitlab.iessanclemente.net/documentacion/doc/-/wikis/home" target="_blank">Wiki</a> hay indicacións xerais sobre documentación do proxecto e o uso da plataforma gitlab.
+*  Nesta [Wiki](https://gitlab.com/iesleliadoura/docu/documentacion/-/wikis/home) hay indicacións xerais sobre a documentación do proxecto e o uso da plataforma gitlab. Tamén podes ver a documentación de axuda [Ayuda PFC](https://gitlab.com/iesleliadoura/asir2/ayuda-pfc)
 
