@@ -6,8 +6,7 @@
 
 * Requirimentos de hardware, servidores na nube, etc.
 * Software necesario (S.O. válidos, software externo co que interaciona a nosa aplicación, etc.).
-* Configuración inicial seguridade: devasa, control usuarios, rede.
-* Carga inicial de datos na base de datos. Migración de datos xa existentes noutros formatos.
+* Configuración inicial seguridade:  control usuarios, rede.
 * Usuarios do sistema. Usuarios da aplicación.
 * Diagrama final de despregue (se hai variacións con respecto ó realizado na anterior fase).
 

@@ -2,6 +2,11 @@
 
 ### `doc/img/`
 
-Situa en esta carpeta todas las imágenes a las que haga referencia la documentación.
+En esta carpeta pon todas las imágenes a las que hagas referencia en
+tu proyecto: figuras, diagramas, gráficos etc.
 
-**IMPORTANTE**: Procura utilizar `PNG` como formato de imagen y que éstas no ocupen demasiado espacio (menos de `Mb` a poder ser).
+Lo puedes generar con cualquier software, y dejas aquí la
+imagen. Luego la puedes enlazar a tu documento, pero tendrías en un
+lugar todos los diagramas, figuras e imágenes.
+
+**IMPORTANTE**: Se recomienda utilizar el formato `PNG` y que no  ocupen más de  `1 MB` 

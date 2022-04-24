@@ -3,19 +3,19 @@
 > *TODO*: Este documento será la "*página de aterrizaje*" de tu proyecto. Será lo primero que vean los que se interesen por él. Cuida su redacción con todo tu mimo. Elimina posteriormente todas las líneas "*TODO*" cuando creas finalizada su redacción.
 > Puedes acompañar a la redacción de este fichero con imágenes o gifs, pero no abuses de ellos.
 
-## Descripción
+## Información básica de tu proyecto
 
-> *TODO*: Realiza una breve descripción del proyecto. No menos de 100 palabras y no más de 300. Resalta lo fundamental **con tus propias palabras**. Utiliza un lenguaje correcto, **pero natural**, que lo entienda todo el mundo, incluso y en especial, las personas que no tengan un conocimiento técnico avanzado. Puede ser un extracto o resumen de apartados que ya contemples en otros ficheros.
+> *TODO*: Título: Entre 1 y 5 palabras. Que sea fácil saber cual es tu proyecto.
+> *TODO*: Subtítulo: No menos de 7 y no más de 30. Una explicación breve sobre el alcance de tu proyecto.
+> *TODO*: Descripción del proyecto. No menos de 100 palabras y no más de 300. Donde está un resumen ejecutivo de tu proyecto. Una personal suele leer a una media de 150 ppm (palabras por minuto). Para leerlo en un minuto, te llegan 150 palabras. Resalta lo fundamental **con tus propias palabras**. Utiliza un lenguaje correcto, **pero natural**, que lo entienda todo el mundo, incluso y en especial, las personas que no tengan un conocimiento técnico avanzado. Puede ser un extracto o resumen de apartados que ya contemples en otros ficheros.
 
 ## Instalación / Puesta en marcha
 
-> *TODO*: En este apartado describe con toda precisión y a poder ser con la mayor simplicidad/facilidad posible, cómo poner en marcha tu aplicación para probarla (en un ambiente local). Se valorará muy positivamente que este proceso sea lo más fácil posible, con una simple instrucción (p. e. un script de instalación).
-> Si tu proyecto es documental, realiza una especificación de cómo va a ser este proceso. En otras palabras, realiza este apartado independientemente que no haya implementación.
+> *TODO*: En este apartado describe como poner en marcha tu sistem, cuales son los requisitos y como se podría realizar la instalación y puesta en marcha. Lo ideal es que sea fácilmente reproducible, por ejemplo con una simple instrucción (p. e. un script de instalación).
 
 ## Uso
 
-> *TODO*: Es este apartado describe brevemente cómo se usará el software que proyectas. Si tiene una interfaz de terminal, describe aquí su sintaxis. Si tiene una interfaz gráfica de usuario, describe aquí **sólo el uso** (a modo de sumario) **de los aspectos más relevantes de su funcionamiento** (máxima brevedad, como si fuese un anuncio reclamo o comercial).
-> Si tu proyecto es documental, realiza una especificación de cómo planteas estas interfaces, con ejemplos incluso o esquemas de diseño. En otras palabras, realiza este apartado independientemente que no haya implementación.
+> *TODO*: Es este apartado describe brevemente cómo se usará el sistema que proyectas. 
 
 ## Sobre el autor
 
@@ -27,9 +27,9 @@
 > Si tu proyecto es documental, recomendamos los términos de *GNU Free Documentation License Version 1.3*, crea igualmente el fichero `LICENSE`. Será especialmente valorado en este caso, la claridad de la especificación para que el proyecto pueda ser ejecutado partiendo de lo proyectado.
 
 
-## Índice
+## Índice de la documentación del proyecto
 
-> *TODO*: Simplemente indexa ordenadamente todo tu proyecto.
+> *TODO*: Aquí simplemente hay un enlace a cada una de las partes de la documentación del proyecto
 
 1. Anteproyecto
     * 1.1. [Idea](doc/templates/1_idea.md)

@@ -1,16 +1,18 @@
 # FASE DE DESEÑO
 
-## Modelo conceptual do dominio da aplicación e/ou Diagrama de clases [usando UML, ConML, ou linguaxe semellante].
+## Arquitectura
 
-## Casos de uso [descritos en fichas e/ou mediante esquemas; deben incluír os actores (tipos de usuarios) implicados en cada caso de uso].
+Modelo da arquitectura do teu sistema
+Compoñentes que participan no sistema completo.
 
-## Deseño de interface de usuarios [mockups ou diagramas...].
 
-## Diseño de interfaxes software e hardware (se aplica)
+## Casos de uso 
 
-## Diagrama de Base de Datos.
+Usuarios, roles ou tipo de actores que participan no sistema
 
-## Diagrama de compoñentes software que constitúen o produto e de despregue.
+## Interfaces de Usuario
+
+Se tes algún tipo de interfaz de usuario, sexa de tipo GUI ou tipo CLI
 
 ## Diagrama de despregamento
 

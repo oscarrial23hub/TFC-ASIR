@@ -1,4 +1,4 @@
-# REQUIRIMENTOS DO SISTEMA
+# REQUERIMENTOS DO SISTEMA
 Este documento describe os requirimentos para \[nome do proxecto\] especificando que funcionalidade ofrecerá e de que xeito.
 
 ## Descrición Xeral
@@ -35,17 +35,11 @@ Analizar as opcións hardware existentes e xustificar a idoneidade dos compoñen
 ### Software
 Analizar as opcións software existentes e xustificar a idoneidade dos compoñentes seleccionados.
 
-## Interfaces externos
-En caso dun proxecto orientado ao desenvolvemento de software, indicar (se procede) como se comunicará o noso software co exterior. É posible que só teña interfaces de usuario, que normalmente son as pantallas. Un exemplo de interface hardware sería un lector de código de barras. As interfaces software son aquelas que se comunican con outro software, como por exemplo un servicio web ao que se conectan aplicacións cliente.
+## Arquitectura do sistema
 
-### Interfaces de usuario
-
-
-### Interfaces hardware
-
-
-### Interfaces software
-
+Analizar cal é a arquitectura do sistema e qué compoñentes ten.
+Mostrar os elementos, a relación entre eles e cómo funcionarían como
+un único sistema. 
 
 ## Análise de riscos e interesados
 Determinar todas aquelas persoas, entidades ou cousas que poden ter un impacto (positivo ou negativo) no proxecto ou na idea de negocio, e indicar as medidas a levar a cabo para tratar de potenciar os impactos positivos e evitar ou mitigar os posibles impactos negativos.

@@ -1,5 +1,7 @@
 # INSTRUCIÓNS
 
+Lembra revisar o proyecto de axuda [Ayuda PFC](https://gitlab.com/iesleliadoura/asir2/ayuda-pfc) e a  [Wiki Xenérica](https://gitlab.com/iesleliadoura/docu/documentacion/-/wikis/home)
+
 ## Introdución
 
 Para o desenvolvemento e seguimento do proxecto usaremos a plataforma gitlab. Gitlab é unha plataforma que facilita o proceso de planificación, deseño, desenvolvemento e mantemento de calquera solución software de tipo libre. Mediante o seu uso preténdese promove a autoorganización, as boas prácticas e o espíritu colaborativo e de traballo en equipo. Ademáis, disporedes dun marco de traballo estándar que a día de hoxe está implantado na maioría de empresas que desenvolven software de alta calidade.
@@ -12,15 +14,9 @@ No cal ides ir documentando e subindo todas as entregas de código e artefactos 
 
 #### Arquivo README.md do repositorio
 
-No repositorio hai un arquivo [README.md](README.md) no cal indicaredes a modo de documentación xeral a información relativa ó proxecto. Desde a descripción e obxectivo do proxecto, os documentos que é necesario crear, instruccións de uso dos artefactos software, tipo de licenciamento da solución, etc.
+No repositorio hai un arquivo [README.md](README.md) no cal indicaredes a modo de documentación xeral a información relativa ó proxecto. Desde a descripción e obxectivo do proxecto, os documentos que é necesario crear, instruccións de uso, tipo de licenciamento da solución, etc.
 
 ### Taboleiro de Incidencias
 
 *  Disponse dun [taboleiro de incidencias](../-/boards) no que podedes organizar incidencias e tarefas de desenvolvemento do proxecto e no cal os profesores tamén podemos indicar incidencias ou tarefas que consideraomos que deben ser tidas en conta.
-
-### Wiki coa documentación de referencia para desenvolver o proxecto
-
-É fundamental que leades o seguinte:
-
-*  Nesta [Wiki](https://gitlab.com/iesleliadoura/docu/documentacion/-/wikis/home) hay indicacións xerais sobre a documentación do proxecto e o uso da plataforma gitlab. Tamén podes ver a documentación de axuda [Ayuda PFC](https://gitlab.com/iesleliadoura/asir2/ayuda-pfc)
 
