@@ -6,7 +6,9 @@
 ## Información básica de tu proyecto
 
 > *TODO*: Título: Entre 1 y 5 palabras. Que sea fácil saber cual es tu proyecto.
+
 > *TODO*: Subtítulo: No menos de 7 y no más de 30. Una explicación breve sobre el alcance de tu proyecto.
+
 > *TODO*: Descripción del proyecto. No menos de 100 palabras y no más de 300. Donde está un resumen ejecutivo de tu proyecto. Una personal suele leer a una media de 150 ppm (palabras por minuto). Para leerlo en un minuto, te llegan 150 palabras. Resalta lo fundamental **con tus propias palabras**. Utiliza un lenguaje correcto, **pero natural**, que lo entienda todo el mundo, incluso y en especial, las personas que no tengan un conocimiento técnico avanzado. Puede ser un extracto o resumen de apartados que ya contemples en otros ficheros.
 
 ## Instalación / Puesta en marcha
