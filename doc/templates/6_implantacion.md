@@ -1,5 +1,13 @@
 # FASE DE IMPLANTACIÓN
 
+## Posta en marcha
+
+> Nesta fase debes despregar o teu proxecto ou prototipo, instalando e configurando todo, indicando ficheiros de configuración, bases de datos, etc.
+
+> Podes enlazar ficheiros do teu proxecto subidos a src ou poñer aquí anacos do que consideras importante. Tamén podes explicar ferramentas, frameworks, librerías e demáis utilidades que empregas.
+
+> Debes elaborar os manuais de instlación, configuración, mantemento... para facilitar a comprensión do realizado e demostrar que todo está correcto. Aproveita para facer capturas de pantalla para acompañar nestes manuais.
+
 ## Manual técnico:
 
 ### Información relativa á instalación: 
