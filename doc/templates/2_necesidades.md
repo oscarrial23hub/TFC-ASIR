@@ -2,7 +2,15 @@
 
 ## Xustificación das necesidades detectadas que cubre o sistema a desenvolver
 1.	Describe o problema ou a necesidade.
+
+En los entornos empresariales modernos, la necesidad de un almacenamiento en la nube seguro y controlado es crucial. Los servicios comerciales de  almacenamiento en la nube seguro y controlado es crucial. Los servicios comerciales de almacenamiento en la nube pueden no cuplir con los estándares de seguridad y privacidad requeridos por las empresas.
+
 2.	¿Por que é necesaria a posta en marcha dun proxecto que aborde dita necesidade?
+
+La creciente dependencia de las empresas en la nube para almacenar datos sensibles y confidenciales implica un riesgo significativo para la seguridad. Las soluciones comerciales pueden no ofrecer el nivel de seguridad y control para cumplir con las regulaciones y proteger la propiedad intelectual de la empresa. Por estas razones es necesaria una solución personalizada que garantice una buena protección de los datos empresariales.
+
+
+
 3.	¿Cal é o obxectivo xeral que persegue o proxecto?
 4.	Responde a estas preguntas concretas:
 
