@@ -9,18 +9,28 @@ En los entornos empresariales modernos, la necesidad de un almacenamiento en la 
 
 La creciente dependencia de las empresas en la nube para almacenar datos sensibles y confidenciales implica un riesgo significativo para la seguridad. Las soluciones comerciales pueden no ofrecer el nivel de seguridad y control para cumplir con las regulaciones y proteger la propiedad intelectual de la empresa. Por estas razones es necesaria una solución personalizada que garantice una buena protección de los datos empresariales.
 
-
-
 3.	¿Cal é o obxectivo xeral que persegue o proxecto?
+
+El objetivo general que persigue este proyecto es que mediante ownCloud, proporcionar almacenamiento en la nube que se ajuste perfectamente a los estándares de seguridad y privaciadad requeridos por cada empresa, dandoles control total sobre los datos y garantizando su integridad.
+
+
 4.	Responde a estas preguntas concretas:
 
     4.1. ¿Cómo se pode responder a esta necesidade? 
+
+    Mediante la implementación de un servidor de ownClud con las configuraciones adecuadas, para promover seguridad y control de los datos.
     
     4.2. ¿Qué pode facerse para cambiar este estado de cousas? 
+
+    Ofrecer una solución de almacenamiento como la que se busca otorgar mediante este proyecto, que cumpla unos requisitos mínimos, flexibilidad, seguridad y control.
     
     4.3. ¿Cómo podemos contribuír desde a nosa situación a que o problema se resolva? 
+
+    Desde nuestra posición, estamos capacitados para ofrecer una solución personalizada que se adapte a las necesidades específicas de cada empresa. No solo nos enfocamos en la implementación de ownCloud, sino que también proporcionamos un soporte continuo que facilita una adaptación cómoda para las empresas.
     
     4.4. ¿Qué medios, actividades e recursos van poñer en xogo? 
+
+    
     
     4.5. ¿Qué actividades se van realizar? 
     
