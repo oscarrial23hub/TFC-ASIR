@@ -33,14 +33,32 @@ El objetivo general que persigue este proyecto es que mediante ownCloud, proporc
     Lo medios y recursos que se emplearán, constan de servidores dedicados o máquinas virtuales para alojar ownCloud, bases de datos para almacenar la información de manera segura, contenedores Docker para facilitar la implementación y gestión de ownCloud, equipos informáticos, incluyendo ordenadores portátiles y de escritorio, para desarrollo y administración, así como sistemas operativos ubuntu tanto para los servidores como para los clientes.
     
     4.5. ¿Qué actividades se van realizar? 
-    
+
+    - Investigación y análisis detallado de los requisitos del sistema.
+    - Planificación de los requirimientos del proyecto, definiendo los objetivos de forma clara.
+    - Configuración y puesta en marcha de los servidores y las bases de datos.
+    - Implementación de ownCloud, incluyendo la configuración de usuarios y grupos, así como la sincronización de      
+      archivos.
+    - Establecimiento de políticas de seguridad robustas, como el cifrado de datos y la configuración de SSL/TLS.
+    - Realización de pruebas exhaustivas para asegurar el correcto funcionamiento de la plataforma.
+    - Documentación detallada de todos los procedimientos y configuraciones realizadas.
+    - Capacitación del personal en el uso adecuado de ownCloud, tanto en la administración como en el uso diario.
+
     4.6. ¿Qué metodoloxía se vai empregar para levar a cabo o traballo?
+
+    Se empleará una metodología de gestión de proyectos que incluya fases de planificación, ejecución y control. Se establecerán hitos y se realizarán seguimientos regulares del progreso del proyecto. Esto garantizará una ejecución eficiente y organizada del proyecto, permitiendo una gestión efectiva de los recursos y una fácil adaptación a los cambios que puedan surgir durante el proceso.
     
     4.7. ¿Qué persoas serían precisas para realizar o proxecto con éxito? 
-    
+
+    - Personal de TI con experiencia en administración de servidores Linux, encargado de la configuración e implementación de ownCloud, y personal que pueda ofrecer formación para la capacitación del usuario final, asegurando una correcta adopción y uso de la plataforma.
+
     4.8 ¿Con canto tempo se conta? Prazos
+
+    El plazo aproximado es de unos 2 meses.
     
     4.9 ¿Canto tempo se necesita? Esforzo
+
+    Es posible que el tiempo necesario sea mayor que el tiempo con el que se dispone, para aún así en el tiempo que disponemos, se puede lograr de forma gratificante.
 
 ## Posibilidades de comercialización (viabilidade, competidores…).
 1.	Viabilidade.
