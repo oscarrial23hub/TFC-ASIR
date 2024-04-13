@@ -66,12 +66,18 @@ El objetivo general que persigue este proyecto es que mediante ownCloud, proporc
     1.1	Viabilidade técnica.
     
         1.1.a) ¿Será posible dispoñer dos recursos humanos e medios de produción necesarios (materias primas, maquinaria, instalacións…)?
+
+        Si, ya que en cuanto a los recursos humanos, dispondremos de mis conocimientos para llevar a cabo el proyecto,la materia prima en este caso se basa en disponer de un ordenador portatil, y conectividad a internet. En cuanto a las instalaciones los softwares que utilizaremos están disponibles de forma gratuita.
         
         1.1.b) ¿Existe algún impedimento técnico que dificulte o proceso produtivo?
+
+        No debería de haber ningún problema técnico, podemos encontrarnos con problemas de recursos, debido al uso de máquinas virtuales en el ordenador portátil, por eso existe la posibilidad de que tanto los servidores de ownCloud como las bases de datos, se hagan desde contenedores Docker reduciendo costes.
         
     1.2	Viabilidade económica
     
         1.2.a) ¿Os beneficios do proyecto son superiores aos costes?
+
+        
         
         1.2.b) ¿As perdas poden cubrirse vía financiamento (por parte da administración pública, con subvencións, etc)?
 
