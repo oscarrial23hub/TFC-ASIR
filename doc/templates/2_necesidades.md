@@ -125,10 +125,6 @@ El objetivo general que persigue este proyecto es que mediante ownCloud, proporc
     El modelo de suscripción mensual o anual garantiza ingresos recurrentes estables, ofrece un mayor valor percibido a los usuarios al cobrar por todas las funcionalidades premium, permite adaptar los precios a diferentes necesidades empresariales, facilita el mantenimiento del soporte continuo y las actualizaciones, y es altamente escalable para satisfacer el crecimiento del negocio sin aumentar demasiado los costos operativos.
 
 
-
-
-
-
 # Webgrafía
 
 Xustificación de necesidades, viabilidade:
