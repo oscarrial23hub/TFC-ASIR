@@ -30,7 +30,7 @@ El objetivo general que persigue este proyecto es que mediante ownCloud, proporc
     
     4.4. ¿Qué medios, actividades e recursos van poñer en xogo? 
 
-    Lo medios y recursos que se emplearán, constan de servidores dedicados o máquinas virtuales para alojar ownCloud, bases de datos para almacenar la información de manera segura, contenedores Docker para facilitar la implementación y gestión de ownCloud, equipos informáticos, incluyendo ordenadores portátiles y de escritorio, para desarrollo y administración.
+    Lo medios y recursos que se emplearán, constan de servidores dedicados o máquinas virtuales para alojar ownCloud, bases de datos para almacenar la información de manera segura, contenedores Docker para facilitar la implementación y gestión de ownCloud, equipos informáticos, incluyendo ordenadores portátiles y de escritorio, para desarrollo y administración, así como sistemas operativos ubuntu tanto para los servidores como para los clientes.
     
     4.5. ¿Qué actividades se van realizar? 
     
