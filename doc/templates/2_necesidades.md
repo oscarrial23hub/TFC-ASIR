@@ -96,16 +96,38 @@ El objetivo general que persigue este proyecto es que mediante ownCloud, proporc
 ## Ideas para a súa comercialización.
 1.	Promoción.
 
-    1.1.	Técnicas elixidas (redes sociais, plataformas multimedia, páxina web, posicionamento web SEO, patrocinios, participación en eventos, prácticas de responsabilidade social corporativa, outras).
+    1.1.Técnicas elixidas (redes sociais, plataformas multimedia, páxina web, posicionamento web SEO, patrocinios, participación en eventos, prácticas de responsabilidade social corporativa, outras).
 
-    
-    1.2.	Xustifica a elección.
-    
+    Se escogeran técnicas como las redes sociales, las páginas web y plataformas multimedia.
+
+    - Redes Sociales: En la actualidad Facebook, Twitter, LinkedIn, e Instagram brindan una amplia cobertura y permiten interactuar con la audiencia, compartiendo contenido relevante sobre ownCloud y construyendo una comunidad en línea.
+
+    - Página Web: Una página web bien optimizada proporciona información detallada sobre ownCloud, integrando estrategias de SEO y captura de leads, además de ofrecer recursos descargables para educar a los visitantes.
+
+    - Plataformas Multimedia: YouTube, Vimeo e Instagram son ideales para compartir videos demostrativos, tutoriales y testimonios de clientes, generando interés y aumentando la visibilidad de ownCloud.
+
+    1.2.Xustifica a elección.
+
+    - Las redes sociales permiten una interacción directa con la audiencia y construyen relaciones sólidas.
+
+    - Una página web optimizada es esencial para proporcionar información detallada y convertir visitantes en clientes potenciales.
+
+    - Las plataformas multimedia ofrecen la oportunidad de compartir contenido atractivo y viral, aumentando el alcance de la marca.
+
 2.	Modelo de negocio.
 
     2.1.Modelo elixido (Modelo de pago / Freemium (é de balde pero as funcionalidades extras son de pago) / In house (desenvolvementos a medida para contornos empresariais / De subscrición / Por publicidade / Outros)
-    
+
+    El modelo elegido será un modelo de pago por suscripción mensual o anual para acceder a los servicios completos de ownCloud. Los usuarios deberán pagar una tarifa periódica para acceder a todas las funcionalidades y características premium de la plataforma.
+
     2.2. Xustifica a elección.
+
+    El modelo de suscripción mensual o anual garantiza ingresos recurrentes estables, ofrece un mayor valor percibido a los usuarios al cobrar por todas las funcionalidades premium, permite adaptar los precios a diferentes necesidades empresariales, facilita el mantenimiento del soporte continuo y las actualizaciones, y es altamente escalable para satisfacer el crecimiento del negocio sin aumentar demasiado los costos operativos.
+
+
+
+
+
 
 # Webgrafía
 
