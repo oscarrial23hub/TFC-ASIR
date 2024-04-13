@@ -77,21 +77,27 @@ El objetivo general que persigue este proyecto es que mediante ownCloud, proporc
     
         1.2.a) ¿Os beneficios do proyecto son superiores aos costes?
 
-        
+        Si, ya que como vemos los recursos necesarios para este proyecto, no van más lejos del hardware necesario, disponibilidad de internet y disntitos softwares, los cuales son gratuitos mayoritariamente.
         
         1.2.b) ¿As perdas poden cubrirse vía financiamento (por parte da administración pública, con subvencións, etc)?
 
-        
+        Si, en este caso en Galicia disponemos de las subvenciones PEL, destinadas a este tipo de proyectos.
+
 2.	Competencia.
 
     2.1. Identificación da competencia, as súas características e a súa posición no mercado.
+
+    La competencia incluye plataformas como Dropbox, Google Drive, Microsoft OneDrive y Amazon Web Services (AWS). Cada una tiene características distintivas, como facilidad de uso, integración con otras aplicaciones y enfoque en la seguridad. Su posición en el mercado varía según la cuota de mercado, la reputación de la marca y la satisfacción del cliente.
     
     2.2. Existencia de productos/servizos substitutivos.
+
+    Existen alternativas como Box, iCloud, y servicios de almacenamiento locales. Estos ofrecen características similares pero pueden diferir en términos de capacidad de almacenamiento, integraciones y enfoque en la seguridad.
 
 ## Ideas para a súa comercialización.
 1.	Promoción.
 
     1.1.	Técnicas elixidas (redes sociais, plataformas multimedia, páxina web, posicionamento web SEO, patrocinios, participación en eventos, prácticas de responsabilidade social corporativa, outras).
+
     
     1.2.	Xustifica a elección.
     
