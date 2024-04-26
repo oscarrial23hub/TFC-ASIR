@@ -1,9 +1,9 @@
 # REQUERIMENTOS DO SISTEMA
-Este documento describe os requirimentos para \[nome do proxecto\] especificando que funcionalidade ofrecerá e de que xeito.
+Este documento describe los requirimentos para Almacenamiento en la Nube con Own Cloud especificando que funcionalidades ofrecerá y de que forma.
 
 ## Descrición Xeral
 
-Descrición Xeral do proxecto
+El proyecto consiste en implementar ownCloud medainte un contenedor de docker en un servidor Linux , de forma que sea una opción válida para una empresa de tamaño pequeño, donde se trabajará en local. Además de ownCloud, se configurará un servidor LDAP en Docker para la autenticación de usuarios y un servidor BIND (tambien en Dokcer) para el servicio DNS interno. Esto permitirá a la empresa disponer de un sistema integral de almacenamiento en la nube y autenticación de usuarios, manteniendo el control sobre sus datos en un entorno local.
 
 ## Funcionalidades
 Describir que servizos ou operacións se van poder realizar por medio do noso proxecto, indicando que actores interveñen en cada caso.
