@@ -42,6 +42,7 @@ Implementación de ownCloud, LDAP y BIND en sistemas operativos Linux para servi
 El sistema estará compuesto por ownCloud como plataforma de almacenamiento en la nube, un servidor LDAP en Docker para la autenticación de usuarios y un servidor BIND para el servicio DNS interno. Estos componentes trabajarán de manera integrada en la red local de la empresa, proporcionando una solución completa y segura para sus necesidades de almacenamiento y autenticación.
 
 ## Análise de riscos e interesados
+
 Riesgos:
 - Disrupción en la conectividad: Interrupciones en la red local pueden afectar el acceso a los servicios, impactando la productividad.
 - Vulnerabilidades de sguridad: Falta de medidas de seguridad puede exponer los sistemas a riesgos de seguridad.
@@ -53,6 +54,9 @@ Interesados:
 - Propietarios de la empresa, interesados en mejorar la productividad y proteger la información de la empresa.
 
 ## Actividades
+
+Las actividades necesarias para llevar a cabo el proyecto son las siguientes:
+
 1. Investigación y análisis detallado de los requisitos del sistema, teniendo en cuenta el tamaño y las necesidades específicas de la empresa.
 2. Planificación de los requerimientos del proyecto y definir objetivos principales.
 3. Configuración y puesta en marcha de ownCloud, LDAP y BIND en la red local de la empresa, asegurando una integración adecuada y un funcionamiento óptimo.
@@ -60,6 +64,7 @@ Interesados:
 5. Documentación detallada de todos los procedimientos, configuraciones realizadas, y capacitación del personal en el uso adecuado del sistema.
 
 ## Melloras futuras
+
 Hay que considerar la posibilidad de ampliar el proyecto en el futuro con nuevas funcionalidades como las siguientes: 
 Implementación de medidas de seguridad adicionales, como autenticación de dos factores. 
 Expansión de la capacidad de almacenamiento para manejar el crecimiento futuro de datos de la empresa.
