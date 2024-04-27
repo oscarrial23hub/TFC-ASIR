@@ -21,32 +21,45 @@ Seguridad: Garantizar la seguridad de los datos y la privacidad de los usuarios 
 Rendimiento: Asegurar un rendimiento óptimo del sistema para satisfacer las necesidades de la empresa, minimizando los tiempos de respuesta y maximizando la disponibilidad de los servicios.
 
 ## Tipos de usuarios
-Tipos de usuario que poderán acceder ó noso sistema. Poderán diferenciarse polos permisos sobre os datos, pantallas que se lles amosan, operacións que poden levar a cabo, etc.
 
-Exemplo:
-  * Usuario xerente, que terá acceso a ...
-  * Usuario técnico, que poderá...
+Administrador del Sistema: Encargado de la configuración y administración de ownCloud, LDAP y BIND, así como de la gestión de usuarios y permisos..
+
+Usuarios Finales: Empleados de la empresa que utilizarán ownCloud para almacenar, sincronizar y compartir archivos, autenticándose a través del servidor LDAP y accediendo a recursos internos mediante el servidor DNS.
 
 
 ## Avaliación da viabilidade técnica do proxecto
 
 ### Hardware requerido
-Analizar as opcións hardware existentes e xustificar a idoneidade dos compoñentes seleccionados.
+
+Utilización de hardware estándar de oficina, como servidores de bajo coste o incluso equipos de escritorio, para alojar ownCloud, LDAP y BIND.
 
 ### Software
-Analizar as opcións software existentes e xustificar a idoneidade dos compoñentes seleccionados.
+
+Implementación de ownCloud, LDAP y BIND en sistemas operativos Linux para servidores, utilizando tecnologías de virtualización como Docker para simplificar la gestión.
 
 ## Arquitectura do sistema
 
-Analizar cal é a arquitectura do sistema e qué compoñentes ten.
-Mostrar os elementos, a relación entre eles e cómo funcionarían como
-un único sistema. 
+El sistema estará compuesto por ownCloud como plataforma de almacenamiento en la nube, un servidor LDAP en Docker para la autenticación de usuarios y un servidor BIND para el servicio DNS interno. Estos componentes trabajarán de manera integrada en la red local de la empresa, proporcionando una solución completa y segura para sus necesidades de almacenamiento y autenticación.
 
 ## Análise de riscos e interesados
-Determinar todas aquelas persoas, entidades ou cousas que poden ter un impacto (positivo ou negativo) no proxecto ou na idea de negocio, e indicar as medidas a levar a cabo para tratar de potenciar os impactos positivos e evitar ou mitigar os posibles impactos negativos.
+Riesgos:
+- Disrupción en la Conectividad: Interrupciones en la red local pueden afectar el acceso a los servicios, impactando la productividad.
+- Vulnerabilidades de Seguridad: Falta de medidas de seguridad puede exponer los sistemas a riesgos de seguridad.
+- Fallos de hardware: Las averías en servidores o equipos pueden ocasionar una pérdida temporal de acceso a los datos y servicios.
+
+Interesados:
+- Usuarios finales (empleados), los cuales dependen de los servicios para realizar su trabajo diario.
+- Administradores de sistemas, que buscan mantener una buena disponibilidad y seguridad en los sistemas
+- Propietarios de la empresa, interesados en mejorar la productividad y proteger la información de la empresa.
 
 ## Actividades
-Definir, de forma xeral, os pasos que se han seguir para levar a cabo o proxecto, de forma que na fase de planificación nos sirvan como referencia para detallar as tarefas, recursos e temporalización necesaria para cada fase.
+1. Investigación y análisis detallado de los requisitos del sistema, teniendo en cuenta el tamaño y las necesidades específicas de la empresa.
+2. Planificación de los requerimientos del proyecto y definir objetivos principales.
+3. Configuración y puesta en marcha de ownCloud, LDAP y BIND en la red local de la empresa, asegurando una integración adecuada y un funcionamiento óptimo.
+4. Realización de pruebas exhaustivas para garantizar el correcto funcionamiento del sistema y la compatibilidad con el entorno de la empresa.
+5. Documentación detallada de todos los procedimientos, configuraciones realizadas, y capacitación del personal en el uso adecuado del sistema.
 
 ## Melloras futuras
-É posible que o noso proxecto se centre en resolver un problema concreto que se poderá ampliar no futuro con novas funcionalidades, novas interfaces, etc.
+Hay que considerar la posibilidad de ampliar el proyecto en el futuro con nuevas funcionalidades como las siguientes: 
+Implementación de medidas de seguridad adicionales, como autenticación de dos factores. 
+Expansión de la capacidad de almacenamiento para manejar el crecimiento futuro de datos de la empresa.
