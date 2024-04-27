@@ -6,18 +6,19 @@ Este documento describe los requirimentos para Almacenamiento en la Nube con Own
 El proyecto consiste en implementar ownCloud medainte un contenedor de docker en un servidor Linux , de forma que sea una opción válida para una empresa de tamaño pequeño, donde se trabajará en local. Además de ownCloud, se configurará un servidor LDAP en Docker para la autenticación de usuarios y un servidor BIND (tambien en Dokcer) para el servicio DNS interno. Esto permitirá a la empresa disponer de un sistema integral de almacenamiento en la nube y autenticación de usuarios, manteniendo el control sobre sus datos en un entorno local.
 
 ## Funcionalidades
-Describir que servizos ou operacións se van poder realizar por medio do noso proxecto, indicando que actores interveñen en cada caso.
-Enumeralas (cunha breve descripción se aplica), de maneira que na fase de deseño poidamos definir o diagrama ou configuración correspondente a cada funcionalidade.
 
-Exemplo:
- 1. Xestión de clientes na BD
- 2. Xestión de pedidos
- ...
- 3. Configuración do directorio activo
- 4. Configuración do DNS
+ 1. Configuración del Servidor de Almacenamiento ownCloud: Instalación y configuración de ownCloud como plataforma de almacenamiento en la nube, permitiendo a    
+    los usuarios almacenar, sincronizar y compartir archivos de forma eficiente, manteniendo el control sobre sus datos en un entorno local.
+ 2. Configuración del Directorio Activo (LDAP): Implementación de un servidor LDAP en Docker para la autenticación de usuarios en ownCloud, permitiendo un inicio 
+    de sesión único y centralizado para todos los empleados.
+ 3. Configuración del Directorio Activo (LDAP): Implementación de un servidor LDAP en Docker para la autenticación de usuarios en ownCloud, permitiendo un inicio 
+    de sesión único y centralizado para todos los empleados.
  
 ## Requerimentos non funcionais
-Requerimentos relativos a rendemento, seguridade, etc. se procede
+
+Seguridad: Garantizar la seguridad de los datos y la privacidad de los usuarios mediante la configuración adecuada de ownCloud, LDAP y BIND, con medidas como el cifrado de datos y el control de acceso.
+
+Rendimiento: Asegurar un rendimiento óptimo del sistema para satisfacer las necesidades de la empresa, minimizando los tiempos de respuesta y maximizando la disponibilidad de los servicios.
 
 ## Tipos de usuarios
 Tipos de usuario que poderán acceder ó noso sistema. Poderán diferenciarse polos permisos sobre os datos, pantallas que se lles amosan, operacións que poden levar a cabo, etc.
