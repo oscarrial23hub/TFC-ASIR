@@ -7,12 +7,12 @@ El proyecto consiste en implementar ownCloud medainte un contenedor de docker en
 
 ## Funcionalidades
 
- 1. Configuración del Servidor de Almacenamiento ownCloud: Instalación y configuración de ownCloud como plataforma de almacenamiento en la nube, permitiendo a    
+ 1. Configuración del servidor de almacenamiento ownCloud: Instalación y configuración de ownCloud como plataforma de almacenamiento en la nube, permitiendo a    
     los usuarios almacenar, sincronizar y compartir archivos de forma eficiente, manteniendo el control sobre sus datos en un entorno local.
- 2. Configuración del Directorio Activo (LDAP): Implementación de un servidor LDAP en Docker para la autenticación de usuarios en ownCloud, permitiendo un inicio 
+ 2. Configuración del directorio activo (LDAP): Implementación de un servidor LDAP en Docker para la autenticación de usuarios en ownCloud, permitiendo un inicio 
     de sesión único y centralizado para todos los empleados.
- 3. Configuración del Directorio Activo (LDAP): Implementación de un servidor LDAP en Docker para la autenticación de usuarios en ownCloud, permitiendo un inicio 
-    de sesión único y centralizado para todos los empleados.
+ 3. Configuración del DNS (BIND): Establecimiento de un servidor BIND para la resolución de nombres de dominio dentro de la red local de la empresa, facilitando  
+    el acceso a los recursos internos y mejorando la conectividad dentro de la oficina.
  
 ## Requerimentos non funcionais
 
@@ -43,8 +43,8 @@ El sistema estará compuesto por ownCloud como plataforma de almacenamiento en l
 
 ## Análise de riscos e interesados
 Riesgos:
-- Disrupción en la Conectividad: Interrupciones en la red local pueden afectar el acceso a los servicios, impactando la productividad.
-- Vulnerabilidades de Seguridad: Falta de medidas de seguridad puede exponer los sistemas a riesgos de seguridad.
+- Disrupción en la conectividad: Interrupciones en la red local pueden afectar el acceso a los servicios, impactando la productividad.
+- Vulnerabilidades de sguridad: Falta de medidas de seguridad puede exponer los sistemas a riesgos de seguridad.
 - Fallos de hardware: Las averías en servidores o equipos pueden ocasionar una pérdida temporal de acceso a los datos y servicios.
 
 Interesados:
