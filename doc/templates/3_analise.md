@@ -1,7 +1,7 @@
-# REQUERIMENTOS DO SISTEMA
+# REQUERIMIENTOS DEL SISTEMA
 Este documento describe los requirimentos para Almacenamiento en la Nube con Own Cloud especificando que funcionalidades ofrecerá y de que forma.
 
-## Descrición Xeral
+## Descripción General
 
 El proyecto consiste en implementar ownCloud medainte un contenedor de docker en un servidor Linux , de forma que sea una opción válida para una empresa de tamaño pequeño, donde se trabajará en local. Además de ownCloud, se configurará un servidor LDAP en Docker para la autenticación de usuarios y un servidor BIND (tambien en Dokcer) para el servicio DNS interno. Esto permitirá a la empresa disponer de un sistema integral de almacenamiento en la nube y autenticación de usuarios, manteniendo el control sobre sus datos en un entorno local.
 
@@ -14,7 +14,7 @@ El proyecto consiste en implementar ownCloud medainte un contenedor de docker en
  3. Configuración del DNS (BIND): Establecimiento de un servidor BIND para la resolución de nombres de dominio dentro de la red local de la empresa, facilitando  
     el acceso a los recursos internos y mejorando la conectividad dentro de la oficina.
  
-## Requerimentos non funcionais
+## Requerimientos no funcionales
 
 Seguridad: Garantizar la seguridad de los datos y la privacidad de los usuarios mediante la configuración adecuada de ownCloud, LDAP y BIND, con medidas como el cifrado de datos y el control de acceso.
 
@@ -27,7 +27,7 @@ Administrador del Sistema: Encargado de la configuración y administración de o
 Usuarios Finales: Empleados de la empresa que utilizarán ownCloud para almacenar, sincronizar y compartir archivos, autenticándose a través del servidor LDAP y accediendo a recursos internos mediante el servidor DNS.
 
 
-## Avaliación da viabilidade técnica do proxecto
+## Evaluación de la viabilidade técnica del proyecto
 
 ### Hardware requerido
 
@@ -37,11 +37,11 @@ Utilización de hardware estándar de oficina, como servidores de bajo coste o i
 
 Implementación de ownCloud, LDAP y BIND en sistemas operativos Linux para servidores, utilizando tecnologías de virtualización como Docker para simplificar la gestión.
 
-## Arquitectura do sistema
+## Arquitectura del sistema
 
 El sistema estará compuesto por ownCloud como plataforma de almacenamiento en la nube, un servidor LDAP en Docker para la autenticación de usuarios y un servidor BIND para el servicio DNS interno. Estos componentes trabajarán de manera integrada en la red local de la empresa, proporcionando una solución completa y segura para sus necesidades de almacenamiento y autenticación.
 
-## Análise de riscos e interesados
+## Análise de riesgos y interesados
 
 Riesgos:
 - Disrupción en la conectividad: Interrupciones en la red local pueden afectar el acceso a los servicios, impactando la productividad.
@@ -63,7 +63,7 @@ Las actividades necesarias para llevar a cabo el proyecto son las siguientes:
 4. Realización de pruebas exhaustivas para garantizar el correcto funcionamiento del sistema y la compatibilidad con el entorno de la empresa.
 5. Documentación detallada de todos los procedimientos, configuraciones realizadas, y capacitación del personal en el uso adecuado del sistema.
 
-## Melloras futuras
+## Mejoras futuras
 
 Hay que considerar la posibilidad de ampliar el proyecto en el futuro con nuevas funcionalidades como las siguientes: 
 Implementación de medidas de seguridad adicionales, como autenticación de dos factores. 
