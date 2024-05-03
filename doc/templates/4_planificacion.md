@@ -5,7 +5,8 @@
 ## Guía de planificación do proxecto
 
 ### Metodoloxía
-Indica a metodoloxía que se utilizará para a elaboración do proxecto: ciclo en cascada, incremental, espiral... Xustifica a elección.
+Se utilizará una metodología de gestión de proyectos con un enfoque incremental. La cual nos permitirá una adaptación continua a medida que se avanza en el proyecto, abordando cambios y ajustes de manera efectiva. Proporcionará una mayor flexibilidad y adaptación a los problemas que puedan aparecer a lo largo del proceso.
+
 
 ### Fases planificadas
 
