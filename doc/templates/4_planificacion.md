@@ -10,9 +10,6 @@ Se utilizará una metodología de gestión de proyectos con un enfoque increment
 
 ### Fases planificadas
 
-Descríbense as fases en que se divide o proxecto e as tarefas que se han levar a cabo en cada unha destas fases.
-Pódense indicar os recursos materiais e humanos asociados a cada tarefa ou, se son os mesmos, de maneira máis xeral.
-
 #### Fase 1: Estudio de las necesidades y modelo de negocio
 
 ##### Tarea 1: Análisis de necesidades del sistema
@@ -21,9 +18,9 @@ Descripción: Identificar y documentar los requisitos específicos del sistema q
 
 Recursos hardware/software: Ordenadores y software de análisis de requisitos.
 
-Recursos humanos: Persoas que se encargarán de realizar esta tarefa
+Recursos humanos: Persona encargada del proyecto.
 
-Duración: 
+Duración: 2 semanas.
 
 #### Tarefa 2
 ...
