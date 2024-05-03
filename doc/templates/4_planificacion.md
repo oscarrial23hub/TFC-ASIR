@@ -1,10 +1,10 @@
-# FASE DE PLANIFICACIÓN DO PROXECTO
+# FASE DE PLANIFICACIÓN DEL PROYECTO
 
-## Obxectivos do proxecto
+## Objetivos del proyecto
 
-## Guía de planificación do proxecto
+## Guía de planificación del proyecto
 
-### Metodoloxía
+### Metodología
 Se utilizará una metodología de gestión de proyectos con un enfoque incremental. La cual nos permitirá una adaptación continua a medida que se avanza en el proyecto, abordando cambios y ajustes de manera efectiva. Proporcionará una mayor flexibilidad y adaptación a los problemas que puedan aparecer a lo largo del proceso.
 
 
@@ -13,13 +13,13 @@ Se utilizará una metodología de gestión de proyectos con un enfoque increment
 Descríbense as fases en que se divide o proxecto e as tarefas que se han levar a cabo en cada unha destas fases.
 Pódense indicar os recursos materiais e humanos asociados a cada tarefa ou, se son os mesmos, de maneira máis xeral.
 
-#### Fase 1: Estudo de necesidades e modelo de negocio
+#### Fase 1: Estudio de las necesidades y modelo de negocio
 
-##### Tarefa 1: xxxxxxxx
+##### Tarea 1: Análisis de necesidades del sistema
 
-Descrición: 
+Descripción: Identificar y documentar los requisitos específicos del sistema que va a necesitar la empresa, incluyendo seguridad, rendimiento y funcionalidad.
 
-Recursos hardware/software: 
+Recursos hardware/software: Ordenadores y software de análisis de requisitos.
 
 Recursos humanos: Persoas que se encargarán de realizar esta tarefa
 
