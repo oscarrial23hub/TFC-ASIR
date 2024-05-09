@@ -34,17 +34,17 @@ Recursos humanos:  Responsable de compras.
 
 Duración: 1 semana.
 
-#### Fase 3: Configuración del servidor xxxxx
+#### Fase 3: Configuración del servidor y los clientes xxxxx
 
-#### Tarefa 2: Instalación del sistema operativo
+#### Tarefa 2: Instalación del sistema operativo y configuración:
 
-Descripción: Instalar el sistema operativo Ubuntu en el servidor, siguiendo las mejores prácticas de configuración.
+Descripción: Instalar el sistema operativo Ubuntu en el servidor/cliente, siguiendo las mejores prácticas de configuración, y adecuandonos a la configuración que se necesita para un correcto funcionamiento.
 
-Recursos hardware/software: Servidor, imagen ISO de Ubuntu.
+Recursos hardware/software: Servidor y clientes, imagen ISO de Ubuntu.
 
 Recursos humanos: Administrador de sistemas.
 
-Duración: 1 día.
+Duración: 1 semana.
 
 #### Tarea 3: Instalación de Docker
 
@@ -56,10 +56,25 @@ Recursos humanos: Administrador de sistemas.
 
 Duración: 1 día.
 
-#### Tarea 4: Instalación de Docker
+#### Tarea 4: Implementación de ownCloud en Docker
 
+Descripción: Configurar y desplegar ownCloud en un contenedor Docker en el servidor Ubuntu.
 
+Recursos hardware/software: Servidor, Docker, imagen de ownCloud.
 
+Recursos humanos: Conocimientos de Docker.
+
+Duración:  1 día.
+
+#### Tarea 5: Implementación de OpenLDAP en Docker
+
+Descripción: Desplegar un servidor OpenLDAP en un contenedor Docker para la autenticación de usuarios en ownCloud.
+
+Recursos hardware/software: Servidor, Docker, imagen de OpenLDAP.
+
+Recursos humanos: Conocimientos de Docker.
+
+Duración: 1 día.
 
 ### Diagrama de Gantt
 Un diagrama de Gantt é unha representación gráfica da secuenciación que tes que seguir para realizar as tarefas planificadas. Pódese usar o software "Gantt project" ou calquera outro que permita representar nun cronograma a información relativa á planificación de tarefas. Neste diagrama plasmarás de forma gráfica e manexable as fases e tarefas anteriores.
