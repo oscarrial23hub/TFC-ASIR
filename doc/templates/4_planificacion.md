@@ -22,14 +22,11 @@ Recursos humanos: Persona encargada del proyecto.
 
 Duración: 2 semanas.
 
-#### Tarefa 2
-...
-
 #### Fase 2: xxxxx
 
-##### Tarefa 1: xxxxxxxx
+##### Tarea 1: Montaje y instalación de Servidor Ubuntu xxxxxxxx
 
-Descrición: 
+Descripción: Crear una máquina virtual para el servidor Ubuntu y otra para el cliente Ubuntu.
 
 Recursos hardware/software: 
 
