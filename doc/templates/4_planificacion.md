@@ -45,10 +45,8 @@ Recursos humanos: Administrador de sistemas.
 Duración: 1 semana.
 
 #### Tarea 3: Instalación del sistema operativo
-Descripción: Instalar el sistema operativo Ubuntu en el servidor, siguiendo las mejores prácticas de configuración.
-Recursos hardware/software: Servidor, imagen ISO de Ubuntu.
-Recursos humanos: Administrador de sistemas.
-Duración: 1 semana.
+
+
 
 ### Diagrama de Gantt
 Un diagrama de Gantt é unha representación gráfica da secuenciación que tes que seguir para realizar as tarefas planificadas. Pódese usar o software "Gantt project" ou calquera outro que permita representar nun cronograma a información relativa á planificación de tarefas. Neste diagrama plasmarás de forma gráfica e manexable as fases e tarefas anteriores.
