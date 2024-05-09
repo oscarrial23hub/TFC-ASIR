@@ -22,7 +22,7 @@ Recursos humanos: Persona encargada del proyecto.
 
 Duración: 2 semanas.
 
-#### Fase 2: xxxxx
+#### Fase 2: Preparación del entorno de desarrollo xxxxx
 
 ##### Tarea 1: Adquisición de hardware xxxxxxxx
 
@@ -34,6 +34,8 @@ Recursos humanos:  Responsable de compras.
 
 Duración: 1 semana.
 
+#### Fase 3: Configuración del servidor xxxxx
+
 #### Tarefa 2: Instalación del sistema operativo
 
 Descripción: Instalar el sistema operativo Ubuntu en el servidor, siguiendo las mejores prácticas de configuración.
@@ -42,9 +44,20 @@ Recursos hardware/software: Servidor, imagen ISO de Ubuntu.
 
 Recursos humanos: Administrador de sistemas.
 
-Duración: 1 semana.
+Duración: 1 día.
 
-#### Tarea 3: Instalación del sistema operativo
+#### Tarea 3: Instalación de Docker
+
+Descripción: Instalar Docker en el servidor Ubuntu para facilitar el despliegue de contenedores.
+
+Recursos hardware/software: Servidor, herramientas de instalación de Docker.
+
+Recursos humanos: Administrador de sistemas.
+
+Duración: 1 día.
+
+#### Tarea 4: Instalación de Docker
+
 
 
 
