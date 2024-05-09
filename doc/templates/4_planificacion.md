@@ -22,9 +22,9 @@ Recursos humanos: Persona encargada del proyecto.
 
 Duración: 2 semanas.
 
-#### Fase 2: Preparación del entorno de desarrollo xxxxx
+#### Fase 2: Preparación del entorno de desarrollo 
 
-##### Tarea 1: Adquisición de hardware xxxxxxxx
+##### Tarea 1: Adquisición de hardware 
 
 Descripción: Adquirir los equipos necesarios para el servidor Ubuntu, asegurándose de que cumplan con los requisitos de hardware para el correcto funcionamiento del sistema.
 
@@ -34,7 +34,7 @@ Recursos humanos:  Responsable de compras.
 
 Duración: 1 semana.
 
-#### Fase 3: Configuración del servidor y los clientes xxxxx
+#### Fase 3: Configuración del servidor y los clientes 
 
 #### Tarefa 2: Instalación del sistema operativo y configuración:
 
