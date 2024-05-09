@@ -24,18 +24,25 @@ Duración: 2 semanas.
 
 #### Fase 2: xxxxx
 
-##### Tarea 1: Montaje y instalación de Servidor Ubuntu xxxxxxxx
+##### Tarea 1: Adquisición de hardware xxxxxxxx
 
-Descripción: Crear una máquina virtual para el servidor Ubuntu y otra para el cliente Ubuntu.
+Descripción: Adquirir los equipos necesarios para el servidor Ubuntu, asegurándose de que cumplan con los requisitos de hardware para el correcto funcionamiento del sistema.
 
-Recursos hardware/software: 
+Recursos hardware/software: Un equipo que cumpla con las especificaciones técnicas recomendadas para funcionar con un Ubuntu Server. 
 
-Recursos humanos: 
+Recursos humanos:  Responsable de compras.
 
-Duración: 
+Duración: 1 semana.
 
-#### Tarefa 2
-...
+#### Tarefa 2: Instalación del sistema operativo
+
+Descripción: Instalar el sistema operativo Ubuntu en el servidor, siguiendo las mejores prácticas de configuración.
+
+Recursos hardware/software: Servidor, imagen ISO de Ubuntu.
+
+Recursos humanos: Administrador de sistemas.
+
+Duración: 1 semana.
 
 ### Diagrama de Gantt
 Un diagrama de Gantt é unha representación gráfica da secuenciación que tes que seguir para realizar as tarefas planificadas. Pódese usar o software "Gantt project" ou calquera outro que permita representar nun cronograma a información relativa á planificación de tarefas. Neste diagrama plasmarás de forma gráfica e manexable as fases e tarefas anteriores.
