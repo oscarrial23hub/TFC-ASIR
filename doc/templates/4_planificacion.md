@@ -76,8 +76,52 @@ Recursos humanos: Conocimientos de Docker.
 
 Duración: 1 día.
 
+#### Fase 4: Pruebas de funcionamiento y ajustes
+
+
+#### Tarea 1: Pruebas de funcionalidad inicial
+
+Descripción: Realizar pruebas básicas de funcionamiento, como la creación de usuarios y la subida de archivos en ownCloud.
+
+Recursos hardware/software: Equipo de prueba, software de pruebas.
+
+Recursos humanos: Equipo de prueba.
+
+Duración: 3 días.
+
+#### Tarea 2: Integración de ownCloud con OpenLDAP
+
+Descripción: Configurar ownCloud para la integración con OpenLDAP y realizar pruebas de autenticación.
+
+Recursos hardware/software: Servidor, software de configuración de ownCloud.
+
+Recursos humanos: Especialista en servidores.
+
+Duración: 1 semana.
+
+#### Tarea 3: Configuración de copias de seguridad
+
+Descripción: Desarrollar y configurar scripts en Bash para realizar copias de seguridad de los datos en ownCloud.
+
+Recursos hardware/software: Servidor, software de scripting.
+
+Recursos humanos: Especialista en seguridad informática.
+
+Duración: 2 semanas.
+
+#### Tarea 4: Desarrollo de documentación
+
+Descripción: Elaborar documentación detallada sobre el proyecto, incluyendo manuales de usuario, guías de instalación, configuración y mantenimiento, así como cualquier otra documentación relevante para el equipo de trabajo y los usuarios finales.
+
+Recursos hardware/software: Ordenador con software de procesamiento de texto y herramientas de diseño gráfico, acceso a la información del proyecto.
+
+Recursos humanos: Especialistas en el proyecto, redactores, diseñadores gráficos si es necesario.
+
+Duración: 2 semanas.
+
 ### Diagrama de Gantt
 Un diagrama de Gantt é unha representación gráfica da secuenciación que tes que seguir para realizar as tarefas planificadas. Pódese usar o software "Gantt project" ou calquera outro que permita representar nun cronograma a información relativa á planificación de tarefas. Neste diagrama plasmarás de forma gráfica e manexable as fases e tarefas anteriores.
+
 
 ## Orzamento
 O orzamento do proxecto será a suma do importe dos materiais que necesites para realizar o proxecto máis o importe que corresponde ao traballo realizado. 
