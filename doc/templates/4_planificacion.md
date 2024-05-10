@@ -132,8 +132,8 @@ Duración: 3-4 semanas.
 | ACTIVIDADE | DURACIÓN | CUSTO (EUROS) | | CUSTO TOTAL ACTIVIDADE |
 |--|--|--|--|--|
 |            |          | PERSOAS|RECURSOS MATERIAIS|
-|||||
-|||||
+|Ordenador Ubuntu Server|1850€|||
+|Mano de Obra|2500€|||
 |||||
 |||||
 
