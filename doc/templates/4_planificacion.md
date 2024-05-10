@@ -29,7 +29,8 @@ Duración: 1 semana.
 
 Descripción: Adquirir los equipos necesarios para el servidor Ubuntu, asegurándose de que cumplan con los requisitos de hardware para el correcto funcionamiento del sistema.
 
-Recursos hardware/software: Un equipo que cumpla con las especificaciones técnicas recomendadas para funcionar con un Ubuntu Server 24.04 LTS. Requisitos mínimos: 1 GHz de procesador, 1 GB RAM, 5 GB de disco duro libre,  Puerto USB o unidad DVD para el medio de instalación.
+Recursos hardware/software: Un equipo que cumpla con las especificaciones técnicas recomendadas para funcionar con un Ubuntu Server 24.04 LTS. 
+        Requisitos mínimos: 1 GHz de procesador, 1 GB RAM, 5 GB de disco duro libre,  Puerto USB o unidad DVD para el medio de          instalación.
 
 Recursos humanos:  Responsable de compras.
 
