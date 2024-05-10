@@ -121,7 +121,6 @@ Recursos humanos: Especialistas en el proyecto, redactores, diseñadores gráfic
 Duración: 3-4 semanas.
 
 ### Diagrama de Gantt
-Un diagrama de Gantt é unha representación gráfica da secuenciación que tes que seguir para realizar as tarefas planificadas. Pódese usar o software "Gantt project" ou calquera outro que permita representar nun cronograma a información relativa á planificación de tarefas. Neste diagrama plasmarás de forma gráfica e manexable as fases e tarefas anteriores.
 
 ![Diagrama](/doc/img/Diagrama.png)
 
