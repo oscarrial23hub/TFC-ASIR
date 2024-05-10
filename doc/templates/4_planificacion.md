@@ -126,13 +126,10 @@ Duración: 3-4 semanas.
 
 ## Presupuesto
 
-
-### Orzamento por actividade
-
 | **MATERIALES**| **COSTE** |
 |--|--|
-|Ordenador Ubuntu Server|1850€|
-|Mano de Obra|2500€|
+|Ordenador Ubuntu Server|1.850€|
+|Mano de Obra|2.500€|
 | **COSTE TOTAL**| **4.350€**|
 
 ### WEBGRAFÍA
