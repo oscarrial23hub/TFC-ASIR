@@ -29,8 +29,7 @@ Duración: 1 semana.
 
 Descripción: Adquirir los equipos necesarios para el servidor Ubuntu, asegurándose de que cumplan con los requisitos de hardware para el correcto funcionamiento del sistema.
 
-Recursos hardware/software: Un equipo que cumpla con las especificaciones técnicas recomendadas para funcionar con un Ubuntu Server 24.04 LTS. 
-        Requisitos mínimos: 1 GHz de procesador, 1 GB RAM, 5 GB de disco duro libre,  Puerto USB o unidad DVD para el medio de          instalación.
+Recursos hardware/software: Un equipo que cumpla con las especificaciones técnicas recomendadas para funcionar con un Ubuntu Server 24.04 LTS. Requisitos mínimos: 1 GHz de procesador, 1 GB RAM, 5 GB de disco duro libre,  Puerto USB o unidad DVD para el medio de          instalación.
 
 Recursos humanos:  Responsable de compras.
 
@@ -125,20 +124,8 @@ Duración: 3-4 semanas.
 
 ![Diagrama](/doc/img/Diagrama.png)
 
-## Orzamento
-O orzamento do proxecto será a suma do importe dos materiais que necesites para realizar o proxecto máis o importe que corresponde ao traballo realizado. 
-O importe relacionado co traballo no proxecto é relativamente fácil de obter se se elaboraron ben as etapas anteriores: definir as actividades necesarias e os recursos propios de cada actividade. Neste caso disporase dun custo por cada actividade e a suma do custo de todas as actividades será o custo total do traballo do proxecto. 
-Para establecer os custos do proxecto debes ter en conta diferentes conceptos: 
-- Materiais que se utilizan: material funxible, materias primas, materiais didácticos, roupa de traballo… 
-- Custo horario das persoas que participan directamente na actividade. 
-- Aluguer/compra de ferramentas, maquinaria, equipos informáticos e/ou audiovisuais… 
-- Aluguer/compra de locais 
-- Contratos de subministracións: auga, luz, electricidade, gas… Subcontrataciones 
-- Gastos de publicidade… 
-- Seguros ... 
+## Presupuesto
 
-O maior custo no proxecto case sempre corresponde ás persoas, polo que é importante controlar o número de horas que se invisten en cada actividade para que non se nos desequilibre o orzamento. Tamén hai que coidar as subcontratacións; convén que traballen cun orzamento establecido.
- A continuación preséntanse dúas opción de táboa para facilitar a creación do orzamento do proxecto:
 
 ### Orzamento por actividade
 
@@ -150,8 +137,9 @@ O maior custo no proxecto case sempre corresponde ás persoas, polo que é impor
 |||||
 |||||
 
-| TOTAL | PROXECTO | 
-| -- | -- |
+| MATERIAL | PROYECTO | 
+| Ordenador Ubuntu Server | 1850€ |
+| Mano de Obra | 2500€ |
 
 ### Orzamento por partidas de inversión / gasto:
 
