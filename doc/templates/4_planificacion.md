@@ -5,6 +5,7 @@
 ## Guía de planificación del proyecto
 
 ### Metodología
+
 Se utilizará una metodología de gestión de proyectos con un enfoque incremental. La cual nos permitirá una adaptación continua a medida que se avanza en el proyecto, abordando cambios y ajustes de manera efectiva. Proporcionará una mayor flexibilidad y adaptación a los problemas que puedan aparecer a lo largo del proceso.
 
 
@@ -20,7 +21,7 @@ Recursos hardware/software: Ordenadores y software de análisis de requisitos.
 
 Recursos humanos: Persona encargada del proyecto.
 
-Duración: 2 semanas.
+Duración: 1 semana.
 
 #### Fase 2: Preparación del entorno de desarrollo 
 
@@ -36,7 +37,7 @@ Duración: 1 semana.
 
 #### Fase 3: Configuración del servidor y los clientes 
 
-#### Tarefa 2: Instalación del sistema operativo y configuración:
+#### Tarea 1: Instalación del sistema operativo y configuración
 
 Descripción: Instalar el sistema operativo Ubuntu en el servidor/cliente, siguiendo las mejores prácticas de configuración, y adecuandonos a la configuración que se necesita para un correcto funcionamiento.
 
@@ -46,7 +47,7 @@ Recursos humanos: Administrador de sistemas.
 
 Duración: 1 semana.
 
-#### Tarea 3: Instalación de Docker
+#### Tarea 2: Instalación de Docker
 
 Descripción: Instalar Docker en el servidor Ubuntu para facilitar el despliegue de contenedores.
 
@@ -56,7 +57,7 @@ Recursos humanos: Administrador de sistemas.
 
 Duración: 1 día.
 
-#### Tarea 4: Implementación de ownCloud en Docker
+#### Tarea 3: Implementación de ownCloud en Docker
 
 Descripción: Configurar y desplegar ownCloud en un contenedor Docker en el servidor Ubuntu.
 
@@ -66,7 +67,7 @@ Recursos humanos: Conocimientos de Docker.
 
 Duración:  1 día.
 
-#### Tarea 5: Implementación de OpenLDAP en Docker
+#### Tarea 4: Implementación de OpenLDAP en Docker
 
 Descripción: Desplegar un servidor OpenLDAP en un contenedor Docker para la autenticación de usuarios en ownCloud.
 
@@ -97,7 +98,7 @@ Recursos hardware/software: Servidor, software de configuración de ownCloud.
 
 Recursos humanos: Especialista en servidores.
 
-Duración: 1 semana.
+Duración: 3 días.
 
 #### Tarea 3: Configuración de copias de seguridad
 
@@ -107,7 +108,7 @@ Recursos hardware/software: Servidor, software de scripting.
 
 Recursos humanos: Especialista en seguridad informática.
 
-Duración: 2 semanas.
+Duración: 1 semana.
 
 #### Tarea 4: Desarrollo de documentación
 
