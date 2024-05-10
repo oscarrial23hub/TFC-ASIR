@@ -129,11 +129,11 @@ Duración: 3-4 semanas.
 
 ### Orzamento por actividade
 
-| **MATERIALES**| **COSTE TOTAL** |
+| **MATERIALES**| **COSTE** |
 |--|--|
 |Ordenador Ubuntu Server|1850€|
 |Mano de Obra|2500€|
-
+| **COSTE TOTAL**| **4.350€**|
 
 ### WEBGRAFÍA
 Guía para a elaboración de proyectos. Gobierno Vasco.
