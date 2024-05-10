@@ -129,51 +129,11 @@ Duración: 3-4 semanas.
 
 ### Orzamento por actividade
 
-| ACTIVIDADE | DURACIÓN | CUSTO (EUROS) | | CUSTO TOTAL ACTIVIDADE |
+| ACTIVIDADE | DURACIÓN |
 |--|--|--|--|--|
-|Ordenador Ubuntu Server|1850€|||
-|Mano de Obra|2500€|||
-|||||
-|||||
+|Ordenador Ubuntu Server|1850€|
+|Mano de Obra|2500€|
 
-| MATERIAL | PROYECTO | 
-| Ordenador Ubuntu Server | 1850€ |
-| Mano de Obra | 2500€ |
-
-### Orzamento por partidas de inversión / gasto:
-
-| CONCEPTO | IMPORTE|
-|--|--|
-|**A) INVERSIONS**
-|Gastos de establecemento e gastos de constitución
-|Total inmobilizacións inmateriais
-|Terreos
-|Construcións
-|Instalacións técnicas
-|Maquinaria
-|Ferramentas
-|Mobiliario e instalacións
-|Equipos informáticos
-|Elementos de transporte
-|Outro inmobilizado material
-|Total inmobilizacións materiais
-|Outros gastos a distribuír en varios exercicios
-|**TOTAL INVERSIÓNS:**
-|**B) GASTOS**
-|Compras de materiais
-|Arrendamentos
-|Publicidade, propaganda e relacións públicas
-|Persoal
-|Reparacións e conservación
-|Servizos de profesionais independentes
-|Outros gastos xerais
-|Gastos financeiros
-|Amortizacións
-|Gastos de xestión e administración
-|**TOTAL GASTOS:**
-
-|TOTAL ORZAMENTO:
-|--|
 
 ### WEBGRAFÍA
 Guía para a elaboración de proyectos. Gobierno Vasco.
