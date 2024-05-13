@@ -128,7 +128,7 @@ Duración: 3-4 semanas.
 
 | **MATERIALES**| **COSTE** |
 |--|--|
-|Ordenador Ubuntu Server|1.850€|
+|Ordenador con Ubuntu Server Instalado |1.850€|
 |Mano de Obra|2.500€|
 | **COSTE TOTAL**| **4.350€**|
 
