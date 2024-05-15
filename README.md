@@ -1,19 +1,26 @@
 # Proyecto fin de ciclo
 
-> *TODO*: Este documento será la "*página de aterrizaje*" de tu proyecto. Será lo primero que vean los que se interesen por él. Cuida su redacción con todo tu mimo. Elimina posteriormente todas las líneas "*TODO*" cuando creas finalizada su redacción.
-> Puedes acompañar a la redacción de este fichero con imágenes o gifs, pero no abuses de ellos.
+Este proyecto ofrece una solución integral para empresas que necesitan un almacenamiento en la nube seguro y controlado. 
+
+A través de la implementación de OwnCloud en un entorno empresarial, se busca proporcionar una plataforma confiable para almacenar, sincronizar y compartir archivos, manteniendo el control total sobre los datos sensibles de la empresa. 
+
+Con un enfoque en la seguridad y la privacidad, este proyecto aborda las necesidades específicas de las empresas modernas en entornos empresariales.
 
 ## Información básica de tu proyecto
 
-> *TODO*: Título: Entre 1 y 5 palabras. Que sea fácil saber cual es tu proyecto.
+**Almacenamiento en la nube con OwnCloud**
 
-> *TODO*: Subtítulo: No menos de 7 y no más de 30. Una explicación breve sobre el alcance de tu proyecto.
+**Solución segura y personalizada para el almacenamiento empresarial en la nube.**
 
 > *TODO*: Descripción del proyecto. No menos de 100 palabras y no más de 300. Donde está un resumen ejecutivo de tu proyecto. Una personal suele leer a una media de 150 ppm (palabras por minuto). Para leerlo en un minuto, te llegan 150 palabras. Resalta lo fundamental **con tus propias palabras**. Utiliza un lenguaje correcto, **pero natural**, que lo entienda todo el mundo, incluso y en especial, las personas que no tengan un conocimiento técnico avanzado. Puede ser un extracto o resumen de apartados que ya contemples en otros ficheros.
 
 ## Instalación / Puesta en marcha
 
-> *TODO*: En este apartado describe como poner en marcha tu sistem, cuales son los requisitos y como se podría realizar la instalación y puesta en marcha. Lo ideal es que sea fácilmente reproducible, por ejemplo con una simple instrucción (p. e. un script de instalación).
+Este proyecto tiene como objetivo la implementación y configuración de ownCloud en un entorno empresarial, proporcionando una solución de almacenamiento en la nube segura, flexible y eficiente. ownCloud es una plataforma de código abierto que permite a las empresas almacenar, sincronizar y compartir archivos mientras mantienen el control total sobre sus datos. La necesidad de un almacenamiento en la nube seguro y controlado es crítica en los entornos empresariales modernos, donde los servicios comerciales pueden no cumplir con los estándares de seguridad y privacidad requeridos.
+
+El proyecto abarca desde la instalación de ownCloud en un servidor Linux utilizando tecnologías de virtualización y contenedores Docker, hasta la configuración de un servidor LDAP para la autenticación de usuarios y un servidor DNS con BIND para la resolución de nombres dentro de la red local. Se enfoca en asegurar la integridad y seguridad de los datos mediante políticas robustas de seguridad, cifrado de datos y conexiones SSL/TLS. Además, se incluyen medidas de respaldo y recuperación para garantizar la disponibilidad continua de la información.
+
+El desarrollo de este proyecto no solo cubre una necesidad empresarial fundamental, sino que también abre oportunidades de negocio, ofreciendo una solución personalizable que puede ser comercializada a empresas que buscan mejorar su gestión de datos. Se realizarán pruebas exhaustivas para asegurar el correcto funcionamiento del sistema, y se proporcionará documentación detallada y capacitación al personal para una correcta adopción y uso de la plataforma.
 
 ## Uso
 
