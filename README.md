@@ -38,6 +38,7 @@ El uso del sistema ownCloud se centra en proporcionar a los empleados una plataf
 2. Gestión de archivos:
 
     - Subir, descargar y organizar archivos y carpetas.
+    
     - Compartir archivos con otros usuarios dentro de la organización, con control sobre los permisos de acceso.
 
 3. Sincronización:
