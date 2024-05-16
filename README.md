@@ -53,22 +53,17 @@ El uso del sistema ownCloud se centra en proporcionar a los empleados una plataf
 
     - Realizar copias de seguridad y restaurar archivos según sea necesario.
 
-
-> *TODO*: Es este apartado describe brevemente cómo se usará el sistema que proyectas. 
-
 ## Sobre el autor
 
 > *TODO*: Realiza una breve descripción de quién eres (perfil profesional), tus puntos fuertes, o tecnologías que más dominas... y porqué te has decantado por este proyecto. **No más de 200 palabras**. Indica la forma fiable de contactar contigo en el presente y en el futuro.
 
 ## Licencia
 
-> *TODO*: Es requisito INDISPENSABLE el licenciar explícitamente el proyecto software. Se recomienda licenciar con *GNU Free Documentation License Version 1.3*. Crear un fichero `LICENSE` en la raíz del repo, con tu fichero de licencia. Recuerda que si empleas una licencia de software libre estás autorizando la derivación de tu obra bajo la misma licencia que elijas, pudiendo dar continuidad, p. e. otro alumno, para continuar tu proyecto en otro curso.
-> Si tu proyecto es documental, recomendamos los términos de *GNU Free Documentation License Version 1.3*, crea igualmente el fichero `LICENSE`. Será especialmente valorado en este caso, la claridad de la especificación para que el proyecto pueda ser ejecutado partiendo de lo proyectado.
-
+Este proyecto está licenciado bajo la GNU Free Documentation License Version 1.3. Esto significa que cualquier persona es libre de copiar, distribuir y modificar el contenido del proyecto, siempre y cuando se mantenga la misma licencia para las versiones derivadas. El archivo de licencia lo puedes encontrar completo en el fichero LICENSE en la raíz del repositorio del proyecto.
 
 ## Índice de la documentación del proyecto
 
-> *TODO*: Aquí simplemente hay un enlace a cada una de las partes de la documentación del proyecto
+Aquí encontrarás un enlace a cada una de las partes de la documentación del proyecto
 
 1. Anteproyecto
     * 1.1. [Idea](doc/templates/1_idea.md)
@@ -84,5 +79,7 @@ El uso del sistema ownCloud se centra en proporcionar a los empleados una plataf
 > *TODO*: Tratándose de un proyecto de software libre, es muy importante que expongas cómo se puede contribuir con tu proyecto. Algunos ejemplos de esto son realizar nuevas funcionalidades, corrección y/u optimización del código, realización de test automatizados, nuevas interfaces de integración, desarrollo de plugins, etc. etc. Sé lo más conciso que puedas.
 
 ## Links
+[Manual de docker](https://docs.docker.com/manuals/)
+[Manual ownCloud](https://doc.owncloud.com/)
 
 > *TODO*: Enlaces externos y descripciones de estos enlaces que creas conveniente indicar aquí. Generalmente ya van a estar integrados con tu documentación, pero si requieres realizar un listado de ellos, este es el lugar.
