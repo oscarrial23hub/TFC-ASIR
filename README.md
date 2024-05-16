@@ -21,9 +21,37 @@ El desarrollo de este proyecto no solo cubre una necesidad empresarial fundament
 
 ## Instalación / Puesta en marcha
 
-TODO: En este apartado describe como poner en marcha tu sistem, cuales son los requisitos y como se podría realizar la instalación y puesta en marcha. Lo ideal es que sea fácilmente reproducible, por ejemplo con una simple instrucción (p. e. un script de instalación).
+Para poner en marcha el sistema, se requiere un servidor adecuado y conexión a internet. La instalación se puede realizar mediante un script automatizado que configura ownCloud, LDAP y BIND en contenedores Docker. Los pasos detallados y el script de instalación se encuentran en la documentación anexa.
 
 ## Uso
+
+El sistema se utilizará para almacenar, sincronizar y compartir archivos de manera segura dentro de la empresa. Los usuarios podrán acceder a sus datos a través de una interfaz web o aplicaciones cliente, con autenticación centralizada mediante LDAP.
+
+El uso del sistema ownCloud se centra en proporcionar a los empleados una plataforma segura y eficiente para almacenar, sincronizar y compartir archivos. Los usuarios podrán:
+
+1. Acceso:
+
+    - Iniciar sesión en ownCloud mediante sus credenciales LDAP.
+
+    - Acceder a sus archivos desde cualquier dispositivo conectado a la red local o a través de una conexión segura.
+
+2. Gestión de archivos:
+
+    - Subir, descargar y organizar archivos y carpetas.
+    - Compartir archivos con otros usuarios dentro de la organización, con control sobre los permisos de acceso.
+
+3. Sincronización:
+
+    - Configurar la sincronización automática de archivos entre dispositivos locales y la nube.
+
+    - Utilizar clientes de sincronización de ownCloud disponibles para diferentes sistemas operativos.
+
+4. Seguridad:
+
+    - Beneficiarse del cifrado de datos y las políticas de seguridad establecidas.
+
+    - Realizar copias de seguridad y restaurar archivos según sea necesario.
+
 
 > *TODO*: Es este apartado describe brevemente cómo se usará el sistema que proyectas. 
 
