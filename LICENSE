@@ -1,0 +1,61 @@
+GNU Free Documentation License
+                     Version 1.3, 3 November 2008
+
+ Copyright (C) 2000, 2001, 2002, 2007, 2008 Free Software Foundation, Inc.
+ <https://fsf.org/>
+ Everyone is permitted to copy and distribute verbatim copies
+ of this license document, but changing it is not allowed.
+
+0. PREÁMBULO
+
+El propósito de esta Licencia es hacer un manual, libro de texto u otro documento funcional y útil "libre" en el sentido de libertad: para asegurar a todo el mundo la libertad efectiva de copiar y redistribuirlo, con o sin modificaciones, de forma comercial o no comercial. En segundo lugar, esta Licencia preserva para el autor y el editor una manera de obtener reconocimiento por su trabajo, sin que se les considere responsables de modificaciones hechas por otros.
+
+Esta Licencia es una especie de "copyleft", lo que significa que los trabajos derivados del documento deben ser también libres en el mismo sentido. Complementa la Licencia Pública General de GNU, que es una licencia de copyleft diseñada para el software libre.
+
+Hemos diseñado esta Licencia para que la utilice en manuales de software libre, porque el software libre necesita documentación libre: un programa libre debe ir con manuales que ofrezcan las mismas libertades que el software. Pero esta Licencia no se limita a los manuales de software; puede usarse para cualquier trabajo textual, sin importar el tema o si es publicado como un libro impreso. Recomendamos esta Licencia principalmente para trabajos cuyo propósito sea instructivo o de referencia.
+
+1. APLICABILIDAD Y DEFINICIONES
+
+Esta Licencia se aplica a cualquier manual u otro trabajo, en cualquier medio, que contenga una nota colocada por el titular de los derechos de autor diciendo que puede distribuirse bajo los términos de esta Licencia. Dicha nota concede una licencia mundial, libre de regalías y no exclusiva de utilizar el trabajo bajo los términos de esta Licencia. El "Documento", a continuación, se refiere a cualquier manual u obra semejante. Cualquier miembro del público es un licenciatario, y se le concede la licencia de acuerdo a los términos de esta Licencia.
+
+Un "Texto Secundario" es un anexo nombrado o una sección titulada como apéndice, agradecimientos, dedicatoria o historial, que trate exclusivamente de la relación de los editores o autores del Documento con el tema general del Documento (o temas relacionados) y que no contenga material que pueda interpretarse como una sustancia del tema del Documento. (Por lo tanto, si el Documento es en parte un libro de texto de matemáticas, un Texto Secundario no puede explicar ninguna matemática.) La relación podría ser un asunto de conexión histórica con el tema o con temas relacionados, o de agradecimiento a la relación de la persona con la materia de una manera adecuada y respetuosa.
+
+El "Texto de Frontera" es un párrafo corto de texto que debe aparecer al principio de la portada del Documento, y debe incluir los títulos del Documento y del Texto Secundario.
+
+El "Texto de Contraportada" es un párrafo corto de texto que debe aparecer al final de la contraportada del Documento.
+
+2. COPIA LITERAL
+
+Puede copiar y distribuir el Documento en cualquier medio, comercial o no comercial, siempre y cuando esta Licencia, las notas de copyright, y la nota de licencia diciendo que esta Licencia se aplica al Documento se reproduzcan en todas las copias, y que no se añadan otras condiciones que alteren los términos de esta Licencia. No puede usar medidas técnicas para obstruir o controlar la lectura o posterior copia de las copias que realice o distribuya. Sin embargo, puede aceptar una compensación a cambio de copias.
+
+3. MODIFICACIONES
+
+Puede copiar y distribuir una versión modificada del Documento bajo los términos de la sección 2, con la condición de que libere la obra modificada bajo esta misma Licencia. La versión modificada debe llevar un título distinto del Documento original.
+
+4. COMBINACIÓN CON OTROS DOCUMENTOS
+
+Puede combinar el Documento con otros documentos publicados bajo esta Licencia, bajo los términos definidos en la sección 2 sobre la copia literal, con la condición de que todas las secciones de texto secundario de todos los documentos originales se incluyan, inalteradas, en la combinación, y que todas las secciones de texto secundario de los documentos combinados se traten como secciones de texto secundario del documento combinado.
+
+5. COLECCIÓN DE DOCUMENTOS
+
+Puede hacer una colección de documentos bajo esta Licencia y sustituir copias individuales del Documento por otros documentos en la colección, bajo los términos de la sección 4 sobre la combinación con otros documentos.
+
+6. AGREGACIÓN CON TRABAJOS INDEPENDIENTES
+
+Un compendio de un Documento cubierto con otros documentos o trabajos separados e independientes, en o en un volumen de un medio de almacenamiento o distribución, no se considera una versión combinada del Documento, siempre y cuando la compilación no copie ninguna parte del Documento y no esté basada en ninguna parte del Documento. Por lo tanto, esta Licencia no se aplica a otros trabajos en el volumen al mismo tiempo que se copia y distribuye junto con el Documento.
+
+7. TRADUCCIÓN
+
+La traducción se considera un tipo de modificación, por lo tanto, puede distribuir traducciones del Documento bajo los términos de la sección 4 sobre la combinación con otros documentos. Los textos de fronteras y contraportadas pueden ser traducidos siempre que la traducción incluya una nota de que la traducción tiene diferencias con el texto original.
+
+8. TERMINACIÓN
+
+No puede copiar, modificar, sublicenciar o distribuir el Documento excepto en los términos expresos de esta Licencia. Cualquier otro intento de copia, modificación, sublicenciamiento o distribución del Documento será nulo y no tendrá efectos legales. Sin embargo, si deja de violar esta Licencia, se restablecerá automáticamente su licencia (de un solo titular de derechos de autor) si sus acciones de cese y desistimiento han corregido el incumplimiento antes de un plazo de treinta días a partir del recibo del aviso. Asimismo, se restablecerá su licencia si el titular de los derechos de autor, en cualquier momento, decide otorgarle explícitamente otra licencia.
+
+9. FUTURAS REVISIONES DE ESTA LICENCIA
+
+La Free Software Foundation puede publicar nuevas versiones revisadas de la Licencia de Documentación Libre de GNU de tiempo en tiempo. Dichas nuevas versiones serán similares en espíritu a la versión presente, pero pueden diferir en detalle para abordar nuevos problemas o inquietudes. Consulte <https://www.gnu.org/licenses/> para las versiones vigentes.
+
+La versión 1.3 de la Licencia de Documentación Libre de GNU, de 3 de noviembre de 2008, es la última versión disponible. 
+
+FIN DE LOS TÉRMINOS Y CONDICIONES
