@@ -82,6 +82,3 @@ Aquí encontrarás un enlace a cada una de las partes de la documentación del p
 [Manual de docker](https://docs.docker.com/manuals/)
 
 [Manual ownCloud](https://doc.owncloud.com/)
-
-
-> *TODO*: Enlaces externos y descripciones de estos enlaces que creas conveniente indicar aquí. Generalmente ya van a estar integrados con tu documentación, pero si requieres realizar un listado de ellos, este es el lugar.
