@@ -1,4 +1,4 @@
-# FASE DE DESEÑO
+# FASE DE DISEÑO
 
 ## Arquitectura
 
@@ -27,7 +27,7 @@ Se tes algún tipo de interfaz de usuario, sexa de tipo GUI ou tipo CLI
 
 ## Outros diagramas, esquemas ou documentacion (seguridade, redundancia, expliacións, configuracións...)
 
-## Calidade
+## Calidad
 
 Se establecerán procedimientos y actividades para garantizar la calidad del proyecto, incluyendo:
 
