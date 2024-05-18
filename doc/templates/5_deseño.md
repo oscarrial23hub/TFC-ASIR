@@ -1,7 +1,5 @@
 # FASE DE DESEÑO
 
-> TODO: Elabora os diagramas e modelos que consideres necesarios. Nesta fase, debes documentar toda a idea do proxecto a nivel de deseño de forma que elabores unha "imaxe" que permita saber con certo detalle como será o resultado da implementación.
-
 ## Arquitectura
 
 Modelo da arquitectura do teu sistema
@@ -10,7 +8,11 @@ Compoñentes que participan no sistema completo.
 
 ## Casos de uso 
 
-Usuarios, roles ou tipo de actores que participan no sistema
+Los principales usuarios del sistema serán:
+
+> **Administradores del Sistema:** Encargados de la configuración y administración de ownCloud, LDAP, así como de la gestión de usuarios y permisos.
+
+> **Usuarios Finales:** Empleados de la empresa que utilizarán ownCloud para almacenar, sincronizar y compartir archivos, autenticándose a través del servidor LDAP y accediendo a recursos internos mediante el servidor DNS.
 
 ## Interfaces de Usuario
 
@@ -22,4 +24,13 @@ Se tes algún tipo de interfaz de usuario, sexa de tipo GUI ou tipo CLI
 
 ## Calidade
 
-> TODO: Identifica os aspectos que compre controlar para garantir a calidade do proxecto, determinando os procedementos de actuación ou execución das actividades, establecendo un sistema para garantir o cumprimento das condicións do proxecto (requisitos, funcionalidades...)
+Se establecerán procedimientos y actividades para garantizar la calidad del proyecto, incluyendo:
+
+> Pruebas Exhaustivas: Para asegurar el correcto funcionamiento del sistema y la satisfacción de los usuarios.
+
+> Documentación Detallada: Para facilitar la comprensión y mantenimiento del sistema en el futuro.
+
+
+> Formación del Personal: Para asegurar que los usuarios finales estén capacitados para utilizar eficazmente el sistema.
+
+> Disponibilidad: Asegurar que los servicios se mantienen funcionando, en el caso de errores serán fáciles de levantar de nuevo rápidamente gracias al uso de contenerdores.
