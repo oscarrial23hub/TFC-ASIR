@@ -2,9 +2,14 @@
 
 ## Arquitectura
 
-Modelo da arquitectura do teu sistema
-Compoñentes que participan no sistema completo.
+La arquitectura de este proyecto está diseñada alrededor de un núcleo central dentro de la red interna de la empresa. En este núcleo se encuentra el servidor principal, que aloja dos contenedores esenciales: uno para ownCloud y otro para LDAP. Estos contenedores actúan como los pilares fundamentales del sistema, proporcionando almacenamiento en la nube y autenticación de usuarios respectivamente.
 
+El servidor ownCloud es accesible para los clientes dentro de la oficina, lo que les permite almacenar, sincronizar y compartir archivos de manera eficiente. Este componente centraliza la gestión de datos, ofreciendo a los usuarios un acceso fácil y seguro a sus archivos desde cualquier dispositivo dentro de la red interna.
+
+Por otro lado, el servidor LDAP desempeña un papel crucial en la autenticación de usuarios. Este verifica las credenciales de acceso de los usuarios antes de permitirles acceder al servidor ownCloud. Esto garantiza un nivel adicional de seguridad y control sobre quién puede acceder a los datos almacenados en la nube.
+
+
+![Arquitectura](/doc/img/Arquitectura.png)
 
 ## Casos de uso 
 
@@ -29,7 +34,6 @@ Se establecerán procedimientos y actividades para garantizar la calidad del pro
 > Pruebas Exhaustivas: Para asegurar el correcto funcionamiento del sistema y la satisfacción de los usuarios.
 
 > Documentación Detallada: Para facilitar la comprensión y mantenimiento del sistema en el futuro.
-
 
 > Formación del Personal: Para asegurar que los usuarios finales estén capacitados para utilizar eficazmente el sistema.
 
