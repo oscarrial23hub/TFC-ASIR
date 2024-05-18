@@ -15,7 +15,7 @@ Con un enfoque en la seguridad y la privacidad, este proyecto aborda las necesid
 > **Subtítulo**
 
 **Solución segura y personalizada para el almacenamiento empresarial en la nube.**
-    [](url)
+
 
 Este proyecto tiene como objetivo la implementación y configuración de ownCloud en un entorno empresarial, proporcionando una solución de almacenamiento en la nube segura, flexible y eficiente. ownCloud es una plataforma de código abierto que permite a las empresas almacenar, sincronizar y compartir archivos mientras mantienen el control total sobre sus datos. La necesidad de un almacenamiento en la nube seguro y controlado es crítica en los entornos empresariales modernos, donde los servicios comerciales pueden no cumplir con los estándares de seguridad y privacidad requeridos.
 
@@ -59,7 +59,11 @@ El uso del sistema ownCloud se centra en proporcionar a los empleados una plataf
 
 ## Sobre el autor
 
-> *TODO*: Realiza una breve descripción de quién eres (perfil profesional), tus puntos fuertes, o tecnologías que más dominas... y porqué te has decantado por este proyecto. **No más de 200 palabras**. Indica la forma fiable de contactar contigo en el presente y en el futuro.
+Hola!, mi nombre es Óscar Rial Fernández. Actualmente me encuentro estudiando Administración de Sistemas Informáticos en Red. Escogí hacer un proyecto sobre la implementación y gestión de sistemas en la nube porque es una necesidad fundamental para todas las empresas modernas. Me motiva proporcionar soluciones eficientes y escalables a estas organizaciones.
+
+Tengo experiencia trabajando con Docker, lo que me ha permitido comprender mejor cómo los contenedores pueden simplificar el despliegue de aplicaciones. Además, he trabajado en proyectos que implican la automatización de procesos y la implementación de infraestructuras seguras. 
+
+A través de este proyecto, busco aplicar mis conocimientos y habilidades para crear una herramienta que facilite la administración de sistemas y mejore la eficiencia operativa de las empresas. Estoy entusiasmado por seguir aprendiendo y creciendo en este campo, y espero que este proyecto sea útil para quienes buscan mejorar sus sistemas informáticos.
 
 ## Licencia
 
