@@ -8,10 +8,14 @@ Con un enfoque en la seguridad y la privacidad, este proyecto aborda las necesid
 
 ## Información básica de tu proyecto
 
-**Almacenamiento en la nube con OwnCloud**
+> **Título**
+
+ **Almacenamiento en la nube con OwnCloud**
+
+> **Subtítulo**
 
 **Solución segura y personalizada para el almacenamiento empresarial en la nube.**
-
+    [](url)
 
 Este proyecto tiene como objetivo la implementación y configuración de ownCloud en un entorno empresarial, proporcionando una solución de almacenamiento en la nube segura, flexible y eficiente. ownCloud es una plataforma de código abierto que permite a las empresas almacenar, sincronizar y compartir archivos mientras mantienen el control total sobre sus datos. La necesidad de un almacenamiento en la nube seguro y controlado es crítica en los entornos empresariales modernos, donde los servicios comerciales pueden no cumplir con los estándares de seguridad y privacidad requeridos.
 
@@ -59,7 +63,7 @@ El uso del sistema ownCloud se centra en proporcionar a los empleados una plataf
 
 ## Licencia
 
-Este proyecto está licenciado bajo la GNU Free Documentation License Version 1.3. Esto significa que cualquier persona es libre de copiar, distribuir y modificar el contenido del proyecto, siempre y cuando se mantenga la misma licencia para las versiones derivadas. El archivo de licencia lo puedes encontrar completo en el fichero LICENSE en la raíz del repositorio del proyecto.
+Este proyecto está licenciado bajo la GNU Free Documentation License Version 1.3. Esto significa que cualquier persona es libre de copiar, distribuir y modificar el contenido del proyecto, siempre y cuando se mantenga la misma licencia para las versiones derivadas. El archivo de licencia lo puedes encontrar completo en el fichero [LICENSE](oscar-rial/LICENSE) en la raíz del repositorio del proyecto.
 
 ## Índice de la documentación del proyecto
 
@@ -88,3 +92,5 @@ Desarrollando nuevas interfaces y plugins para ampliar la funcionalidad del proy
 [Manual de docker](https://docs.docker.com/manuals/)
 
 [Manual ownCloud](https://doc.owncloud.com/)
+
+[GNU Free Documentation License Version 1.3](https://www.gnu.org/licenses/fdl-1.3.en.html#license-text)
