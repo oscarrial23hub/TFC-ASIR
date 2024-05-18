@@ -76,7 +76,13 @@ Aquí encontrarás un enlace a cada una de las partes de la documentación del p
 
 ## Guía de contribución
 
-> *TODO*: Tratándose de un proyecto de software libre, es muy importante que expongas cómo se puede contribuir con tu proyecto. Algunos ejemplos de esto son realizar nuevas funcionalidades, corrección y/u optimización del código, realización de test automatizados, nuevas interfaces de integración, desarrollo de plugins, etc. etc. Sé lo más conciso que puedas.
+Contribuir en el proyecto es una gran forma de ayudar a su mejora y apoyar el mismo, puede ayudarse de varias formas: 
+
+Implementando nuevas funcionalidades que aumenten la utilidad del proyecto, como opciones de personalización o integraciones con servicios de terceros o soporte para múltiples idiomas. 
+
+Optimizando el rendimiento del código, mejorando la eficiencia y velocidad para una mejor experiencia del usuario. Creando pruebas automatizadas para asegurar la calidad del código y detectar errores de manera temprana.
+
+Desarrollando nuevas interfaces y plugins para ampliar la funcionalidad del proyecto y cubriendo necesidades que puedan ir surgiendo.
 
 ## Links
 [Manual de docker](https://docs.docker.com/manuals/)
