@@ -8,13 +8,13 @@ Con un enfoque en la seguridad y la privacidad, este proyecto aborda las necesid
 
 ## Información básica de tu proyecto
 
-> **Título**
+**Título**
 
- **Almacenamiento en la nube con OwnCloud**
+> **Almacenamiento en la nube con OwnCloud**
 
-> **Subtítulo**
+**Subtítulo**
 
-**Solución segura y personalizada para el almacenamiento empresarial en la nube.**
+> **Solución segura y personalizada para el almacenamiento empresarial en la nube.**
 
 
 Este proyecto tiene como objetivo la implementación y configuración de ownCloud en un entorno empresarial, proporcionando una solución de almacenamiento en la nube segura, flexible y eficiente. ownCloud es una plataforma de código abierto que permite a las empresas almacenar, sincronizar y compartir archivos mientras mantienen el control total sobre sus datos. La necesidad de un almacenamiento en la nube seguro y controlado es crítica en los entornos empresariales modernos, donde los servicios comerciales pueden no cumplir con los estándares de seguridad y privacidad requeridos.
