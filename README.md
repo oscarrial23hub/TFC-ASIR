@@ -25,7 +25,7 @@ El desarrollo de este proyecto no solo cubre una necesidad empresarial fundament
 
 ## Instalación / Puesta en marcha
 
-Para poner en marcha el sistema, se requiere un servidor adecuado y conexión a internet. La instalación se puede realizar mediante un script automatizado que configura ownCloud, LDAP y BIND en contenedores Docker. Los pasos detallados y el script de instalación se encuentran en la documentación anexa.
+Para poner en marcha el sistema, se requiere un servidor Ubuntu Server,en mi caso sin interfaz gráfica y con conexión a internet. La instalación y puesta en marcha de este proyecto comienza con la preparación de un servidor Ubuntu Server sin interfaz gráfica. También será necesario disponer de conexión a internet. Seguidamente se instala Docker para facilitar la gestión de contenedores, los cuales se configurarán para ownCloud y OpenLDAP utilizando Dockerfiles.
 
 ## Uso
 
