@@ -67,7 +67,7 @@ A través de este proyecto, busco aplicar mis conocimientos y habilidades para c
 
 ## Licencia
 
-Este proyecto está licenciado bajo la GNU Free Documentation License Version 1.3. Esto significa que cualquier persona es libre de copiar, distribuir y modificar el contenido del proyecto, siempre y cuando se mantenga la misma licencia para las versiones derivadas. El archivo de licencia lo puedes encontrar completo en el fichero [LICENSE](oscar-rial/LICENSE) en la raíz del repositorio del proyecto.
+Este proyecto está licenciado bajo la GNU Free Documentation License Version 1.3. Esto significa que cualquier persona es libre de copiar, distribuir y modificar el contenido del proyecto, siempre y cuando se mantenga la misma licencia para las versiones derivadas. El archivo de licencia lo puedes encontrar completo en el fichero [LICENSE](/LICENSE) en la raíz del repositorio del proyecto.
 
 ## Índice de la documentación del proyecto
 
