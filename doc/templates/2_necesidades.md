@@ -1,18 +1,14 @@
-# ESTUDO DE NECESIDADES E MODELO DE NEGOCIO
+# ESTUDIO DE LAS NECESIDADES Y MODELO DE NEGOCIO
 
-## Xustificación das necesidades detectadas que cubre o sistema a desenvolver
-1.	Describe o problema ou a necesidade.
+## Necesidades detectadas que cubre el sistema a desarrollar
 
-En los entornos empresariales modernos, la necesidad de un almacenamiento en la nube seguro y controlado es crucial. Los servicios comerciales de  almacenamiento en la nube seguro y controlado es crucial. Los servicios comerciales de almacenamiento en la nube pueden no cuplir con los estándares de seguridad y privacidad requeridos por las empresas.
+En los entornos empresariales modernos, la necesidad de un almacenamiento en la nube seguro y controlado es crucial.  Y en ocasriones los servicios comerciales de almacenamiento en la nube pueden no cuplir con los estándares de seguridad y privacidad requeridos por las empresas.
 
-2.	¿Por que é necesaria a posta en marcha dun proxecto que aborde dita necesidade?
+Vemos necesaria la puesta en marcha de un proyecto como este, debido a que en la acutalidad las empresas tienen una gran dependencia de la nube para almacenar datos sensibles y confidenciales, algo que implica un riesgo significativo para la seguridad. 
 
-La creciente dependencia de las empresas en la nube para almacenar datos sensibles y confidenciales implica un riesgo significativo para la seguridad. Las soluciones comerciales pueden no ofrecer el nivel de seguridad y control para cumplir con las regulaciones y proteger la propiedad intelectual de la empresa. Por estas razones es necesaria una solución personalizada que garantice una buena protección de los datos empresariales.
+Las soluciones comerciales pueden no ofrecer el nivel de seguridad y control para cumplir con las regulaciones y proteger la propiedad intelectual de la empresa. Por estas razones es necesaria una solución personalizada que garantice una buena protección de los datos empresariales.
 
-3.	¿Cal é o obxectivo xeral que persegue o proxecto?
-
-El objetivo general que persigue este proyecto es que mediante ownCloud, proporcionar almacenamiento en la nube que se ajuste perfectamente a los estándares de seguridad y privaciadad requeridos por cada empresa, dandoles control total sobre los datos y garantizando su integridad.
-
+El objetivo general que persigue este proyecto es que mediante ownCloud, podamos proporcionar un almacenamiento en la nube que se ajuste perfectamente a los estándares de seguridad y privaciadad requeridos por cada empresa, dandoles control total sobre los datos y garantizando su integridad.
 
 4.	Responde a estas preguntas concretas:
 
