@@ -32,11 +32,11 @@ JXplorer es la herramienta gráfica que utilizamos para la administración de di
 
 Se inlcuyen las siguiente capturas donde podemos ver de que forma inicia sesión el administrador: 
 
-![JXplorer](oscar-rial/doc/img/inicio-sesión-JXplorer.png)
+![JXplorer](/doc/img/inicio-sesión-JXplorer.png)
 
 Y esta es la interfaz que nos permite administrar LDAP: 
 
-![interfaz-JXplorer](oscar-rial/doc/img/interfaz-JXplorer.png)
+![interfaz-JXplorer](/doc/img/interfaz-JXplorer.png)
 
 
 
