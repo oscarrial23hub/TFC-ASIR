@@ -20,7 +20,7 @@ Para lograr estos objetivos, se emplearán diversos medios, actividades y recurs
 
 Además, se utilizarán equipos informáticos, tanto ordenadores portátiles como de escritorio, para el desarrollo y la administración del sistema. Los sistemas operativos serán Ubuntu, tanto para los servidores como para los clientes, asegurando una plataforma robusta y confiable.
 
-## Actividades clave para llevar a cabo el proyecto
+**Actividades clave para llevar a cabo el proyecto**
 
 - Investigación y análisis detallado de los requisitos del sistema.
 
@@ -39,7 +39,11 @@ archivos.
     
 - Capacitación del personal en el uso adecuado de ownCloud, tanto en la administración como en el uso diario.
 
-    4.6. ¿Qué metodoloxía se vai empregar para levar a cabo o traballo?
+Para llevar a cabo este proyecto, se empleará una metodología de gestión de proyectos de proyectos que incluirá fases de planificación, ejecución y control. Esta metodología permitirá una ejecución eficiente y organizada del proyecto. 
+
+Se establecerán hitos y se realizarán seguimientos regulares del progreso del proyecto, lo cual garantizará una gestión efectiva de los recursos y una fácil adaptación a los cambios que puedan surgir durante el proceso.
+
+
 
     Se empleará una metodología de gestión de proyectos que incluya fases de planificación, ejecución y control. Se establecerán hitos y se realizarán seguimientos regulares del progreso del proyecto. Esto garantizará una ejecución eficiente y organizada del proyecto, permitiendo una gestión efectiva de los recursos y una fácil adaptación a los cambios que puedan surgir durante el proceso.
     
