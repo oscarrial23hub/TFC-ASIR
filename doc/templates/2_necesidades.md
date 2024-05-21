@@ -44,20 +44,11 @@ Para llevar a cabo este proyecto, se empleará una metodología de gestión de p
 Se establecerán hitos y se realizarán seguimientos regulares del progreso del proyecto, lo cual garantizará una gestión efectiva de los recursos y una fácil adaptación a los cambios que puedan surgir durante el proceso.
 
 
+Para llevar a cabo este proyecto, se empleará una metodología de gestión de proyectos que incluirá fases de planificación, ejecución y control. Esta metodología permitirá una ejecución eficiente y orgnaizada del proyecto. Se establecerán hitos y se realizarán seguimientos regulares del progreso del proyecto, lo cual garantizará una gestión efectiva de los recursos y una fácil adaptación a los cambios que pueden surgir durante el proceso.
 
-    Se empleará una metodología de gestión de proyectos que incluya fases de planificación, ejecución y control. Se establecerán hitos y se realizarán seguimientos regulares del progreso del proyecto. Esto garantizará una ejecución eficiente y organizada del proyecto, permitiendo una gestión efectiva de los recursos y una fácil adaptación a los cambios que puedan surgir durante el proceso.
-    
-    4.7. ¿Qué persoas serían precisas para realizar o proxecto con éxito? 
+El equipo necesario para realizar el proyecto con éxito estará compuesto por personal de TI con experiencia en administración de servidores Linux. Este personal se encargará de la configuración e implementación de ownCloud. Además, se requerirá personal capacitado para formar a los usuarios finales, asegurando una correcta adopción y uso de la plataforma.
 
-    - Personal de TI con experiencia en administración de servidores Linux, encargado de la configuración e implementación de ownCloud, y personal que pueda ofrecer formación para la capacitación del usuario final, asegurando una correcta adopción y uso de la plataforma.
-
-    4.8 ¿Con canto tempo se conta? Prazos
-
-    El plazo aproximado es de unos 2 meses.
-    
-    4.9 ¿Canto tempo se necesita? Esforzo
-
-    Es posible que el tiempo necesario sea mayor que el tiempo con el que se dispone, para aún así en el tiempo que disponemos, se puede lograr de forma gratificante.
+El plazo estimado para completar el proyecto es de aproximadamente dos meses. Sin embargo, es posible que el tiempo necesario sea mayor al tiempo disponible. A pesar de esto, se considera que es factible lograr los objetivos del proyecto dentro del tiempo previsto, siempre que se realice un esfuerzo constante y organizado.
 
 ## Posibilidades de comercialización (viabilidade, competidores…).
 1.	Viabilidade.
