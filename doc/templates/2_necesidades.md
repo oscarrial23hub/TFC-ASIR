@@ -20,17 +20,24 @@ Para lograr estos objetivos, se emplearán diversos medios, actividades y recurs
 
 Además, se utilizarán equipos informáticos, tanto ordenadores portátiles como de escritorio, para el desarrollo y la administración del sistema. Los sistemas operativos serán Ubuntu, tanto para los servidores como para los clientes, asegurando una plataforma robusta y confiable.
 
-    4.5. ¿Qué actividades se van realizar? 
+## Actividades clave para llevar a cabo el proyecto
 
-    - Investigación y análisis detallado de los requisitos del sistema.
-    - Planificación de los requirimientos del proyecto, definiendo los objetivos de forma clara.
-    - Configuración y puesta en marcha de los servidores y las bases de datos.
-    - Implementación de ownCloud, incluyendo la configuración de usuarios y grupos, así como la sincronización de      
-      archivos.
-    - Establecimiento de políticas de seguridad robustas, como el cifrado de datos y la configuración de SSL/TLS.
-    - Realización de pruebas exhaustivas para asegurar el correcto funcionamiento de la plataforma.
-    - Documentación detallada de todos los procedimientos y configuraciones realizadas.
-    - Capacitación del personal en el uso adecuado de ownCloud, tanto en la administración como en el uso diario.
+- Investigación y análisis detallado de los requisitos del sistema.
+
+- Planificación de los requirimientos del proyecto, definiendo los objetivos de forma clara.
+
+- Configuración y puesta en marcha de los servidores y las bases de datos.
+
+- Implementación de ownCloud, incluyendo la configuración de usuarios y grupos, así como la sincronización de      
+archivos.
+    
+- Establecimiento de políticas de seguridad robustas, como el cifrado de datos y la configuración de SSL/TLS.
+    
+- Realización de pruebas exhaustivas para asegurar el correcto funcionamiento de la plataforma.
+    
+- Documentación detallada de todos los procedimientos y configuraciones realizadas.
+    
+- Capacitación del personal en el uso adecuado de ownCloud, tanto en la administración como en el uso diario.
 
     4.6. ¿Qué metodoloxía se vai empregar para levar a cabo o traballo?
 
