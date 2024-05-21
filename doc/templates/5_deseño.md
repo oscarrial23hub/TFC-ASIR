@@ -60,19 +60,14 @@ Interfaz usuario final:
 
 ![interfaz-ownCloud-usuario](/doc/img/interfaz-usuario.png)
 
-
-## Diagrama de despregamento
-
-## Outros diagramas, esquemas ou documentacion (seguridade, redundancia, expliacións, configuracións...)
-
 ## Calidad
 
 Se establecerán procedimientos y actividades para garantizar la calidad del proyecto, incluyendo:
 
-> Pruebas Exhaustivas: Para asegurar el correcto funcionamiento del sistema y la satisfacción de los usuarios.
+> **Pruebas Exhaustivas:** Para asegurar el correcto funcionamiento del sistema y la satisfacción de los usuarios.
 
-> Documentación Detallada: Para facilitar la comprensión y mantenimiento del sistema en el futuro.
+> **Documentación Detallada:** Para facilitar la comprensión y mantenimiento del sistema en el futuro.
 
-> Formación del Personal: Para asegurar que los usuarios finales estén capacitados para utilizar eficazmente el sistema.
+> **Formación del Personal:** Para asegurar que los usuarios finales estén capacitados para utilizar eficazmente el sistema.
 
-> Disponibilidad: Asegurar que los servicios se mantienen funcionando, en el caso de errores serán fáciles de levantar de nuevo rápidamente gracias al uso de contenerdores.
+> **Disponibilidad:** Asegurar que los servicios se mantienen funcionando, en el caso de errores serán fáciles de levantar de nuevo rápidamente gracias al uso de contenerdores.
