@@ -10,24 +10,16 @@ Las soluciones comerciales pueden no ofrecer el nivel de seguridad y control par
 
 El objetivo general que persigue este proyecto es que mediante ownCloud, podamos proporcionar un almacenamiento en la nube que se ajuste perfectamente a los estándares de seguridad y privaciadad requeridos por cada empresa, dandoles control total sobre los datos y garantizando su integridad.
 
-4.	Responde a estas preguntas concretas:
+## Objetivos Generales del proyecto
 
-    4.1. ¿Cómo se pode responder a esta necesidade? 
+Para responder a la necesidad de un almacenamiento en la nube seguro y controlado, se busca implementar un servidor de ownCloud con las configuraciones adecuadas. Este servidor proporcionará la seguridad y el control necesarios sobre los datos empresariales. La solución propuesta busca cambiar el estado actual mediante la oferta de un sistema de almacenamiento que cumpla con requisitos mínimos de flexibilidad, seguridad y control.
 
-    Mediante la implementación de un servidor de ownClud con las configuraciones adecuadas, para promover seguridad y control de los datos.
+Desde nuestra posición, estamos capacitados para ofrecer una solucion personalizada que se adapte a las necesidades específicas de cada empresa. No solo nos enfocamos en la implementación de ownCloud, sino que también propocionamos un soporte continuo que facilita una adaptación cómoda para las empreasas. Esta personalización y soporte aseguran que cada empresa pueda maximizar el uso de la plataforma según sus necesidades específicas.
     
-    4.2. ¿Qué pode facerse para cambiar este estado de cousas? 
+Para lograr estos objetivos, se emplearán diversos medios, actividades y recursos. Los recursos incluyen servidores dedicados o máquinas virtuales para alojar ownCloud, bases de datos para almacenar la información de manera segura, y contenedores Docker para facilitar la implementación y gestión de ownCloud. 
 
-    Ofrecer una solución de almacenamiento como la que se busca otorgar mediante este proyecto, que cumpla unos requisitos mínimos, flexibilidad, seguridad y control.
-    
-    4.3. ¿Cómo podemos contribuír desde a nosa situación a que o problema se resolva? 
+Además, se utilizarán equipos informáticos, tanto ordenadores portátiles como de escritorio, para el desarrollo y la administración del sistema. Los sistemas operativos serán Ubuntu, tanto para los servidores como para los clientes, asegurando una plataforma robusta y confiable.
 
-    Desde nuestra posición, estamos capacitados para ofrecer una solución personalizada que se adapte a las necesidades específicas de cada empresa. No solo nos enfocamos en la implementación de ownCloud, sino que también proporcionamos un soporte continuo que facilita una adaptación cómoda para las empresas.
-    
-    4.4. ¿Qué medios, actividades e recursos van poñer en xogo? 
-
-    Lo medios y recursos que se emplearán, constan de servidores dedicados o máquinas virtuales para alojar ownCloud, bases de datos para almacenar la información de manera segura, contenedores Docker para facilitar la implementación y gestión de ownCloud, equipos informáticos, incluyendo ordenadores portátiles y de escritorio, para desarrollo y administración, así como sistemas operativos ubuntu tanto para los servidores como para los clientes.
-    
     4.5. ¿Qué actividades se van realizar? 
 
     - Investigación y análisis detallado de los requisitos del sistema.
