@@ -60,6 +60,23 @@ Interfaz usuario final:
 
 ![interfaz-ownCloud-usuario](/doc/img/interfaz-usuario.png)
 
+
+**Interfaz de Linea de Comandos (CLI)**
+> **PuTTY**
+
+PuTTY es un cliente de terminal que nos permite la conexión remota al servidor mediante el protocolo SSH. 
+
+Lo utilizaremos para poder acceder a nuestra máquina, resulta una herramienta cómoda si trabajas con servidores Ubuntu desde Windows como es mi caso, y desde el gestionaremos Docker y lo configuraremos.
+
+Las siguientes capturas muestran como nos conectamos por ssh al servidor: 
+
+
+![puTTY-ssh](/doc/img/puTTY-conexión-ssh.png)
+
+Tras la introdución de los parametros, ya estaríamos conectados al servidor: 
+
+![puTTY-sesion-iniciada](/doc/img/terminal-puTTY-sesión-iniciada.png)
+
 ## Calidad
 
 Se establecerán procedimientos y actividades para garantizar la calidad del proyecto, incluyendo:
