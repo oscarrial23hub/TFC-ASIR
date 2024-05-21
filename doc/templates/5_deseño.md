@@ -38,7 +38,27 @@ Y esta es la interfaz que nos permite administrar LDAP:
 
 ![interfaz-JXplorer](/doc/img/interfaz-JXplorer.png)
 
+> **ownCloud**
 
+OwnCloud ofrece una interfaz web intuitiva para el acceso y la gestión de los archivos en la nube.
+
+Nos proporciona diferentes vistas y herramientas tanto para administradores como para usuarios finales. Los administradores pueden gestionar permisos, usuarios y configuraciones del sistema, mientras que los usuarios pueden subir, descargar y compartir archivos.
+
+A continuación se proporcionan capturas de pantalla del inicio de sesión y las interfaces tanto del administrador como de los usuarios finales: 
+
+Inicio sesión: 
+
+![inicio-sesion-ownCloud](/doc/img/ownCloud-admin-inicio-sesion.png
+)
+
+Interfaz administrador: 
+
+![interfaz-ownCloud-admin](/doc/img/interfaz-admin.png)
+
+Interfaz usuario final: 
+(Podemos apreciar que las opciones que se ofrecen son menos que las del administrador)
+
+![interfaz-ownCloud-usuario](/doc/img/interfaz-usuario.png)
 
 
 ## Diagrama de despregamento
