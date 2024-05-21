@@ -50,30 +50,19 @@ El equipo necesario para realizar el proyecto con éxito estará compuesto por p
 
 El plazo estimado para completar el proyecto es de aproximadamente dos meses. Sin embargo, es posible que el tiempo necesario sea mayor al tiempo disponible. A pesar de esto, se considera que es factible lograr los objetivos del proyecto dentro del tiempo previsto, siempre que se realice un esfuerzo constante y organizado.
 
-## Posibilidades de comercialización (viabilidade, competidores…).
-1.	Viabilidade.
+## Posibilidades de comercialización (viabilidad, competidores…).
+**Viabilidad**
 
-    1.1	Viabilidade técnica.
-    
-        1.1.a) ¿Será posible dispoñer dos recursos humanos e medios de produción necesarios (materias primas, maquinaria, instalacións…)?
+     En cuanto a la viabilidad técnica del proyecto, se considera que disponemos de los recursos humanos y medios de producción necesarios. Contamos con los conocimientos técnicos necesarios para llevar a cabo el proyecto y la materia prima requerida se limita a disponer de un ordenador portátil y conectividad a internet. Las instalaciones necesarias están cubiertas, ya que los softwares que utilizaremos son mayoritariamente gratuitos. 
+     
+     No debería haber impedimentos técnicos significativos que dificulten el proceso productivo. Aunque podrían surgir problemas de recursos debido al uso de máquinas virtuales en el ordenador portátil, estos pueden mitigarse utilizando contenedores Docker para los servidores de ownCloud y las bases de datos, lo que ayuda a reducir costes.
 
-        Si, ya que en cuanto a los recursos humanos, dispondremos de mis conocimientos para llevar a cabo el proyecto,la materia prima en este caso se basa en disponer de un ordenador portatil, y conectividad a internet. En cuanto a las instalaciones los softwares que utilizaremos están disponibles de forma gratuita.
+     Desde una perspectiva económica, los beneficios del proyecto son claramente superiores a los costes. Los recursos necesarios para el proyecto, incluyendo hardware básico, acceso a internet y software gratuito, mantienen los costos bajos. 
+
+     Además, existen oportunidades de financiación a través de subvenciones, como las disponibles en Galicia bajo el programa PEL, que están destinadas a proyectos de esta naturaleza.
         
-        1.1.b) ¿Existe algún impedimento técnico que dificulte o proceso produtivo?
-
-        No debería de haber ningún problema técnico, podemos encontrarnos con problemas de recursos, debido al uso de máquinas virtuales en el ordenador portátil, por eso existe la posibilidad de que tanto los servidores de ownCloud como las bases de datos, se hagan desde contenedores Docker reduciendo costes.
-        
-    1.2	Viabilidade económica
-    
-        1.2.a) ¿Os beneficios do proyecto son superiores aos costes?
-
-        Si, ya que como vemos los recursos necesarios para este proyecto, no van más lejos del hardware necesario, disponibilidad de internet y disntitos softwares, los cuales son gratuitos mayoritariamente.
-        
-        1.2.b) ¿As perdas poden cubrirse vía financiamento (por parte da administración pública, con subvencións, etc)?
-
-        Si, en este caso en Galicia disponemos de las subvenciones PEL, destinadas a este tipo de proyectos.
-
-2.	Competencia.
+      
+**Competencia**
 
     2.1. Identificación da competencia, as súas características e a súa posición no mercado.
 
