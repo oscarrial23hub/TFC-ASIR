@@ -23,6 +23,24 @@ Los principales usuarios del sistema serán:
 
 Se tes algún tipo de interfaz de usuario, sexa de tipo GUI ou tipo CLI
 
+En el proyecto se utilizan diversas interfaces de usuario, tanto gráficas (GUI) como de línea de comandos (CLI), que son fundamentales para la administración y el uso del sistema. A continuación, se describen las principales interfaces empleadas:
+
+**Interfaz Gráfica de Usuario (GUI)**
+> **JXplorer**
+
+JXplorer es la herramienta gráfica que utilizamos para la administración de directorios LDAP. Nos permite como administradores gestionar los datos de LDAP de una forma más visual y eficiente. Esto incluye la gestión de usuarios, grupos y otros elementos del directorio LDAP.
+
+Se inlcuyen las siguiente capturas donde podemos ver de que forma inicia sesión el administrador: 
+
+![JXplorer](oscar-rial/doc/img/inicio-sesión-JXplorer.png)
+
+Y esta es la interfaz que nos permite administrar LDAP: 
+
+![interfaz-JXplorer](oscar-rial/doc/img/interfaz-JXplorer.png)
+
+
+
+
 ## Diagrama de despregamento
 
 ## Outros diagramas, esquemas ou documentacion (seguridade, redundancia, expliacións, configuracións...)
