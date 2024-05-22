@@ -53,56 +53,52 @@ El plazo estimado para completar el proyecto es de aproximadamente dos meses. Si
 ## Posibilidades de comercialización (viabilidad, competidores…).
 **Viabilidad**
 
-     En cuanto a la viabilidad técnica del proyecto, se considera que disponemos de los recursos humanos y medios de producción necesarios. Contamos con los conocimientos técnicos necesarios para llevar a cabo el proyecto y la materia prima requerida se limita a disponer de un ordenador portátil y conectividad a internet. Las instalaciones necesarias están cubiertas, ya que los softwares que utilizaremos son mayoritariamente gratuitos. 
+En cuanto a la viabilidad técnica del proyecto, se considera que disponemos de los recursos humanos y medios de producción necesarios. Contamos con los conocimientos técnicos necesarios para llevar a cabo el proyecto y la materia prima requerida se limita a disponer de un ordenador portátil y conectividad a internet. Las instalaciones necesarias están cubiertas, ya que los softwares que utilizaremos son mayoritariamente gratuitos. 
      
-     No debería haber impedimentos técnicos significativos que dificulten el proceso productivo. Aunque podrían surgir problemas de recursos debido al uso de máquinas virtuales en el ordenador portátil, estos pueden mitigarse utilizando contenedores Docker para los servidores de ownCloud y las bases de datos, lo que ayuda a reducir costes.
+No debería haber impedimentos técnicos significativos que dificulten el proceso productivo. Aunque podrían surgir problemas de recursos debido al uso de máquinas virtuales en el ordenador portátil, estos pueden mitigarse utilizando contenedores Docker para los servidores de ownCloud y las bases de datos, lo que ayuda a reducir costes.
 
-     Desde una perspectiva económica, los beneficios del proyecto son claramente superiores a los costes. Los recursos necesarios para el proyecto, incluyendo hardware básico, acceso a internet y software gratuito, mantienen los costos bajos. 
+Desde una perspectiva económica, los beneficios del proyecto son claramente superiores a los costes. Los recursos necesarios para el proyecto, incluyendo hardware básico, acceso a internet y software gratuito, mantienen los costos bajos. 
 
-     Además, existen oportunidades de financiación a través de subvenciones, como las disponibles en Galicia bajo el programa PEL, que están destinadas a proyectos de esta naturaleza.
+Además, existen oportunidades de financiación a través de subvenciones, como las disponibles en Galicia bajo el programa PEL, que están destinadas a proyectos de esta naturaleza.
         
-      
+
+  
 **Competencia**
 
-    2.1. Identificación da competencia, as súas características e a súa posición no mercado.
+En el mercado actual, la competencia incluye plataformas establecidas como Dropbox, Google Drive, Microsoft OneDrive y Amazon Web Services (AWS). Cada una de estas plataformas tiene características distintivas que las hacen atractivas para diferentes tipos de usuarios. 
 
-    La competencia incluye plataformas como Dropbox, Google Drive, Microsoft OneDrive y Amazon Web Services (AWS). Cada una tiene características distintivas, como facilidad de uso, integración con otras aplicaciones y enfoque en la seguridad. Su posición en el mercado varía según la cuota de mercado, la reputación de la marca y la satisfacción del cliente.
+Estas destacan por su facilidad de uso, integración con otras aplicaciones y un enfoque fuerte en la seguridad. Su posición en el mercado depende de varios factores, como la cuota de mercado, la reputación de la marca y la satisfacción del cliente.
     
-    2.2. Existencia de productos/servizos substitutivos.
+Además de estos competidores directos, existen otros productos y servicios sustitutivos, como Box, iCloud y servicios de almacenamiento locales. Estos también ofrecen características similares pero pueden diferir en términos de capacidad de almacenamiento, integraciones y enfoque en la seguridad. 
 
-    Existen alternativas como Box, iCloud, y servicios de almacenamiento locales. Estos ofrecen características similares pero pueden diferir en términos de capacidad de almacenamiento, integraciones y enfoque en la seguridad.
+Por lo tanto, aunque la competencia es fuerte, nuestro proyecto de ownCloud tiene la ventaja de ser altamente personalizable y de proporcionar un control y una seguridad que muchas soluciones comerciales no pueden igualar.
 
-## Ideas para a súa comercialización.
-1.	Promoción.
+## Métodos de comercialización.
 
-    1.1.Técnicas elixidas (redes sociais, plataformas multimedia, páxina web, posicionamento web SEO, patrocinios, participación en eventos, prácticas de responsabilidade social corporativa, outras).
+**Promoción**
 
-    Se escogeran técnicas como las redes sociales, las páginas web y plataformas multimedia.
+Para la promoción de este proyecto, se han seleccionado varias técnicas que incluyen redes sociales,páginas web y plataformas multimedia.
 
-    - Redes Sociales: En la actualidad Facebook, Twitter, LinkedIn, e Instagram brindan una amplia cobertura y permiten interactuar con la audiencia, compartiendo contenido relevante sobre ownCloud y construyendo una comunidad en línea.
+> **Redes Sociales** como Facebook, Twitter, LinkedIn, e Instagram ofrecen una amplia cobertura y permiten interactuar con la audiencia. Permitiendo compartir contenido relevante sobre ownCloud y construyendo una comunidad en línea.
 
-    - Página Web: Una página web bien optimizada proporciona información detallada sobre ownCloud, integrando estrategias de SEO y captura de leads, además de ofrecer recursos descargables para educar a los visitantes.
+> La creación y optimización de una **página web** también es fundamental. Una página bien diseñada proporciona información detallada sobre ownCloud, integra estrategias de SEO para mejorar el posicionamiento en buscadores y captura leads mediante formularios y recursos descargables. 
+Esto no solo informa a los visitantes sobre los beneficios de ownCloud, sino que también convierte a los visitantes en clientes potenciales.
 
-    - Plataformas Multimedia: YouTube, Vimeo e Instagram son ideales para compartir videos demostrativos, tutoriales y testimonios de clientes, generando interés y aumentando la visibilidad de ownCloud.
+> Las **plataformas multimedia** como YouTube, Vimeo e Instagram son ideales para compartir videos demostrativos, tutoriales y testimonios de clientes. Estos contenidos visuales generan interés y aumentan la visibilidad de ownCloud, aprovechando el poder del video marketing para atraer y retener a la audiencia.
 
-    1.2.Xustifica a elección.
 
-    - Las redes sociales permiten una interacción directa con la audiencia y construyen relaciones sólidas.
+Las razones para elegir estas técnicas se basan en sus beneficios claros. Las redes sociales permiten una interacción directa con la audiencia y la construcción de relaciones sólidas. Una página web optimizada es crucial para proporcionar información detallada y convertir visitantes en clientes. Las plataformas multimedia ofrecen la oportunidad de compartir contenido atractivo y viral, lo que aumenta significativamente el alcance de la marca.
 
-    - Una página web optimizada es esencial para proporcionar información detallada y convertir visitantes en clientes potenciales.
+**Modelo de negocio.**
 
-    - Las plataformas multimedia ofrecen la oportunidad de compartir contenido atractivo y viral, aumentando el alcance de la marca.
+El modelo de negocio seleccionado para este proyecto es un modelo de suscripción, ya sea mensual o anual, para acceder a los servicios completos de ownCloud. Los usuarios pagarán una tarifa periódica para disfrutar de todas las funcionalidades y características premium de la plataforma.
 
-2.	Modelo de negocio.
+Este modelo de suscripción ofrece varias ventajas. Garantiza ingresos estables, lo que proporciona una base financiera sólida para el proyecto. Al cobrar por todas las funcionalidades premium, se percibe un mayor valor por parte de los usuarios, quienes están dispuestos a pagar por un servicio de alta calidad.
 
-    2.1.Modelo elixido (Modelo de pago / Freemium (é de balde pero as funcionalidades extras son de pago) / In house (desenvolvementos a medida para contornos empresariais / De subscrición / Por publicidade / Outros)
+Este modelo permite ajustar los precios para satisfacer las necesidades específicas de diferentes empresas, ofreciendo flexibilidad y accesibilidad para distintos tamaños y tipos de entornos de trabajo.
 
-    El modelo elegido será un modelo de pago por suscripción mensual o anual para acceder a los servicios completos de ownCloud. Los usuarios deberán pagar una tarifa periódica para acceder a todas las funcionalidades y características premium de la plataforma.
 
-    2.2. Xustifica a elección.
-
-    El modelo de suscripción mensual o anual garantiza ingresos recurrentes estables, ofrece un mayor valor percibido a los usuarios al cobrar por todas las funcionalidades premium, permite adaptar los precios a diferentes necesidades empresariales, facilita el mantenimiento del soporte continuo y las actualizaciones, y es altamente escalable para satisfacer el crecimiento del negocio sin aumentar demasiado los costos operativos.
-
+La suscripción facilita el mantenimiento del soporte continuo y las actualizaciones de la plataforma, asegurando que los usuarios siempre tengan acceso a las últimas mejoras y características. Además, es altamente escalable, lo que permite satisfacer el crecimiento del negocio sin aumentar significativamente los costos operativos. Con esta estructura aseguramos que el servicio pueda expandirse y evolucionar sin comprometer la calidad o la sostenibilidad del proyecto, adaptándose a las necesidades cambiantes de las oficinas y sus entornos.
 
 # Webgrafía
 
