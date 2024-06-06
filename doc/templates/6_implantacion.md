@@ -30,174 +30,43 @@ Con las características que se pueden ver en la imagen serían suficientes (2 n
 
 ![Hardware-RAM-CPU-1](/doc/img/Hardware-RAM-CPU-1.png)
 
-Tras esto indicaremos el tamaño que queremos para el disco duro y ya podríamos arrancar nuestra máquina. Para ello la configuraremos con acceso a internet, ya que una vez instalado el sistema operativo, realizaremos las instalaciones de los paquetes que sean necesarios.
+**3. Configuración de almacenamiento:**
 
+Seleccionar el tamaño del disco duro (puede variar según las necesidades de cada oficina). 
 
-Para la instalación del sistema operativo, tendremos que ir tocando distintos aspectos, como la selección de idiomas, disco donde se realizará la instalación del sistema operativo y creación de usuario como vemos en la imagen: 
+**4. Acceso a internet:**
 
+Configuaramos la máquina con un adapatador que nos proporcione acceso a internet para instalar los paquetes necesarios tras la instalación del sistema operativo.
+
+**5. Instalación del sistema operativo:**
+
+Seleccionar idioma, disco de instalación y crear un usuario como se muestra en la imagen:
 
 ![instalación-usuario](/doc/img/instalación-usuario.png)
 
+**6. Instalación de OpenSSH:**
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-En el siguiente paso de la instalación se nos propone, la instalación de OpenSSH, la activaremos, ya que para acceder desde un escritorio remoto a la máquina virtual lo necesitamos. Tanto desde Windows mediante PuTTY o desde Linux mediante el terminal o con el software Remmina, vamos a conectarnos mediante SSH.
-
+Durante la instalación, se ofrece la posibilidad de activar la instalación de OpenSSH para permitir el acceso remoto mediante SSH. Lo utilizaremos ya sea desde Windows mediante PuTTY o desde Linux mediante el terminal o mediante el software Remmina.
 
 ![OpenSSH-instalación](/doc/img/OpenSSH-instalación.png)
 
+**7. Finalizar instalación:**
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-A continuación seguiremos avanzando en las siguientes ventanas de instalación hasta llegar a la ventana final de instalación, donde automáticamente, se finaliza la instalación descargando todos los paquetes que necesita el sistema.
-
+Continuamos con la instalación hasta completarla. 
 
 ![instalación-server](/doc/img/instalación-server.png)
 
+El sistema descargará los paquetes necesarios y se reiniciará para completar la instalación.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Se procede a reiniciar el equipo, para completar esta fase.
 ![fin-instalación](/doc/img/fin-instalación.png)
 
+**8. Iniciar sesión:**
 
+ iniciar sesión en el sistema.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Al finalizar el reinicio ya podremos iniciar sesión y dar comienzo con las instalaciones. 
+Una vez reiniciado, podremos iniciar sesión y dar comienzo con las instalaciones. 
 
 ![server-inicio-sesión](/doc/img/server-inicio-sesión.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
