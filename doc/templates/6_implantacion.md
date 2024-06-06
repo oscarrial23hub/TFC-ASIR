@@ -62,182 +62,106 @@ El sistema descargará los paquetes necesarios y se reiniciará para completar l
 
 **8. Iniciar sesión:**
 
- iniciar sesión en el sistema.
-
 Una vez reiniciado, podremos iniciar sesión y dar comienzo con las instalaciones. 
 
 ![server-inicio-sesión](/doc/img/server-inicio-sesión.png)
 
-
+### Conexión Mediante SSH
 
 En este punto ya podemos conectarnos por SSH, en mi caso lo haré con Remmina, ya que estoy utilizando Linux.
 
+**1. Obtener la IP del servidor:**
 
-Nos conectamos indicando la IP del servidor que obtendremos con el siguiente comando 
-$ ip addres
+Nos conectamos indicando la IP del servidor que obtendremos con el siguiente comando:
+
+`$ ip addres`
+
 ![ip_addres](/doc/img/ip_addres.png)
 
+**2. Conectarse con Remmina:**
 
-
-
-
-
-
-La ip que tenemos es la que introduciremos en Remmina.
-
+Introducimos la IP obtenida en Remmina para conectar.
 
 ![Remmina](/doc/img/Remmina.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+**3. Interfaz de Remmina:**
 
 Remmina es un cliente de escritorio remoto de código abierto para Linux. Soporta protocolos como RDP, VNC y SSH, permitiendo conectarse fácilmente a ordenadores remotos. Su interfaz es intuitiva y facilita la gestión de múltiples conexiones. Es ideal para administradores de sistemas y soporte técnico remoto.
 
-
 ![remmina-conexión](/doc/img/remmina-conexión.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Actualización de Repositorios:
+### Actualización de Repositorios
 
 Antes de realizar cualquier tipo de instalación debemos actualizar los repositorios, lo haremos con los siguientes comandos: 
 
-
-$ sudo apt update
-
+`$ sudo apt update`
 
 ![apt-update](/doc/img/apt-update.png)
 
-
-
-$ sudo apt upgrade
-
+`$ sudo apt upgrade`
 
 ![apt-upgrade](/doc/img/apt-upgrade.png)
 
 
-Una vez hemos completado estos pasos, comenzaremos con instalación.
+Completados estos pasos, comenzaremos con la instalación.
+
+### Instalación de Docker
+
+**1. Establecer el repositorio apt de Docker:**
+
+- Agregamos la clave GPG oficial de Docker: 
+
+  `$  sudo apt-get install ca-certificates curl`
+
+  `$ sudo install -m 0755 -d /etc/apt/keyrings`
+
+  `$ sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc`
+
+  `$ sudo chmod a+r /etc/apt/keyrings/docker.asc`
+
+  ![clave-GPG-docker](/doc/img/clave-GPG-docker.png)
 
 
+- Agregamos el repositorio a las fuentes de apt: 
 
-
-
-
-Instalación de Docker utilizando el repositorio apt
-
-
-Primero debemos establecer el repositorio apt de Docker, con los siguientes comandos: 
-
-
-Agregamos la clave GPG oficial de Docker: 
-
-
-$  sudo apt-get install ca-certificates curl
-$ sudo install -m 0755 -d /etc/apt/keyrings
-$ sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
-$ sudo chmod a+r /etc/apt/keyrings/docker.asc
-
-
-![clave-GPG-docker](/doc/img/clave-GPG-docker.png)
-
-
-Agregamos el repositorio a las fuentes de apt: 
-
-
+  `
 $ echo \
   "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
   $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-$ sudo apt-get update
+`
+
+  `$ sudo apt-get update`
 
 
-![agregamos-repositorio](/doc/img/agregamos-repositorio.png)
+  ![agregamos-repositorio](/doc/img/agregamos-repositorio.png)
 
 
-Instalamos los paquetes de Docker: 
+- Instalar los paquetes de Docker: 
 
 
-$ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  `$ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
 
 
-![paquetes-docker](/doc/img/paquetes-docker.png)
+  ![paquetes-docker](/doc/img/paquetes-docker.png)
 
 
-Tras esto ya finalizamos nuestra instalación de docker, para una mayor comodidad y evitar utilizar la instrucción “sudo” cada vez que queremos ejecutar un comando de docker, tenemos la posibilidad de añadir al usuario al grupo docker. 
+  Aquí ya se termina la instalación de docker, para una mayor comodidad y evitar utilizar la instrucción “sudo” cada vez que queremos ejecutar un comando de docker, tenemos la posibilidad de añadir al usuario al grupo docker. 
+
+**2. Configurar Docker para evitar uso de 'sudo':**
 
 
-$ sudo usermod -aG docker ${USER}
+- Añadir usuario al grupo docker:
 
+  `$ sudo usermod -aG docker ${USER}`
 
-Para que esto se aplique debemos de cerrar sesión y volver a iniciarla o ejecutar el siguiente comando: 
+- Para que esto se aplique debemos de cerrar sesión y volver a iniciarla o ejecutar el siguiente comando: 
 
+  `$ su - ${USER}`
 
-$ su - ${USER}
+  ![sudo-docker](/doc/img/sudo-docker.png)
 
-
- 
-![sudo-docker](/doc/img/sudo-docker.png)
-
-
-
-
-ownCloud
-Configuración de ownCloud con Docker Compose
+### Configuración de ownCloud con Docker Compose
 En este apartado se muestra cómo configurar ownCloud utilizando Docker Compose. El cual permite desplegar y gestionar nuestra instancia de ownCloud de manera eficiente.
 
 Requisitos previos: 
