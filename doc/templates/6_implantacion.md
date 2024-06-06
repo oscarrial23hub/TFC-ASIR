@@ -310,83 +310,77 @@ De esta forma estamos creando una especie de red local privada (nubre privada), 
 
 Gracias a la facilidad que nos ofrece la interfaz de ownCloud, podemos integrar LDAP de una forma sencilla para poder realizar la gestión de los usuarios.
 
-Requisitos previos
+**1. Iniciar sesión en ownCloud:**
 
-Iniciaremos sesión con el usuario “admin”  en una de nuestras máquinas clientes, previamente configurada para poder conectarse al servidor de ownCloud.
+Iniciaremos sesión con el usuario “admin” en una de nuestras máquinas clientes, previamente configurada para poder conectarse al servidor de ownCloud. 
 
 ![integración-admin-inicio](/doc/img/integración-admin-inicio.png)
 
 Introduciendo las credenciales como se ve en la captura, accederemos a ownCloud como administradores.
 
-Paso 1: Habilitación de la app LDAP Integration
+**2. Habilitación de la app LDAP Integration**
 
-Accederemos a la ventana Settings
+- Accedera la ventana Settings > Apps
 
+  ![integración-settings-0](/doc/img/integración-settings-0.png)
 
-![integración-settings-0](/doc/img/integración-settings-0.png)
-
-
-Una vez dentro nos dirigimos a donde pone “Apps”.
+  ![integración-settings-1](/doc/img/integración-settings-1.png)
 
 
-![integración-settings-1](/doc/img/integración-settings-1.png)
+  En la parte superior se puede observar un botón “Show disabled apps”, lo pulsamos para empezar a buscar hasta encontrar la app “LDAP Integration”,haremos click en el botón Enable, para habilitarla.
+
+  ![integración-settings-2](/doc/img/integración-settings-2.png)
 
 
-En la parte superior se puede observar un botón “Show disabled apps”, el cual tenemos que pulsar para empezar a buscar hasta dar con la app “LDAP Integration”, una vez encontrada haremos click en el botón Enable, para habilitarla.
+- Refrescamos la página y ya podremos ver un nuevo apartado en los Settings, “User Authentication”.
 
 
-![integración-settings-2](/doc/img/integración-settings-2.png)
+  ![integración-settings-3](/doc/img/integración-settings-3.png)
 
 
-Seguidamente refrescamos la página y ya podremos ver un nuevo apartado en los Settings, “User Authentication”.
+**3. Configuración de la app LDAP Integration**
+
+- Accedemos al apartado “User Authentication”, veremos un formulario donde introduciremos la información de nuestro server.
+
+- Introducir IP del servidor y puerto configurado en docker-compose.yaml de openldap.
 
 
-![integración-settings-3](/doc/img/integración-settings-3.png)
+- Introducimos tanto el User DN del administrador y su contraseña.
 
-
-Paso 2: Configuración de la app LDAP Integration
-
-
-Accederemos al apartado este apartado “User Authentication”, nos encontraremos una especie de formulario donde introduciremos la información de nuestro server.
-
-
-En primer lugar introducimos la IP de nuestro server y el respectivo puerto que configuramos en el docker-compose.yaml de openldap. A continuación introducimos tanto el User DN del administrador y su contraseña. Tras esto tenemos la opción de escribir manualmente el dominio raíz de la base de datos de LDAP o directamente detectarlo automáticamente con el botón “Detect Base DN”.
-
+- Tenemos la opción de escribir manualmente el dominio raíz de la base de datos de LDAP o directamente detectarlo automáticamente con el botón “Detect Base DN”.
 
 ![user-authenticatión-01](/doc/img/user-authenticatión-01.png)
 
-Haremos click en el botón de la zona inferior, “Continue”, nos llevará al siguiente apartado, “Users”, el cual dejaremos por defecto. 
+- Haremos click en el botón de la zona inferior, “Continue”, nos llevará al siguiente apartado, “Users”, el cual dejaremos por defecto. 
+
+- En la siguiente pestaña “Login Attributes”, habilitaremos el Login mediante email, pulsando en el botón “LDAP / AD Email Address:”, 
+
+  ![user-authenticatión-02](/doc/img/user-authenticatión-02.png)
+
+- Configuración “Advanced” (opciones avanzadas).
+
+  - Activar configuración, marcando la casilla “Configuration Active”
+
+  - Aumentaremos el tiempo de Network Timeout a 60 para evitar Timeouts generados por ralentización de la red.
+
+  - Cambiaremos en el apartado Directory Settings el User Display Name Field por displayname.
+
+    ![user-authenticatión-02](/doc/img/user-authenticatión-02.png)
 
 
-En la siguiente pestaña “Login Attributes”, habilitaremos el Login mediante email, pulsando en el botón “LDAP / AD Email Address:”, 
+  - En el apartado “Base User Tree”, agregaremos el árbol de usuarios: “ou=users,dc=empresa,dc=local”. Y haremos lo mismo para el árbol de grupos: “dc=empresa,dc=local”
 
-
-![user-authenticatión-02](/doc/img/user-authenticatión-02.png)
-
-
-Continuamos con la configuración en el apartado “Advanced”.
-
-
-Activamos la configuración, marcando la casilla “Configuration Active”
-Aumentaremos el tiempo de Network Timeout a 60 para evitar Timeouts generados por ralentización de la red.
-Cambiaremos en el apartado Directory Settings el User Display Name Field por displayname.
-
-
-![user-authenticatión-02](/doc/img/user-authenticatión-02.png)
-
-
-En el apartado “Base User Tree”, agregaremos el árbol de usuarios: “ou=users,dc=empresa,dc=local”. Y haremos lo mismo para el árbol de grupos: “dc=empresa,dc=local”
-Agregaremos “mail” en el campo de correo.
+  - Agregaremos “mail” en el campo de correo.
 Por último comprobaremos la validez de la configuración, haciendo click en Test Configuration.
 
 
-![user-authenticatión-03](/doc/img/user-authenticatión-03.png)
+    ![user-authenticatión-03](/doc/img/user-authenticatión-03.png)
 
 
-![user-authenticatión-04](/doc/img/user-authenticatión-04.png)
+    ![user-authenticatión-04](/doc/img/user-authenticatión-04.png)
 
 
-En el último apartado “Expert”, añadiremos el atributo UUID para los usuarios: “entryuuid”, y comprobaremos la configuración, si los pasos se han realizado correctamente, en este punto ya tendríamos finalizada la configuración.
+  - El último apartado “Expert”, añadiremos el atributo UUID para los usuarios: “entryuuid”, y comprobaremos la configuración, si los pasos se han realizado correctamente, en este punto ya tendríamos finalizada la configuración.
 
 
 
