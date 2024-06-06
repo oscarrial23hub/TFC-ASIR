@@ -12,13 +12,23 @@ Configuración de la máquina desde Oracle VM VirtualBox Manager:
 - Almacenamiento: 100 GB SSD (Variable según las necesidades de la oficina)
 
 **Requisitos de Software**
- - 
+- Sistema Operativo: Ubuntu 20.04 LTS
+- JXplorer
 
-Añadiremos una nueva máquina, con una imagen Ubuntu Server (Ubuntu 24.04 LTS), que previamente se ha descargado en la página oficial https://ubuntu.com/download/server .
+### Configuración inicial
 
-A continuación indicamos la memoria RAM necesaria y el número de procesadores, con las características que se pueden ver en la imagen serían suficientes. 
 
-![Hardware-RAM-CPU](/doc/img/Hardware-RAM-CPU.png)
+**1. Crear nueva máquina virtual en VirtualBox:**
+
+![crear-maquina](/doc/img/crear-maquina.png)
+
+Utilizaremos una imagen Ubuntu Server (Ubuntu 24.04 LTS), que previamente se ha descargado en la [página oficial](https://ubuntu.com/download/server) .
+
+**2. Asignar memoria RAM y CPU**
+
+Con las características que se pueden ver en la imagen serían suficientes (2 núcleos y 4 GB de RAM).
+
+![Hardware-RAM-CPU-1](/doc/img/Hardware-RAM-CPU-1.png)
 
 Tras esto indicaremos el tamaño que queremos para el disco duro y ya podríamos arrancar nuestra máquina. Para ello la configuraremos con acceso a internet, ya que una vez instalado el sistema operativo, realizaremos las instalaciones de los paquetes que sean necesarios.
 
