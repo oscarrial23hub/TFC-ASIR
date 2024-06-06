@@ -162,99 +162,65 @@ $ echo \
   ![sudo-docker](/doc/img/sudo-docker.png)
 
 ### Configuración de ownCloud con Docker Compose
+
 En este apartado se muestra cómo configurar ownCloud utilizando Docker Compose. El cual permite desplegar y gestionar nuestra instancia de ownCloud de manera eficiente.
 
-Requisitos previos: 
+**1. Instalar Docker Compose (Requisito previo):**
 
 Antes de comenzar con la creación del archivo debemos tener instalado el paquete docker-compose
 
-$ sudo apt-get install docker-compose
+`$ sudo apt-get install docker-compose`
 
 ![install-docker-compose](/doc/img/install-docker-compose.png)
 
-Paso 1: Crear la carpeta del proyecto
+**2. Crear la carpeta del proyecto**
+
+Crearemos una carpeta donde tendremos el docker-compose.yml de ownCloud: 
+
+`$ mkdir owncloud`
+
+`$ cd owncloud`
 
 
-En primer lugar crearemos una carpeta donde tendremos el docker-compose.yml de ownCloud: 
+**3. Crear el archivo ‘docker-compose.yaml’**
 
+Este definirá los servicios necesarios para ejecutar ownCloud.
 
-$ mkdir owncloud
-$ cd owncloud
-
-
-Paso 2: Crear el archivo ‘docker-compose.yaml’
-
-
-Crearemos un archivo docker-compose.yml el cual definirá los servicios necesarios para ejecutar ownCloud.
-
-
-$ nano docker-compose.yml
-
+`$ nano docker-compose.yml`
 
 ![docker-compose-owncloud](/doc/img/docker-compose-owncloud.png)
 
+**Descripción del archivo:**
+
+- Configura y despliega los servicios Docker necesarios para ejecutar ownCloud junto con una base de datos MariaDB.
+
+- Utiliza la versión 3 del formato de Docker Compose y define dos volúmenes locales: “file” donde se almacenan los datos de ownCloud y “mysql” para los datos de la base de datos MariaDB.
 
 
+- El servicio owncloud se configura con la imagen docker apropiada, asignándole un nombre al contenedor y se reinicia automáticamente en caso de fallo, siempre que se reinicie o apague el servidor, mapea el puerto interno 8080 al puerto del host, y depende del servicio mariadb. Además incluye variables de entorno para la configuración y un chequeo de salud. 
 
 
-
-
-
-Descripción del archivo	
-
-
-Este archivo configura y despliega los servicios Docker necesarios para ejecutar ownCloud junto con una base de datos MariaDB. Utiliza la versión 3 del formato de Docker Compose y define dos volúmenes locales: “file” donde se almacenan los datos de ownCloud y “mysql” para los datos de la base de datos MariaDB.
-
-
-El servicio owncloud se configura con la imagen docker apropiada, asignándole un nombre al contenedor y se reinicia automáticamente en caso de fallo y siempre que se reinicie o apague el servidor, mapea el puerto interno 8080 al puerto del host, y depende del servicio mariadb. Además incluye variables de entorno para la configuración y un chequeo de salud. 
-
-
-El servicio mariadb también se configura con su respectiva imagen Docker, su nombre de contenedor, políticas de reinicio para que siempre que se reinicie o apague el servidor el servicio se inicie de nuevo, variables de entorno para las credenciales, comandos adicionales de configuración y un chequeo de salud. 
+- El servicio mariadb también se configura con su respectiva imagen Docker, su nombre de contenedor, políticas de reinicio para que siempre que se reinicie o apague el servidor el servicio se inicie de nuevo, variables de entorno para las credenciales, comandos adicionales de configuración y un chequeo de salud. 
 
 
 En resumen, este archivo asegura un despliegue eficiente y fiable de ownCloud con su base de datos mariadb.
 
 
-Paso 3: Crear el archivo .env
+**4. Crear el archivo .env**
 
+Crearemos un archivo .env en la misma carpeta que se encuentra el archivo docker-compose.yaml:
 
-Para definir las variables de entorno necesarias, crearemos un archivo .env en la misma carpeta del archivo docker-compose.yaml:
-
-
-Crearemos el archivo con el siguiente comando: 
-
-
-$ nano .env
-
+`$ nano .env`
 
 Este archivo contendrá las siguientes variables de entorno, versiones y credenciales necesarias para configurar los servicios de ownCloud y MariaDB: 
 
-
 ![nano-env](/doc/img/nano-env.png)
 
+**5. Desplegar los servicios**
 
+Una vez tenemos el archivo docker-compose.yml y el archivo .env configurados y estamos situados en el directorio en que estes se encuentran, podemos desplegar los servicios utilizando el siguiente comando:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-Paso 4: Desplegar los servicios
-
-
-Una vez tenemos el archivo docker-compose.yml y el archivo .env configurados, podemos desplegar los servicios utilizando el siguiente comando ( dentro del directorio owncloud/ , donde se encuentran los archivos creados para el despliegue) : 
-
-
-$ docker-compose up -d 
-
+`$ docker-compose up -d `
 
 ![compose-owncloud](/doc/img/compose-owncloud.png)
 
