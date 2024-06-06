@@ -1,6 +1,18 @@
-Manual de instalación
+# FASE DE IMPLANTACIÓN
+
+En esta fase, desplegaremos el proyecto, instalando y configurando todos los componentes necesarios.
+
+## Manual de instalación
 
 Configuración de la máquina desde Oracle VM VirtualBox Manager: 
+
+**Requisitos de Hardware**
+- CPU: 2 núcleos
+- RAM: 4 GB
+- Almacenamiento: 100 GB SSD (Variable según las necesidades de la oficina)
+
+**Requisitos de Software**
+ - 
 
 Añadiremos una nueva máquina, con una imagen Ubuntu Server (Ubuntu 24.04 LTS), que previamente se ha descargado en la página oficial https://ubuntu.com/download/server .
 
