@@ -227,104 +227,86 @@ Una vez tenemos el archivo docker-compose.yml y el archivo .env configurados y e
 
 Este comando iniciará los contenedores en segundo plano, descargando las imágenes necesarias y configurando los servicios de acuerdo con los archivos definidos. Como se aprecia en la imagen, tenemos 2 containers corriendo, el de owncloud y el de mariadb.
 
+### Configuración de LDAP con Docker Compose
 
-Llegados a este punto la configuración de ownCloud, se daría por concluida.
-
-
-
-
-Configuración de LDAP con Docker Compose
+En esta fase configuraremos el servicio LDAP utilizando Docker Compose, lo cual permite desplegar y gestionar esta instancia con mayor facilidad y eficiencia.
 
 
-En este apartado configuraremos el servicio LDAP utilizando Docker Compose, lo cual permite desplegar y gestionar esta instancia con mayor facilidad y eficiencia.
-
-
-Paso 1: Crear la carpeta del proyecto
-
+**1. Crear la carpeta del proyecto**
 
 Crearemos la carpeta en el directorio /home/oscar, donde también se encuentra el otro fichero de ownCloud. 
 
 
-$ mkdir ldap
-$ cd ldap
+`$ mkdir ldap`
 
+`$ cd ldap`
 
-Paso 2: Crear el archivo ‘docker-compose.yaml’
-
+**2. Crear el archivo ‘docker-compose.yaml’**
 
 En este archivo definiremos los servicios necesarios para ejecutar LDAP.
 
-
-$ nano docker-compose.yml
-
+`$ nano docker-compose.yml`
 
 ![docker-compose-ldap](/doc/img/docker-compose-ldap.png)
 
+**Descripción del archivo:**
+
+- Este archivo configura y despliega el servicio Docker necesario para ejecutar un servidor LDAP. En el archivo podemos ver que el servicio openldap se configura con la imagen Docker de bitnami/openldap:2. 
+
+- Se asignan los puertos 1389 y 1636 del contenedor a los mismos puertos del host, permitiendo el acceso al servicio LDAP. 
+
+- Las variables de entorno configuran el nombre de usuario y la contraseña del administrador, así como algunos de los usuarios finales y sus contraseñas. 
+
+- Este archivo asegura que los datos de LDAP se almacenan de manera persistente en el volumen openldap_data. 
 
 
+**3. Desplegar los servicios**
+
+Una vez tenemos configurado el docker-compose.yml, podemos desplegar los servicios utilizados con el siguiente comando dentro del directorio donde se encuentra el archivo docker-compose.yaml. 
 
 
-Este archivo configura y despliega el servicio Docker necesario para ejecutar un servidor LDAP. En el archivo podemos ver que el servicio openldap se configura con la imagen Docker de bitnami/openldap:2. Se asignan los puertos 1389 y 1636 del contenedor a los mismos puertos del host, permitiendo el acceso al servicio LDAP. Las variables de entorno configuran el nombre de usuario y la contraseña del administrador, así como algunos de los usuarios finales y sus contraseñas. Este archivo asegura que los datos de LDAP se almacenan de manera persistente en el volumen openldap_data. 
+`$ docker-compose up -d`
 
-
-Paso 4: Desplegar los servicios
-
-
-Una vez tenemos configurado el docker-compose.yml, podemos desplegar los servicios utilizados con el siguiente comando dentro del directorio donde se encuentra el archivo docker-compose.yaml . 
-
-
-$ docker-compose up -d
-
-
-Con este comando iniciamos los contenedores en segundo plano, descargando la imagen necesaria y configurando el servicio LDAP de acuerdo con el archivo definido. 
-
+El comando iniciará los contenedores en segundo plano, descargando la imagen necesaria y configurando el servicio LDAP de acuerdo con el archivo definido. 
 
 ![compose-openldap](/doc/img/compose-openldap.png)
 
+### Asignación de IP estática
 
-
-
-
-
-
-
-
-
-Asignación de IP estática
-
-Requisitos Previos
+**1. Configuración de red en VirtualBox:**
 
 Configuraremos nuestra máquina con la siguiente configuración de red: 
 
 ![host-only-adapter-network](/doc/img/host-only-adapter-network.png)
 
-De esta forma estamos creando una especie de red local privada, donde las máquinas pueden comunicarse entre sí y con el host, pero están aisladas del resto de la red y de internet.
+De esta forma estamos creando una especie de red local privada (nubre privada), donde las máquinas pueden comunicarse entre sí y con el host, pero están aisladas del resto de la red y de internet.
 
-Configuración IP estática
+**2. Configurar IP estática:**
 
-Para asignar una IP estática a nuestro servidor, debemos configurar el archivo “00-installer-config.yaml”.
+- Editar archivo “00-installer-config.yaml”.
 
-$ sudo nano /etc/netplan/00-installer-config.yaml
+  `$ sudo nano /etc/netplan/00-installer-config.yaml`
 
-En él agregaremos la configuración del dhcp, de la IP y de la puerta de enlace.
+  El resultado será similar al de la imagen, donde indicamos la ip que le queremos asignar a nuestro server, junto a la puerta de enlace y, desactivamos el DHCP: 
 
-Deberíamos obtener un resultado similar al de la imagen, en el cual indicamos la ip que le queremos asignar a nuestro server, junto a la puerta de enlace y, desactivamos el DHCP: 
+  ![netplan-ip-static](/doc/img/netplan-ip-static.png)
 
-![netplan-ip-static](/doc/img/netplan-ip-static.png)
+- Aplicar configuración: 
+  
+  Guardaremos el archivo y introduciremos el siguiente comando para aplicar la configuración:
 
+  `$ sudo netplan apply`
 
+  Si al ejecutar este comando no nos imprime por pantalla ningún error, ya tendríamos la configuración aplicada.
 
+- Comprobar configuración:
 
-Guardaremos el archivo y introduciremos el siguiente comando para aplicar la configuración:
+`$ ip address`
 
-$ sudo netplan apply
-
-Si al ejecutar este comando no nos imprime por pantalla ningún error, ya tendríamos la configuración aplicada.
-Lo comprobamos: 
-
-$ ip address
 ![ip-address-2](/doc/img/ip-address-2.png)
-Integración de ownCloud con LDAP
+
+
+### Integración de ownCloud con LDAP
 
 Gracias a la facilidad que nos ofrece la interfaz de ownCloud, podemos integrar LDAP de una forma sencilla para poder realizar la gestión de los usuarios.
 
