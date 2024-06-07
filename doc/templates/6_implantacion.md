@@ -431,62 +431,60 @@ Tras cerrar la ventana que aparece al iniciar sesión por primera vez, nos encon
 
 ![upload-file](/doc/img/upload-file.png)
 
-Selecciona el archivo desde tu ordenador y confirma la subida
+**3. Selecciona el archivo desde tu ordenador y confirma la subida**
 
 ![upload-seleccion](/doc/img/upload-seleccion.png)
 
-Haz click en el botón “Abrir”,  el archivo ya quedaría subido
+**4. Haz click en el botón “Abrir”, el archivo ya quedaría subido**
 
 ![archivo-subido](/doc/img/archivo-subido.png)
 
-Descargar Archivos
+### Descargar Archivos
 
-Haremos click en los 3 puntos del archivo deseado
+**1. Haz click en los tres puntos del archivo deseado**
+
 ![download-archivo](/doc/img/download-archivo.png)
 
-En el desplegable seleccionamos la opción “Download”
+**2. En el desplegable seleccionamos la opción “Download”**
 
 ![download-archivo-2](/doc/img/download-archivo-2.png)
 
 Como se aprecia en la imagen, ya tendríamos el archivo descargado.
 
 
-Crear Carpetas
+### Crear Carpetas
 
-Navegar al directorio donde deseamos crear nuestra carpeta
-Haz click en el icono “+”
+**1. Navegamos hasta el directorio donde deseamos crear nuestra carpeta**
+
+**2. Haz click en el icono “+”**
 
 ![new-file](/doc/img/new-file.png)
 
-En el menú desplegable seleccionamos “Folder”, y introducimos un nombre
+**3. En el menú desplegable seleccionamos “Folder”, y introducimos un nombre**
 
 ![new-folder-crear](/doc/img/new-folder-crear.png)
 
-Haremos click en “Create”, ya estaría creada
+**4. Haremos click en “Create”, ya estaría creada**
 
 ![new-folder-creada](/doc/img/new-folder-creada.png)
 
 
+### Eliminar archivos/carpetas
 
-
-
-
-Eliminar archivos/carpetas
-
-Haremos click en los tres puntos del archivo/carpeta que deseamos eliminar
+**1. Haremos click en los tres puntos del archivo/carpeta que deseamos eliminar**
 
 ![eliminar-archivo-carpeta](/doc/img/eliminar-archivo-carpeta.png)
 
-Presionamos el botón “Delete” y automáticamente se eliminará y enviará al apartado inferior llamado “Deleted files”
+**2. Presionamos el botón “Delete” y automáticamente se eliminará y se redigirá al apartado inferior llamado “Deleted files”**
 
 
-Recuperar archivos/carpetas eliminadas
+### Recuperar archivos/carpetas eliminadas
 
-Navegaremos hasta la sección Deleted files
+**1. Navegaremos hasta la sección Deleted files**
 
 ![deleted-files](/doc/img/deleted-files.png)
 
-Dentro de esta sección encontramos al lado de cada archivo/carpeta un botón “Restore”, simplemente con hacer click en este, se restaurará el objeto seleccionado y volverá a la ubicación de donde se había eliminado.
+**2. Dentro de esta sección encontramos al lado de cada archivo/carpeta un botón “Restore”, simplemente con hacer click en este, se restaurará el objeto seleccionado y volverá a la ubicación de donde se había eliminado.**
 
 ![deleted-files-2](/doc/img/deleted-files-2.png)
 
@@ -495,7 +493,7 @@ Dentro de esta sección encontramos al lado de cada archivo/carpeta un botón �
 Como se puede apreciar en la imagen de la parte superior, el archivo y la carpeta han sido restaurados.
 
 
-Compartir Archivos y Carpetas 
+### Compartir Archivos y Carpetas 
 
 Mediante nombre de usuario
 
