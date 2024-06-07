@@ -380,7 +380,241 @@ Por último comprobaremos la validez de la configuración, haciendo click en Tes
     ![user-authenticatión-04](/doc/img/user-authenticatión-04.png)
 
 
-  - El último apartado “Expert”, añadiremos el atributo UUID para los usuarios: “entryuuid”, y comprobaremos la configuración, si los pasos se han realizado correctamente, en este punto ya tendríamos finalizada la configuración.
+- En el apartado “Expert”, añadiremos el atributo UUID para los usuarios: “entryuuid”, y comprobaremos la configuración, si los pasos se han realizado correctamente, en este punto ya tendríamos finalizada la configuración.
+
+
+## Manual de Usuario para ownCloud
+
+**Introducción** 
+
+Este manual está diseñado para ayudar a los usuarios a familiarizarse con ownCloud, un sistema de almacenamiento y sincronización de archivos en la nube. Aquí aprenderás a realizar tareas básicas como subir y compartir archivos, colaborar con otros usuarios y configurar la seguridad de tus datos.
+
+### Requisitos previos
+
+Configuraremos de la siguiente forma el archivo /etc/hosts: 
+
+`$ sudo nano /etc/hosts`
+
+![hosts-cliente1](/doc/img/hosts-cliente1.png)
+
+Añadiendo la ip del servidor y el nombre de este ( 192.168.56.50 owncloud.empresa.local )
+
+### Acceso a ownCloud 
+
+Abriremos el navegador y introducimos la URL de ownCloud: 
+
+`owncloud.empresa.local`
+
+![owncloud.empresa.local](/doc/img/owncloud.empresa.local.png)
+
+**Inicio de sesión**
+
+Iniciamos sesión con nuestras credenciales de usuario:
+
+![owncloud-inicio-user1](/doc/img/owncloud-inicio-user1.png)
+
+Cuando un usuario inicia sesión por primera vez, verá esta ventana emergente. Nos indica que también existe la opción de instalar la aplicación, para distintos dispositivos.
+
+![owncloud-ventana-app](/doc/img/owncloud-ventana-app.png)
+
+### Gestión de Archivos
+
+### Subir archivos
+
+Tras cerrar la ventana que aparece al iniciar sesión por primera vez, nos encontramos con el entorno principal de ownCloud.
+
+![entorno-principal-owncloud](/doc/img/entorno-principal-owncloud.png)
+
+**1. Accede al directorio donde deseas subir tu archivo**
+
+**2. Haz click en el botón “Upload” (Subir)**
+
+![upload-file](/doc/img/upload-file.png)
+
+Selecciona el archivo desde tu ordenador y confirma la subida
+
+![upload-seleccion](/doc/img/upload-seleccion.png)
+
+Haz click en el botón “Abrir”,  el archivo ya quedaría subido
+
+![archivo-subido](/doc/img/archivo-subido.png)
+
+Descargar Archivos
+
+Haremos click en los 3 puntos del archivo deseado
+![download-archivo](/doc/img/download-archivo.png)
+
+En el desplegable seleccionamos la opción “Download”
+
+![download-archivo-2](/doc/img/download-archivo-2.png)
+
+Como se aprecia en la imagen, ya tendríamos el archivo descargado.
+
+
+Crear Carpetas
+
+Navegar al directorio donde deseamos crear nuestra carpeta
+Haz click en el icono “+”
+
+![new-file](/doc/img/new-file.png)
+
+En el menú desplegable seleccionamos “Folder”, y introducimos un nombre
+
+![new-folder-crear](/doc/img/new-folder-crear.png)
+
+Haremos click en “Create”, ya estaría creada
+
+![new-folder-creada](/doc/img/new-folder-creada.png)
+
+
+
+
+
+
+Eliminar archivos/carpetas
+
+Haremos click en los tres puntos del archivo/carpeta que deseamos eliminar
+
+![eliminar-archivo-carpeta](/doc/img/eliminar-archivo-carpeta.png)
+
+Presionamos el botón “Delete” y automáticamente se eliminará y enviará al apartado inferior llamado “Deleted files”
+
+
+Recuperar archivos/carpetas eliminadas
+
+Navegaremos hasta la sección Deleted files
+
+![deleted-files](/doc/img/deleted-files.png)
+
+Dentro de esta sección encontramos al lado de cada archivo/carpeta un botón “Restore”, simplemente con hacer click en este, se restaurará el objeto seleccionado y volverá a la ubicación de donde se había eliminado.
+
+![deleted-files-2](/doc/img/deleted-files-2.png)
+
+![restore-realizado](/doc/img/restore-realizado.png)
+
+Como se puede apreciar en la imagen de la parte superior, el archivo y la carpeta han sido restaurados.
+
+
+Compartir Archivos y Carpetas 
+
+Mediante nombre de usuario
+
+Recalcar que para que podamos compartir archivos con un usuario, ese usuario debe haber iniciado sesión en owncloud en alguna ocasión, para que se muestre como existente en ownCloud.
+
+Iniciaremos sesión con “user2” por primera vez para activarlo y que el “user1” pueda compartir carpetas/archivos con el.
+
+Repetiremos los pasos anteriormente mencionados, para acceder a ownCloud con el “user2”.
+
+Una vez iniciada la sesión, la cerraremos e iniciaremos con “user1”.
+
+Compartir Archivos
+
+Navega hasta el directorio donde se encuentre el archivo a compartir.
+Haz click en el icono Compartir, del archivo seleccionado.
+
+![icono-compartir](/doc/img/icono-compartir.png)
+
+Introducimos el nombre del usuario con quien queremos compartir el archivo.
+Como se puede ver en la captura, la opción de compartir ofrece distintas opciones, si hacemos click la tuerca situada al lado del usuario:
+Indicar una fecha de expiración, para que el archivo deje de compartirse con el  otro usuario a partir de una fecha.
+Permisos para compartir el archivo.
+Permisos para editar el archivo.
+Permisos para cambiar el archivo.
+
+![archivo-compartido-user1](/doc/img/archivo-compartido-user1.png)
+
+Si nos fijamos ahora en el archivo podemos ver, que al lado del icono de compartir, indica “Shared” , es decir que se ha compartido.
+
+Cerramos la sesión, haciendo click en “Log out”
+
+![cerrar-sesión-shared](/doc/img/cerrar-sesión-shared.png)
+
+Iniciamos sesión con “user2”
+
+![arch-compartido-user2-comprobacion](/doc/img/arch-compartido-user2-comprobacion.png)
+
+Como vemos, el archivo se ha compartido de forma correcta, y nos indica el usuario que lo ha compartido.
+
+Compartir carpetas
+
+Crearemos la carpeta siguiendo las indicaciones, para crear carpetas.
+Haz click en el icono de compartir.
+Selecciona al usuario con el que compartirás esa carpeta
+
+![compartir-carpeta-user2](/doc/img/compartir-carpeta-user2.png)
+
+Como podemos ver al igual que para compartir archivos, disponemos de diferentes opciones y permisos: 
+
+Indicar una fecha de expiración, para que la carpeta deje de compartirse con el  otro usuario a partir de una fecha.
+Permisos para compartir la carpeta.
+Permisos para editar la carpeta.
+Permisos para crear dentro de la carpeta.
+Permisos para hacer cambios dentro de la carpeta.
+Permisos para eliminar.
+
+Si pulsamos en la “X”, ya se quedaría la carpeta compartida.
+
+![carpeta-shared](/doc/img/carpeta-shared.png)
+
+Para comprobarlo, desde el “user2”, iniciamos sesión.
+
+![carpeta-shared-user2-comprobacion](/doc/img/carpeta-shared-user2-comprobacion.png)
+
+Mediante link público
+
+Compartir archivo/carpeta
+
+Navega hasta el directorio donde se encuentre el archivo/carpeta a compartir.
+Haz click en el icono Compartir, del archivo/carpeta seleccionado.
+Seleccionamos la opción “Public Links”
+
+![shared-public-link-1](/doc/img/shared-public-link-1.png)
+
+Creamos un link público, desde el botón: “Create public link”
+
+![shared-public-link-2](/doc/img/shared-public-link-2.png)
+
+Se desplegará una especie de formulario con diferentes opciones: 
+
+Nombre del link
+Para los archivos : Descargar y Visualizar / Descargar, Visualizar y Editar.
+Para las carpetas: Descargar y Visualizar /  Descargar, Visualizar y Subir contenido / Descargar, Visualizar, Subir contenido y Editar / Recibir archivos de varios destinatarios sin revelar el contenido de la carpeta.
+Agregar una contraseña
+Indicar fecha de expiración
+	
+![formulario-shared-link-relleno](/doc/img/formulario-shared-link-relleno.png)
+
+![form-shared-link-carpeta-relleno](/doc/img/form-shared-link-carpeta-relleno.png)
+
+Haz click en “Share”, ya quedaría compartido
+
+![shared-public-link-3](/doc/img/shared-public-link-3.png)
+
+Como se puede apreciar en la imagen contamos con diferentes opciones: 
+
+Copiar en el portapapeles
+Editar la configuración de cómo lo compartimos
+Compartirla en alguna red social
+Eliminar link
+
+Lo copiaremos en el portapapeles.
+Como se trata de un link público, todo el mundo que lo posee y conoce su contraseña podrá acceder. 
+
+Introducimos el link copiado en el navegador
+
+![public-link-password](/doc/img/public-link-password.png)
+
+Introducimos la contraseña, y hacemos click en el botón “Proceed
+Se nos muestra el contenido para descargar y tenemos acceso a este:
+
+![public-link-acceso-correcto](/doc/img/public-link-acceso-correcto)
+
+
+Estas funcionalidades que hemos visto en el manual de usuario son algunas de las más importantes, existen muchas más que se podrán ver con detalle en el siguiente enlace de la documentación oficial de ownCloud.
+
+
+[10.8_ownCloud_User_Manual](src/10.8_ownCloud_User_Manual.pdf)
+
 
 
 
