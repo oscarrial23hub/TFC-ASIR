@@ -417,35 +417,33 @@ Cuando un usuario inicia sesión por primera vez, verá esta ventana emergente. 
 
 ![owncloud-ventana-app](/doc/img/owncloud-ventana-app.png)
 
-### Gestión de Archivos
-
 ### Subir archivos
 
 Tras cerrar la ventana que aparece al iniciar sesión por primera vez, nos encontramos con el entorno principal de ownCloud.
 
 ![entorno-principal-owncloud](/doc/img/entorno-principal-owncloud.png)
 
-**1. Accede al directorio donde deseas subir tu archivo**
+1. Accede al directorio donde deseas subir tu archivo
 
-**2. Haz click en el botón “Upload” (Subir)**
+2. Haz click en el botón “Upload” (Subir)
 
 ![upload-file](/doc/img/upload-file.png)
 
-**3. Selecciona el archivo desde tu ordenador y confirma la subida**
+3. Selecciona el archivo desde tu ordenador y confirma la subida
 
 ![upload-seleccion](/doc/img/upload-seleccion.png)
 
-**4. Haz click en el botón “Abrir”, el archivo ya quedaría subido**
+4. Haz click en el botón “Abrir”, el archivo ya quedaría subido
 
 ![archivo-subido](/doc/img/archivo-subido.png)
 
 ### Descargar Archivos
 
-**1. Haz click en los tres puntos del archivo deseado**
+1. Haz click en los tres puntos del archivo deseado
 
 ![download-archivo](/doc/img/download-archivo.png)
 
-**2. En el desplegable seleccionamos la opción “Download”**
+2. En el desplegable seleccionamos la opción “Download”
 
 ![download-archivo-2](/doc/img/download-archivo-2.png)
 
@@ -454,37 +452,37 @@ Como se aprecia en la imagen, ya tendríamos el archivo descargado.
 
 ### Crear Carpetas
 
-**1. Navegamos hasta el directorio donde deseamos crear nuestra carpeta**
+1. Navegamos hasta el directorio donde deseamos crear nuestra carpeta
 
-**2. Haz click en el icono “+”**
+2. Haz click en el icono “+”
 
 ![new-file](/doc/img/new-file.png)
 
-**3. En el menú desplegable seleccionamos “Folder”, y introducimos un nombre**
+3. En el menú desplegable seleccionamos “Folder”, y introducimos un nombre
 
 ![new-folder-crear](/doc/img/new-folder-crear.png)
 
-**4. Haremos click en “Create”, ya estaría creada**
+4. Haremos click en “Create”, ya estaría creada
 
 ![new-folder-creada](/doc/img/new-folder-creada.png)
 
 
 ### Eliminar archivos/carpetas
 
-**1. Haremos click en los tres puntos del archivo/carpeta que deseamos eliminar**
+1. Haremos click en los tres puntos del archivo/carpeta que deseamos eliminar
 
 ![eliminar-archivo-carpeta](/doc/img/eliminar-archivo-carpeta.png)
 
-**2. Presionamos el botón “Delete” y automáticamente se eliminará y se redigirá al apartado inferior llamado “Deleted files”**
+2. Presionamos el botón “Delete” y automáticamente se eliminará y se redigirá al apartado inferior llamado “Deleted files”
 
 
 ### Recuperar archivos/carpetas eliminadas
 
-**1. Navegaremos hasta la sección Deleted files**
+1. Navegaremos hasta la sección Deleted files
 
 ![deleted-files](/doc/img/deleted-files.png)
 
-**2. Dentro de esta sección encontramos al lado de cada archivo/carpeta un botón “Restore”, simplemente con hacer click en este, se restaurará el objeto seleccionado y volverá a la ubicación de donde se había eliminado.**
+2. Dentro de esta sección encontramos al lado de cada archivo/carpeta un botón “Restore”, simplemente con hacer click en este, se restaurará el objeto seleccionado y volverá a la ubicación de donde se había eliminado.
 
 ![deleted-files-2](/doc/img/deleted-files-2.png)
 
@@ -493,31 +491,37 @@ Como se aprecia en la imagen, ya tendríamos el archivo descargado.
 Como se puede apreciar en la imagen de la parte superior, el archivo y la carpeta han sido restaurados.
 
 
-### Compartir Archivos y Carpetas 
+### Compartir Archivos y Carpetas Mediante nombre de usuario
 
-Mediante nombre de usuario
+Para que podamos compartir archivos con un usuario, ese usuario debe haber iniciado sesión en owncloud en alguna ocasión, para que se muestre como existente en ownCloud.
 
-Recalcar que para que podamos compartir archivos con un usuario, ese usuario debe haber iniciado sesión en owncloud en alguna ocasión, para que se muestre como existente en ownCloud.
+**Activar Usuario**
 
-Iniciaremos sesión con “user2” por primera vez para activarlo y que el “user1” pueda compartir carpetas/archivos con el.
+Iniciaremos sesión con “user2” por primera vez para activarlo y que el “user1” pueda compartir carpetas/archivos con el. 
 
 Repetiremos los pasos anteriormente mencionados, para acceder a ownCloud con el “user2”.
 
 Una vez iniciada la sesión, la cerraremos e iniciaremos con “user1”.
 
-Compartir Archivos
+### Compartir Archivos
 
-Navega hasta el directorio donde se encuentre el archivo a compartir.
-Haz click en el icono Compartir, del archivo seleccionado.
+1. Navega hasta el directorio donde se encuentre el archivo a compartir.
+
+2. Haz click en el icono Compartir, del archivo seleccionado.
 
 ![icono-compartir](/doc/img/icono-compartir.png)
 
-Introducimos el nombre del usuario con quien queremos compartir el archivo.
+3. Introducimos el nombre del usuario con quien queremos compartir el archivo.
+
 Como se puede ver en la captura, la opción de compartir ofrece distintas opciones, si hacemos click la tuerca situada al lado del usuario:
-Indicar una fecha de expiración, para que el archivo deje de compartirse con el  otro usuario a partir de una fecha.
-Permisos para compartir el archivo.
-Permisos para editar el archivo.
-Permisos para cambiar el archivo.
+
+- Indicar una fecha de expiración, para que el archivo deje de compartirse con el  otro usuario a partir de una fecha.
+
+- Permisos para compartir el archivo.
+
+- Permisos para editar el archivo.
+
+- Permisos para cambiar el archivo.
 
 ![archivo-compartido-user1](/doc/img/archivo-compartido-user1.png)
 
@@ -533,24 +537,31 @@ Iniciamos sesión con “user2”
 
 Como vemos, el archivo se ha compartido de forma correcta, y nos indica el usuario que lo ha compartido.
 
-Compartir carpetas
+### Compartir carpetas
 
-Crearemos la carpeta siguiendo las indicaciones, para crear carpetas.
-Haz click en el icono de compartir.
-Selecciona al usuario con el que compartirás esa carpeta
+1. Crearemos la carpeta siguiendo las indicaciones, para crear carpetas.
+
+2. Haz click en el icono de compartir.
+
+3. Selecciona al usuario con el que compartirás esa carpeta.
 
 ![compartir-carpeta-user2](/doc/img/compartir-carpeta-user2.png)
 
-Como podemos ver al igual que para compartir archivos, disponemos de diferentes opciones y permisos: 
+Al igual que para compartir archivos, disponemos de diferentes opciones y permisos: 
 
-Indicar una fecha de expiración, para que la carpeta deje de compartirse con el  otro usuario a partir de una fecha.
-Permisos para compartir la carpeta.
-Permisos para editar la carpeta.
-Permisos para crear dentro de la carpeta.
-Permisos para hacer cambios dentro de la carpeta.
-Permisos para eliminar.
+- Indicar una fecha de expiración, para que la carpeta deje de compartirse con el  otro usuario a partir de una fecha.
 
-Si pulsamos en la “X”, ya se quedaría la carpeta compartida.
+- Permisos para compartir la carpeta.
+
+- Permisos para editar la carpeta.
+
+- Permisos para crear dentro de la carpeta.
+
+- Permisos para hacer cambios dentro de la carpeta.
+
+- Permisos para eliminar.
+
+Si pulsamos en la “X”, ya quedaría la carpeta compartida.
 
 ![carpeta-shared](/doc/img/carpeta-shared.png)
 
@@ -558,60 +569,181 @@ Para comprobarlo, desde el “user2”, iniciamos sesión.
 
 ![carpeta-shared-user2-comprobacion](/doc/img/carpeta-shared-user2-comprobacion.png)
 
-Mediante link público
 
-Compartir archivo/carpeta
 
-Navega hasta el directorio donde se encuentre el archivo/carpeta a compartir.
-Haz click en el icono Compartir, del archivo/carpeta seleccionado.
-Seleccionamos la opción “Public Links”
+### Compartir archivos/carpetas mediante Link Público 
+
+1. Navega hasta el directorio donde se encuentre el archivo/carpeta a compartir.
+
+2. Haz click en el icono Compartir, del archivo/carpeta seleccionado.
+
+3. Seleccionamos la opción “Public Links”
 
 ![shared-public-link-1](/doc/img/shared-public-link-1.png)
 
-Creamos un link público, desde el botón: “Create public link”
+4. Creamos un link público, desde el botón: “Create public link”
 
 ![shared-public-link-2](/doc/img/shared-public-link-2.png)
 
-Se desplegará una especie de formulario con diferentes opciones: 
+5. Se desplegará una especie de formulario con diferentes opciones: 
 
-Nombre del link
-Para los archivos : Descargar y Visualizar / Descargar, Visualizar y Editar.
-Para las carpetas: Descargar y Visualizar /  Descargar, Visualizar y Subir contenido / Descargar, Visualizar, Subir contenido y Editar / Recibir archivos de varios destinatarios sin revelar el contenido de la carpeta.
-Agregar una contraseña
-Indicar fecha de expiración
+- Nombre del link.
+
+- Para los archivos : Descargar y Visualizar / Descargar, Visualizar y Editar.
+
+- Para las carpetas: Descargar y Visualizar /  Descargar, Visualizar y Subir contenido / Descargar, Visualizar, Subir contenido y Editar / Recibir archivos de varios destinatarios sin revelar el contenido de la carpeta.
+
+- Agregar una contraseña.
+
+- Indicar fecha de expiración.
 	
 ![formulario-shared-link-relleno](/doc/img/formulario-shared-link-relleno.png)
 
 ![form-shared-link-carpeta-relleno](/doc/img/form-shared-link-carpeta-relleno.png)
 
-Haz click en “Share”, ya quedaría compartido
+6. Haz click en “Share”, ya quedaría compartido
 
 ![shared-public-link-3](/doc/img/shared-public-link-3.png)
 
 Como se puede apreciar en la imagen contamos con diferentes opciones: 
 
-Copiar en el portapapeles
-Editar la configuración de cómo lo compartimos
-Compartirla en alguna red social
-Eliminar link
+- Copiar en el portapapeles
 
-Lo copiaremos en el portapapeles.
-Como se trata de un link público, todo el mundo que lo posee y conoce su contraseña podrá acceder. 
+- Editar la configuración de cómo lo compartimos
 
-Introducimos el link copiado en el navegador
+- Compartirla en alguna red social
+
+- Eliminar link
+
+Copiamos el lik en el portapapeles. Como se trata de un link público, todo el mundo que lo posee y conoce su contraseña podrá acceder. 
+
+7. Introducimos el link copiado en el navegador
 
 ![public-link-password](/doc/img/public-link-password.png)
 
-Introducimos la contraseña, y hacemos click en el botón “Proceed
-Se nos muestra el contenido para descargar y tenemos acceso a este:
+8. Introducimos la contraseña, y hacemos click en el botón “Proceed". 
+Se muestra el contenido para descargar y tenemos acceso a este:
 
-![public-link-acceso-correcto](/doc/img/public-link-acceso-correcto)
+![public-link-acceso-correcto](/doc/img/public-link-acceso-correcto.png)
 
 
 Estas funcionalidades que hemos visto en el manual de usuario son algunas de las más importantes, existen muchas más que se podrán ver con detalle en el siguiente enlace de la documentación oficial de ownCloud.
 
 
 [10.8_ownCloud_User_Manual](src/10.8_ownCloud_User_Manual.pdf)
+
+
+## Manual de Administrador
+
+Introducción
+
+Este manual está diseñado para los administradores del sistema ownCloud integrado con LDAP, en él se proporcionan instrucciones detalladas para la gestión de usuarios utilizando el software JXplorer. Incluye también otros aspectos esenciales de la administración de sistemas para asegurar un funcionamiento eficiente y seguro. (en el caso de hacer las copias de seguridad aquí iría el manual para restaurarlas)
+
+Requisitos previos
+
+Acceso a las credenciales del administrador para conectarnos a JXplorer
+JXplorer instalado en la máquina desde donde se gestionan los usuarios
+
+Instalación de JXplorer
+
+Descargar JXplorer desde la página oficial: [JXplorer](https://jxplorer.org/downloads/users.html)
+En sistemas operativos linux, podemos realizar la descarga desde App Center.
+
+Si descargamos el archivo en la página oficial, haremos lo siguiente:
+
+Nos movemos a la carpeta donde se ha descargado
+
+$ cd ~/Descargas
+
+Asignamos permisos de ejecución
+
+$ chmod +x jxplorer-3.3.1.run
+
+Ejecutamos el archivo .run
+
+$ ./jxplorer-3.3.1.2-linux-installer.run
+
+![jxplorer-install](/doc/img/jxplorer-install.png)
+
+Tras esto continuaríamos siguiendo las indicaciones del asistente de instalación.
+
+También podemos realizar la instalación mediante el comando: 
+
+$  sudo apt install jxplorer
+
+Una vez instalado ya podemos empezar a utilizarlo.
+Guía de uso de JXplorer
+
+Abrir JXplorer
+
+Tenemos la opción de iniciarlo desde el terminal:
+
+$ jxplorer
+
+![abrir-jxplorer](/doc/img/abrir-jxplorer.png)
+
+
+Conectar al servidor LDAP
+
+En la ventana de JXplorer, selecciona “File > Connect”
+
+![conectar-jxplorer-1](/doc/img/conectar-jxplorer-1.png)
+
+Se abrirá una ventana, donde tendremos que rellenar los campos necesarios
+
+![form-jxplorer](/doc/img/form-jxplorer.png)
+
+Host: Dirección IP del servidor LDAP.
+Port: 1389
+Base DN: ou=users,dc=empresa,dc=org
+User DN: cn=admin,dc=empresa,dc=local
+Password: adminpassword
+
+Hacemos click en OK para conectarnos.
+
+![inicio-jxplorer](/doc/img/inicio-jxplorer.png)
+
+Crear y Eliminar usuarios
+
+Crear Usuario:
+
+Hacemos click en New:
+![crear-usu-01](/doc/img/crear-usu-01.png)
+
+Introducimos el nombre del usuario que deseamos crear: 
+![crear-usu-02](/doc/img/crear-usu-02.png)
+
+Introducimos los campos necesarios: 
+
+gidNumber = 1002
+homeDirectory = /home/user1
+sn = user1sn
+uid = user1
+uidNumber = 1002
+displayName = user1
+mail = user1@empresa.local
+userPassword = abc123.
+
+![crear-usu-03](/doc/img/crear-usu-03.png)
+
+Para asignar la contraseña, haremos click en userPassword, seleccionaremos “plain” (texto plano)  en el extensible, e introduciremos el password.
+
+![crear-usu-04](/doc/img/crear-usu-04.png)
+
+Para finalizar la creación del usuario, haremos click en Submit. Y el usuario ya estaría creado.
+
+![crear-usu-05](/doc/img/crear-usu-05.png)
+
+Para la creación del resto de usuarios repetiremos los mismos pasos.
+
+![crear-usu-06](/doc/img/crear-usu-06.png)
+
+
+Eliminar Usuario:
+
+Haciendo click en el botón “Delete” eliminamos el usuario deseado, solo tendríamos que confirmarlo en la ventana emergente, presionando “OK”.
+
+![eliminar-usu-01](/doc/img/eliminar-usu-01.png)
 
 
 
