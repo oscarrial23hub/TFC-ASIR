@@ -635,7 +635,7 @@ Estas funcionalidades que hemos visto en el manual de usuario son algunas de las
 
 ## Manual de Administrador
 
-Introducción
+### Introducción
 
 Este manual está diseñado para los administradores del sistema ownCloud integrado con LDAP, en él se proporcionan instrucciones detalladas para la gestión de usuarios utilizando el software JXplorer. 
 
