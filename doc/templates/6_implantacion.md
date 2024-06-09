@@ -385,7 +385,7 @@ Por último comprobaremos la validez de la configuración, haciendo click en Tes
 
 ## Manual de Usuario para ownCloud
 
-**Introducción** 
+### Introducción
 
 Este manual está diseñado para ayudar a los usuarios a familiarizarse con ownCloud, un sistema de almacenamiento y sincronización de archivos en la nube. Aquí aprenderás a realizar tareas básicas como subir y compartir archivos, colaborar con otros usuarios y configurar la seguridad de tus datos.
 
@@ -639,113 +639,123 @@ Estas funcionalidades que hemos visto en el manual de usuario son algunas de las
 
 Este manual está diseñado para los administradores del sistema ownCloud integrado con LDAP, en él se proporcionan instrucciones detalladas para la gestión de usuarios utilizando el software JXplorer. 
 
-Requisitos previos
+### Requisitos previos
 
-Acceso a las credenciales del administrador para conectarnos a JXplorer
-JXplorer instalado en la máquina desde donde se gestionan los usuarios
+- Acceso a las credenciales del administrador para conectarnos a JXplorer
 
-Instalación de JXplorer
+- JXplorer instalado en la máquina desde donde se gestionan los usuarios
 
-Descargar JXplorer desde la página oficial: [JXplorer](https://jxplorer.org/downloads/users.html)
-En sistemas operativos linux, podemos realizar la descarga desde App Center.
+### Instalación de JXplorer
 
-Si descargamos el archivo en la página oficial, haremos lo siguiente:
+Descargar JXplorer desde la página oficial: [JXplorer](https://jxplorer.org/downloads/users.html). 
+ En sistemas operativos linux, podemos realizar la descarga desde App Center.
 
-Nos movemos a la carpeta donde se ha descargado
+#### Si descargamos el archivo en la página oficial, haremos lo siguiente:
 
-$ cd ~/Descargas
+1. Nos movemos a la carpeta donde se ha descargado
 
-Asignamos permisos de ejecución
+`$ cd ~/Descargas`
 
-$ chmod +x jxplorer-3.3.1.run
+2. Asignamos permisos de ejecución
 
-Ejecutamos el archivo .run
+`$ chmod +x jxplorer-3.3.1.run`
 
-$ ./jxplorer-3.3.1.2-linux-installer.run
+3. Ejecutamos el archivo .run
+
+`$ ./jxplorer-3.3.1.2-linux-installer.run`
 
 ![jxplorer-install](/doc/img/jxplorer-install.png)
 
-Tras esto continuaríamos siguiendo las indicaciones del asistente de instalación.
+4. Tras esto continuaríamos siguiendo las indicaciones del asistente de instalación.
 
-También podemos realizar la instalación mediante el comando: 
+#### También podemos realizar la instalación mediante el comando: 
 
-$  sudo apt install jxplorer
+`$  sudo apt install jxplorer`
 
 Una vez instalado ya podemos empezar a utilizarlo.
-Guía de uso de JXplorer
 
-Abrir JXplorer
+### Guía de uso de JXplorer
+
+**Abrir JXplorer**
 
 Tenemos la opción de iniciarlo desde el terminal:
 
-$ jxplorer
+`$ jxplorer`
 
 ![abrir-jxplorer](/doc/img/abrir-jxplorer.png)
 
 
-Conectar al servidor LDAP
+**Conectar al servidor LDAP**
 
-En la ventana de JXplorer, selecciona “File > Connect”
+1. En la ventana de JXplorer, selecciona “File > Connect”
 
 ![conectar-jxplorer-1](/doc/img/conectar-jxplorer-1.png)
 
-Se abrirá una ventana, donde tendremos que rellenar los campos necesarios
+2. Se abrirá una ventana, donde tendremos que rellenar los campos necesarios:
 
 ![form-jxplorer](/doc/img/form-jxplorer.png)
 
-Host: Dirección IP del servidor LDAP.
-Port: 1389
-Base DN: ou=users,dc=empresa,dc=org
-User DN: cn=admin,dc=empresa,dc=local
-Password: adminpassword
+- Host: Dirección IP del servidor LDAP.
 
-Hacemos click en OK para conectarnos.
+- Port: 1389
+
+- Base DN: ou=users,dc=empresa,dc=org
+
+- User DN: cn=admin,dc=empresa,dc=local
+
+- Password: adminpassword
+
+3. Hacemos click en OK para conectarnos.
 
 ![inicio-jxplorer](/doc/img/inicio-jxplorer.png)
 
-Crear y Eliminar usuarios
+### Crear y Eliminar usuarios
 
-Crear Usuario:
+#### Crear Usuario:
 
-Hacemos click en New:
+1. Hacemos click en New:
+
 ![crear-usu-01](/doc/img/crear-usu-01.png)
 
-Introducimos el nombre del usuario que deseamos crear: 
+2. Introducimos el nombre del usuario que deseamos crear: 
+
 ![crear-usu-02](/doc/img/crear-usu-02.png)
 
-Introducimos los campos necesarios: 
+3. Introducimos los campos necesarios: 
 
-gidNumber = 1002
-homeDirectory = /home/user1
-sn = user1sn
-uid = user1
-uidNumber = 1002
-displayName = user1
-mail = user1@empresa.local
-userPassword = abc123.
+- gidNumber = 1002
+
+- homeDirectory = /home/user1
+
+- sn = user1sn
+
+- uid = user1
+
+- uidNumber = 1002
+
+- displayName = user1
+
+- mail = user1@empresa.local
+
+- userPassword = abc123.
 
 ![crear-usu-03](/doc/img/crear-usu-03.png)
 
-Para asignar la contraseña, haremos click en userPassword, seleccionaremos “plain” (texto plano)  en el extensible, e introduciremos el password.
+4. Para asignar la contraseña, haremos click en "userPassword", seleccionaremos “plain” (texto plano)  en el extensible, e introduciremos el password.
 
 ![crear-usu-04](/doc/img/crear-usu-04.png)
 
-Para finalizar la creación del usuario, haremos click en Submit. Y el usuario ya estaría creado.
+5. Para finalizar la creación del usuario, haremos click en Submit. Y el usuario ya estaría creado.
 
 ![crear-usu-05](/doc/img/crear-usu-05.png)
 
-Para la creación del resto de usuarios repetiremos los mismos pasos.
+6. Para la creación del resto de usuarios repetiremos los mismos pasos.
 
 ![crear-usu-06](/doc/img/crear-usu-06.png)
 
-
-Eliminar Usuario:
+#### Eliminar Usuario:
 
 Haciendo click en el botón “Delete” eliminamos el usuario deseado, solo tendríamos que confirmarlo en la ventana emergente, presionando “OK”.
 
 ![eliminar-usu-01](/doc/img/eliminar-usu-01.png)
-
-
-
-
 
