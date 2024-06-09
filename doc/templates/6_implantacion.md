@@ -1,6 +1,6 @@
 # FASE DE IMPLANTACIÓN
 
-En esta fase, desplegaremos el proyecto, instalando y configurando todos los componentes necesarios.
+En esta fase, desplegaremos el proyecto, instalando y configurando todos los componentes necesarios. A continuación tenemos los 3 manuales, el de instalación, usuario y administrador.
 
 ## Manual de instalación
 
