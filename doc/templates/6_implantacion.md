@@ -271,6 +271,104 @@ El comando iniciará los contenedores en segundo plano, descargando la imagen ne
 
 ![compose-openldap](/doc/img/compose-openldap.png)
 
+### Instalación y Configuración de un Servidor DNS con BIND
+
+Configuraremos el servidor DNS utilizando BIND en el servidor Linux para asegurar que los clientes puedan resolver nombres de dominio a través de este servidor.
+
+**1. Actualización del Sistema e Instalación de BIND**
+
+Actualiza la lista de paquetes e instala BIND en tu servidor.
+
+`$ sudo apt update`
+
+`$ sudo apt install bind9`
+
+![bind-instalado](/doc/img/bind-instalado.png)
+
+**2. Configuración de BIND - Editar el archivo "named.conf.local"**
+
+`$ cd /etc/bind`
+
+`$ sudo nano named.conf.local`
+
+![named.conf.local](/doc/img/named.conf.local.png)
+
+Este archivo define la configuración específica para zonas locales. En este caso, define la zona "empresa.local" y especifica que este servidor es el maestro (type master) y proporciona la ubicación del archivo de zona.
+
+**3. Crear el archivo de zona**
+
+Crea el directorio para las zonas si no existe y luego crea y edita el archivo de zona para "empresa.local".
+
+`$ sudo nano zones.empresa.local`
+
+![zones.empresa.local](/doc/img/zones.empresa.local.png)
+
+Este archivo define los registros DNS específicos para la zona "empresa.local". Incluye el registro SOA, que es crucial para la zona, y define registros A (dirección) para el dominio raíz, el servidor de nombres y un subdominio llamado "owncloud".
+
+**4. Reiniciar y Verificar BIND**
+
+Reiniciamos el servicio de BIND para aplicar los cambios y verificar su estado.
+
+`$ sudo systemctl restart bind9`
+
+`$ sudo systemctl status bind9`
+
+![systemctl-bind9](/doc/img/systemctl-bind9.png)
+
+### Configuración del cliente
+
+Para que los clientes utilicen el servidor DNS configurado, siguiendo los siguientes pasos en cada cliente:
+
+**1. Detener y Deshabilitar systemd-resolved**
+
+Esto lo realizamos con el objetivo de evitar conflictos que pueden darse con este servicio.
+
+Detener y deshabilitar el servicio systemd-resolved.
+
+`$ sudo systemctl stop systemd-resolved`
+
+`$ sudo systemctl disable systemd-resolved`
+
+![stop-disabled-resolved](/doc/img/stop-disabled-resolved.png)
+
+**2.Eliminar y Configurar "resolv.conf"**
+
+Elimina el archivo resolv.conf y crea uno nuevo con la dirección del servidor DNS. Esto se hace para evitar problemas por los enlaces simbólicos.
+
+`$ sudo rm /etc/resolv.conf`
+
+`$ sudo nano /etc/resolv.conf`
+
+![eliminar-configurar-resolv](/doc/img/eliminar-configurar-resolv.png)
+
+El archivo "resolv.conf" especifica los servidores DNS que el sistema debe utilizar para la resolución de nombres de dominio. En este caso, se configura para utilizar el servidor DNS configurado previamente.
+
+**3. Configurar NetworkManager**
+
+Editar el archivo de configuración de NetworkManager para que no gestione la configuración de DNS.
+
+`$ sudo nano /etc/NetworkManager/NetworkManager.conf`
+
+Añadir o modificar la sección [main] para que quede así:
+
+![networkmanager](/doc/img/networkmanager.png)
+
+Esta configuración asegura que NetworkManager no sobrescriba el archivo resolv.conf y permita que se utilice la configuración DNS manualmente especificada.
+
+**4. Reiniciar NetworkManager y Verificar systemd-resolved**
+
+`$ sudo systemctl restart NetworkManager`
+
+`$ sudo systemctl status systemd-resolved`
+
+![NetworkManager-status-restart](/doc/img/NetworkManager-status-restart.png)
+
+De esta forma verificamos el correcto funcionamiento: 
+
+![comprobacion-dig](/doc/img/comprobacion-dig.png)
+
+
+
 ### Asignación de IP estática
 
 **1. Configuración de red en VirtualBox:**
