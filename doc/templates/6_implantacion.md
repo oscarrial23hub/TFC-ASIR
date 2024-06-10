@@ -361,7 +361,7 @@ Esta configuración asegura que NetworkManager no sobrescriba el archivo resolv.
 
 `$ sudo systemctl status systemd-resolved`
 
-![NetworkManager-status-restart](/doc/img/NetworkManager-status-restart.png)
+![Network-manager-status](/doc/img/Network-manager-status.png)
 
 De esta forma verificamos el correcto funcionamiento: 
 
