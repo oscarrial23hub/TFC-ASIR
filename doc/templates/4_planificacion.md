@@ -45,7 +45,7 @@ Recursos hardware/software: Servidor y clientes, imagen ISO de Ubuntu.
 
 Recursos humanos: Administrador de sistemas.
 
-Duración: 1 semana.
+Duración: 4 días.
 
 #### Tarea 2: Instalación de Docker
 
@@ -88,7 +88,7 @@ Recursos hardware/software: Equipo de prueba, software de pruebas.
 
 Recursos humanos: Equipo de prueba.
 
-Duración: 3 días.
+Duración: 1 semana.
 
 #### Tarea 2: Integración de ownCloud con OpenLDAP
 
@@ -98,14 +98,17 @@ Recursos hardware/software: Servidor, software de configuración de ownCloud.
 
 Recursos humanos: Especialista en servidores.
 
-Duración: 3 días.
+Duración: 4 días.
 
 ### Tarea 3: Instalación de DNS con BIND
 
 Descripción: Instalar y configurar un servidor DNS con BIND en el servidor Ubuntu para gestionar los nombres de dominio internos.
+
 Recursos hardware/software: Servidor, software de BIND.
+
 Recursos humanos: Administrador de sistemas con conocimientos de DNS.
-Duración: 2 días.
+
+Duración: 3 días.
 
 #### Tarea 4: Configuración de copias de seguridad
 
@@ -115,7 +118,7 @@ Recursos hardware/software: Servidor, software de scripting.
 
 Recursos humanos: Especialista en seguridad informática.
 
-Duración: 1 semana.
+Duración: 3 días.
 
 #### Tarea 5: Desarrollo de documentación
 
@@ -125,7 +128,7 @@ Recursos hardware/software: Ordenador con software de procesamiento de texto y h
 
 Recursos humanos: Especialistas en el proyecto, redactores, diseñadores gráficos si es necesario.
 
-Duración: 3-4 semanas.
+Duración: 6-7 semanas.
 
 ### Diagrama de Gantt
 
