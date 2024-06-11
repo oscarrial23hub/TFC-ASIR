@@ -57,14 +57,20 @@ El sistema estará compuesto por ownCloud como plataforma de almacenamiento en l
 
 ## Análise de riesgos y interesados
 
-Riesgos:
+**Riesgos:**
+
 - Disrupción en la conectividad: Interrupciones en la red local pueden afectar el acceso a los servicios, impactando la productividad.
-- Vulnerabilidades de sguridad: Falta de medidas de seguridad puede exponer los sistemas a riesgos de seguridad.
+
+- Vulnerabilidades de seguridad: Falta de medidas de seguridad puede exponer los sistemas a riesgos de seguridad.
+
 - Fallos de hardware: Las averías en servidores o equipos pueden ocasionar una pérdida temporal de acceso a los datos y servicios.
 
 Interesados:
+
 - Usuarios finales (empleados), los cuales dependen de los servicios para realizar su trabajo diario.
-- Administradores de sistemas, que buscan mantener una buena disponibilidad y seguridad en los sistemas
+
+- Administradores de sistemas, que buscan mantener una buena disponibilidad y seguridad en los sistemas.
+
 - Propietarios de la empresa, interesados en mejorar la productividad y proteger la información de la empresa.
 
 ## Actividades
@@ -72,13 +78,17 @@ Interesados:
 Las actividades necesarias para llevar a cabo el proyecto son las siguientes:
 
 1. Investigación y análisis detallado de los requisitos del sistema, teniendo en cuenta el tamaño y las necesidades específicas de la empresa.
+
 2. Planificación de los requerimientos del proyecto y definir objetivos principales.
+
 3. Configuración y puesta en marcha de ownCloud, LDAP y BIND en la red local de la empresa, asegurando una integración adecuada y un funcionamiento óptimo.
+
 4. Realización de pruebas exhaustivas para garantizar el correcto funcionamiento del sistema y la compatibilidad con el entorno de la empresa.
+
 5. Documentación detallada de todos los procedimientos, configuraciones realizadas, y capacitación del personal en el uso adecuado del sistema.
 
 ## Mejoras futuras
 
-Hay que considerar la posibilidad de ampliar el proyecto en el futuro con nuevas funcionalidades como las siguientes: 
-Implementación de medidas de seguridad adicionales, como autenticación de dos factores. 
-Expansión de la capacidad de almacenamiento para manejar el crecimiento futuro de datos de la empresa.
+El proyecto podría beneficiarse de futuras mejoras que fortalezcan aún más su seguridad y capacidad de manejo de datos. 
+
+Una mejora crucial sería la implementación de copias de seguridad automatizadas para garantizar la integridad de los datos y la capacidad de restaurarlos en caso de pérdida o corrupción. Esto implicaría el desarrollo e implementación de scripts automatizados que realicen copias de seguridad regulares de los volúmenes donde se almacenan los datos, asegurando así la protección continua de los activos de la empresa.
