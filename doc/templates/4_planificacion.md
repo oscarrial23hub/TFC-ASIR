@@ -100,7 +100,14 @@ Recursos humanos: Especialista en servidores.
 
 Duración: 3 días.
 
-#### Tarea 3: Configuración de copias de seguridad
+### Tarea 3: Instalación de DNS con BIND
+
+Descripción: Instalar y configurar un servidor DNS con BIND en el servidor Ubuntu para gestionar los nombres de dominio internos.
+Recursos hardware/software: Servidor, software de BIND.
+Recursos humanos: Administrador de sistemas con conocimientos de DNS.
+Duración: 2 días.
+
+#### Tarea 4: Configuración de copias de seguridad
 
 Descripción: Desarrollar y configurar scripts en Bash para realizar copias de seguridad de los datos en ownCloud.
 
@@ -110,7 +117,7 @@ Recursos humanos: Especialista en seguridad informática.
 
 Duración: 1 semana.
 
-#### Tarea 4: Desarrollo de documentación
+#### Tarea 5: Desarrollo de documentación
 
 Descripción: Elaborar documentación detallada sobre el proyecto, incluyendo manuales de usuario, guías de instalación, configuración y mantenimiento, así como cualquier otra documentación relevante para el equipo de trabajo y los usuarios finales.
 
