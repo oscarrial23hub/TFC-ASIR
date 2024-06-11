@@ -132,7 +132,7 @@ Duración: 6-7 semanas.
 
 ### Diagrama de Gantt
 
-![Diagrama](/doc/img/Diagrama.png)
+![Proyecto_Diagrama](/doc/img/Proyecto_Diagrama.png)
 
 ## Presupuesto
 
