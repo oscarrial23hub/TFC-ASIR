@@ -55,7 +55,7 @@ El uso del sistema ownCloud se centra en proporcionar a los empleados una plataf
 
     - Beneficiarse del cifrado de datos y las políticas de seguridad establecidas por ownCloud.
 
-    - Posibilidad de implementación de copias de seguridad y restaurar archivos según sea necesario. Además de opciones de recuperación ofrecidas por ownCloud.
+    - Implementación de copias de seguridad y restauración de archivos según sea necesario. Además de opciones de recuperación ofrecidas por ownCloud.
 
 ## Sobre el autor
 
