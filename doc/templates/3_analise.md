@@ -1,18 +1,17 @@
 # REQUERIMIENTOS DEL SISTEMA
-Este documento describe los requirimentos para Almacenamiento en la Nube con Own Cloud especificando que funcionalidades ofrecerá y de que forma.
+Este documento describe los requirimentos para Almacenamiento en la Nube con ownCloud especificando que funcionalidades ofrecerá y de que forma.
 
 ## Descripción General
 
-El proyecto consiste en implementar ownCloud medainte un contenedor de docker en un servidor Linux , de forma que sea una opción válida para una empresa de tamaño pequeño, donde se trabajará en local. Además de ownCloud, se configurará un servidor LDAP en Docker para la autenticación de usuarios y un servidor BIND (tambien en Dokcer) para el servicio DNS interno. Esto permitirá a la empresa disponer de un sistema integral de almacenamiento en la nube y autenticación de usuarios, manteniendo el control sobre sus datos en un entorno local.
+El proyecto consiste en implementar ownCloud mediante un contenedor de docker en un servidor Linux , de forma que sea una opción válida para una empresa de tamaño pequeño, donde se trabajará en local. Además de ownCloud, se configurará un servidor LDAP en Docker para la autenticación de usuarios. También se instalará BIND directamente en el servidor para proporcionar el servicio DNS interno. Esto permitirá a la empresa disponer de un sistema integral de almacenamiento en la nube privada y autenticación de usuarios, manteniendo el control sobre sus datos en un entorno local.
 
 ## Funcionalidades
 
- 1. Configuración del servidor de almacenamiento ownCloud: Instalación y configuración de ownCloud como plataforma de almacenamiento en la nube, permitiendo a    
-    los usuarios almacenar, sincronizar y compartir archivos de forma eficiente, manteniendo el control sobre sus datos en un entorno local.
- 2. Configuración del directorio activo (LDAP): Implementación de un servidor LDAP en Docker para la autenticación de usuarios en ownCloud, permitiendo un inicio 
-    de sesión único y centralizado para todos los empleados.
- 3. Configuración del DNS (BIND): Establecimiento de un servidor BIND para la resolución de nombres de dominio dentro de la red local de la empresa, facilitando  
-    el acceso a los recursos internos y mejorando la conectividad dentro de la oficina.
+ 1. Configuración del servidor de almacenamiento ownCloud: Instalación y configuración de ownCloud como plataforma de almacenamiento para la nube privada, permitiendo a los usuarios almacenar, sincronizar y compartir archivos de forma eficiente, manteniendo el control sobre sus datos en un entorno local.
+
+ 2. Configuración del directorio activo (LDAP): Implementación de un servidor LDAP en Docker para la autenticación de usuarios en ownCloud, permitiendo un inicio de sesión único y centralizado para todos los empleados.
+
+ 3. Configuración del DNS (BIND): Establecimiento de un servidor BIND para la resolución de nombres de dominio dentro de la red local de la empresa, facilitando el acceso a los recursos internos y mejorando la conectividad dentro de la oficina.
  
 ## Requerimientos no funcionales
 
@@ -26,16 +25,31 @@ Administrador del Sistema: Encargado de la configuración y administración de o
 
 Usuarios Finales: Empleados de la empresa que utilizarán ownCloud para almacenar, sincronizar y compartir archivos, autenticándose a través del servidor LDAP y accediendo a recursos internos mediante el servidor DNS.
 
-
 ## Evaluación de la viabilidade técnica del proyecto
 
 ### Hardware requerido
 
-Utilización de hardware estándar de oficina, como servidores de bajo coste o incluso equipos de escritorio, para alojar ownCloud, LDAP y BIND.
+Dado que todos los servicios se ejecutarán en un mismo servidor y ownCloud y LDAP estarán en contenedores Docker, mientras que BIND se instalará localmente, con un hardware como el que se ve a continuación, tendríamos más que suficiente.
+
+- Procesador: Intel Xeon E-2314
+
+- Memoria RAM: 8 GB DDR4
+
+- Almacenamiento: 1x HDD de 1000 GB (SATA, 7200 RPM)
+
+- Red: Tarjeta de red Gigabit Ethernet (2x puertos LAN)
+
+- Fuente de Alimentación: 300W 
+
+- Sistema Operativo: Ubuntu Server 20.04 LTS 
+
+Como componentes adicionales, podría ser de utilidad un sistema de alimentación ininterrumpida. 
+
+- SAI de 650 VA
 
 ### Software
 
-Implementación de ownCloud, LDAP y BIND en sistemas operativos Linux para servidores, utilizando tecnologías de virtualización como Docker para simplificar la gestión.
+Implementación de ownCloud, LDAP y BIND en sistemas operativos Linux para servidores, utilizando tecnologías de virtualización como Docker para simplificar la gestión y empleando JXplorer a la hora de gestionar todo lo relacionado con LDAP.
 
 ## Arquitectura del sistema
 
