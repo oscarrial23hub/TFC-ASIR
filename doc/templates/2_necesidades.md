@@ -8,13 +8,13 @@ Vemos necesaria la puesta en marcha de un proyecto como este, debido a que en la
 
 Las soluciones comerciales pueden no ofrecer el nivel de seguridad y control para cumplir con las regulaciones y proteger la propiedad intelectual de la empresa. Por estas razones es necesaria una solución personalizada que garantice una buena protección de los datos empresariales.
 
-El objetivo general que persigue este proyecto es que mediante ownCloud, podamos proporcionar un almacenamiento en la nube que se ajuste perfectamente a los estándares de seguridad y privaciadad requeridos por cada empresa, dandoles control total sobre los datos y garantizando su integridad.
+El objetivo general que persigue este proyecto es que mediante ownCloud, podamos proporcionar un almacenamiento en la nube privada que se ajuste perfectamente a los estándares de seguridad y privacidad requeridos por cada empresa, ofreciendo control total sobre los datos y garantizando su integridad.
 
 ## Objetivos Generales del proyecto
 
 Para responder a la necesidad de un almacenamiento en la nube seguro y controlado, se busca implementar un servidor de ownCloud con las configuraciones adecuadas. Este servidor proporcionará la seguridad y el control necesarios sobre los datos empresariales. La solución propuesta busca cambiar el estado actual mediante la oferta de un sistema de almacenamiento que cumpla con requisitos mínimos de flexibilidad, seguridad y control.
 
-Desde nuestra posición, estamos capacitados para ofrecer una solucion personalizada que se adapte a las necesidades específicas de cada empresa. No solo nos enfocamos en la implementación de ownCloud, sino que también propocionamos un soporte continuo que facilita una adaptación cómoda para las empreasas. Esta personalización y soporte aseguran que cada empresa pueda maximizar el uso de la plataforma según sus necesidades específicas.
+Desde nuestra posición, estamos capacitados para ofrecer una solucion personalizada que se adapte a las necesidades específicas de cada empresa. No solo nos enfocamos en la implementación de ownCloud, sino que también propocionamos un soporte continuo que facilita una adaptación cómoda para las empresas. Esta personalización y soporte aseguran que cada empresa pueda maximizar el uso de la plataforma según sus necesidades específicas.
     
 Para lograr estos objetivos, se emplearán diversos medios, actividades y recursos. Los recursos incluyen servidores dedicados o máquinas virtuales para alojar ownCloud, bases de datos para almacenar la información de manera segura, y contenedores Docker para facilitar la implementación y gestión de ownCloud. 
 
@@ -28,8 +28,7 @@ Además, se utilizarán equipos informáticos, tanto ordenadores portátiles com
 
 - Configuración y puesta en marcha de los servidores y las bases de datos.
 
-- Implementación de ownCloud, incluyendo la configuración de usuarios y grupos, así como la sincronización de      
-archivos.
+- Implementación de ownCloud, incluyendo la configuración de usuarios y grupos, así como la sincronización de archivos.
     
 - Establecimiento de políticas de seguridad robustas, como el cifrado de datos y la configuración de SSL/TLS.
     
@@ -44,25 +43,25 @@ Para llevar a cabo este proyecto, se empleará una metodología de gestión de p
 Se establecerán hitos y se realizarán seguimientos regulares del progreso del proyecto, lo cual garantizará una gestión efectiva de los recursos y una fácil adaptación a los cambios que puedan surgir durante el proceso.
 
 
-Para llevar a cabo este proyecto, se empleará una metodología de gestión de proyectos que incluirá fases de planificación, ejecución y control. Esta metodología permitirá una ejecución eficiente y orgnaizada del proyecto. Se establecerán hitos y se realizarán seguimientos regulares del progreso del proyecto, lo cual garantizará una gestión efectiva de los recursos y una fácil adaptación a los cambios que pueden surgir durante el proceso.
+Para llevar a cabo este proyecto, se empleará una metodología de gestión de proyectos que incluirá fases de planificación, ejecución y control. Esta metodología permitirá una ejecución eficiente y organizada del proyecto. Se establecerán hitos y se realizarán seguimientos regulares del progreso del proyecto, lo cual garantizará una gestión efectiva de los recursos y una fácil adaptación a los cambios que pueden surgir durante el proceso.
 
-El equipo necesario para realizar el proyecto con éxito estará compuesto por personal de TI con experiencia en administración de servidores Linux. Este personal se encargará de la configuración e implementación de ownCloud. Además, se requerirá personal capacitado para formar a los usuarios finales, asegurando una correcta adopción y uso de la plataforma.
+El equipo necesario para realizar el proyecto con éxito estará compuesto por personal de TI con experiencia en administración de servidores Linux. Este personal se encargará de la configuración e implementación de ownCloud, LDAP y BIND. Además, se requerirá personal capacitado para formar a los usuarios finales, asegurando una correcta adopción y uso de la plataforma.
 
 El plazo estimado para completar el proyecto es de aproximadamente dos meses. Sin embargo, es posible que el tiempo necesario sea mayor al tiempo disponible. A pesar de esto, se considera que es factible lograr los objetivos del proyecto dentro del tiempo previsto, siempre que se realice un esfuerzo constante y organizado.
 
 ## Posibilidades de comercialización (viabilidad, competidores…).
+
 **Viabilidad**
 
 En cuanto a la viabilidad técnica del proyecto, se considera que disponemos de los recursos humanos y medios de producción necesarios. Contamos con los conocimientos técnicos necesarios para llevar a cabo el proyecto y la materia prima requerida se limita a disponer de un ordenador portátil y conectividad a internet. Las instalaciones necesarias están cubiertas, ya que los softwares que utilizaremos son mayoritariamente gratuitos. 
      
-No debería haber impedimentos técnicos significativos que dificulten el proceso productivo. Aunque podrían surgir problemas de recursos debido al uso de máquinas virtuales en el ordenador portátil, estos pueden mitigarse utilizando contenedores Docker para los servidores de ownCloud y las bases de datos, lo que ayuda a reducir costes.
+No debería haber impedimentos técnicos significativos que dificulten el proceso productivo. Aunque podrían surgir problemas de recursos debido al uso de máquinas virtuales en el ordenador portátil, estos pueden mitigarse utilizando contenedores Docker para los servidores de ownCloud/LDAP y las bases de datos, lo que ayuda a reducir costes.
 
 Desde una perspectiva económica, los beneficios del proyecto son claramente superiores a los costes. Los recursos necesarios para el proyecto, incluyendo hardware básico, acceso a internet y software gratuito, mantienen los costos bajos. 
 
 Además, existen oportunidades de financiación a través de subvenciones, como las disponibles en Galicia bajo el programa PEL, que están destinadas a proyectos de esta naturaleza.
         
 
-  
 **Competencia**
 
 En el mercado actual, la competencia incluye plataformas establecidas como Dropbox, Google Drive, Microsoft OneDrive y Amazon Web Services (AWS). Cada una de estas plataformas tiene características distintivas que las hacen atractivas para diferentes tipos de usuarios. 
@@ -81,7 +80,7 @@ Para la promoción de este proyecto, se han seleccionado varias técnicas que in
 
 > **Redes Sociales** como Facebook, Twitter, LinkedIn, e Instagram ofrecen una amplia cobertura y permiten interactuar con la audiencia. Permitiendo compartir contenido relevante sobre ownCloud y construyendo una comunidad en línea.
 
-> La creación y optimización de una **página web** también es fundamental. Una página bien diseñada proporciona información detallada sobre ownCloud, integra estrategias de SEO para mejorar el posicionamiento en buscadores y captura leads mediante formularios y recursos descargables. 
+> La creación de una **página web** también es fundamental. Una página bien diseñada proporciona información detallada sobre ownCloud, integra estrategias de SEO para mejorar el posicionamiento en buscadores y captura leads mediante formularios y recursos descargables. 
 Esto no solo informa a los visitantes sobre los beneficios de ownCloud, sino que también convierte a los visitantes en clientes potenciales.
 
 > Las **plataformas multimedia** como YouTube, Vimeo e Instagram son ideales para compartir videos demostrativos, tutoriales y testimonios de clientes. Estos contenidos visuales generan interés y aumentan la visibilidad de ownCloud, aprovechando el poder del video marketing para atraer y retener a la audiencia.
