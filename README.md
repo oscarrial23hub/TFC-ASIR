@@ -10,7 +10,7 @@ Con un enfoque en la seguridad y la privacidad, este proyecto aborda las necesid
 
 **Título**
 
-> **Almacenamiento en la nube con OwnCloud**
+> **Almacenamiento en uan nube privada con OwnCloud**
 
 **Subtítulo**
 
