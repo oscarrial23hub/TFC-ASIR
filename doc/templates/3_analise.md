@@ -65,7 +65,7 @@ El sistema estará compuesto por ownCloud como plataforma de almacenamiento en l
 
 - Fallos de hardware: Las averías en servidores o equipos pueden ocasionar una pérdida temporal de acceso a los datos y servicios.
 
-Interesados:
+**Interesados:**
 
 - Usuarios finales (empleados), los cuales dependen de los servicios para realizar su trabajo diario.
 
