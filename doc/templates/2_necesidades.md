@@ -2,7 +2,7 @@
 
 ## Necesidades detectadas que cubre el sistema a desarrollar
 
-En los entornos empresariales modernos, la necesidad de un almacenamiento en la nube seguro y controlado es crucial.  Y en ocasriones los servicios comerciales de almacenamiento en la nube pueden no cuplir con los estándares de seguridad y privacidad requeridos por las empresas.
+En los entornos empresariales modernos, la necesidad de un almacenamiento en la nube privada que resulte seguro y controlado es crucial.  Y en ocasriones los servicios comerciales de almacenamiento en la nube pueden no cuplir con los estándares de seguridad y privacidad requeridos por las empresas.
 
 Vemos necesaria la puesta en marcha de un proyecto como este, debido a que en la acutalidad las empresas tienen una gran dependencia de la nube para almacenar datos sensibles y confidenciales, algo que implica un riesgo significativo para la seguridad. 
 
