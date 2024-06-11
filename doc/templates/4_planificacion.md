@@ -128,7 +128,7 @@ Recursos hardware/software: Ordenador con software de procesamiento de texto y h
 
 Recursos humanos: Especialistas en el proyecto, redactores, diseñadores gráficos si es necesario.
 
-Duración: 6-7 semanas.
+Duración: 6 semanas.
 
 ### Diagrama de Gantt
 
@@ -138,8 +138,8 @@ Duración: 6-7 semanas.
 
 | **MATERIALES**| **COSTE** |
 |--|--|
-|Ordenador con Ubuntu Server Instalado |1.850€|
-|Mano de Obra|2.500€|
+|Dell PowerEdge T150 Intel Xeon E-2314/8G/1TB |789€|
+|Mano de Obra|5.500€|
 | **COSTE TOTAL**| **4.350€**|
 
 ### WEBGRAFÍA
