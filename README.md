@@ -1,6 +1,6 @@
 # Proyecto fin de ciclo
 
-Este proyecto ofrece una solución integral para empresas que necesitan un almacenamiento en la nube seguro y controlado. 
+Este proyecto ofrece una solución integral para empresas que necesitan un almacenamiento seguro y controlado en su nube privada.
 
 A través de la implementación de OwnCloud en un entorno empresarial, se busca proporcionar una plataforma confiable para almacenar, sincronizar y compartir archivos, manteniendo el control total sobre los datos sensibles de la empresa. 
 
@@ -17,15 +17,15 @@ Con un enfoque en la seguridad y la privacidad, este proyecto aborda las necesid
 > **Solución segura y personalizada para el almacenamiento empresarial en una nube privada.**
 
 
-Este proyecto tiene como objetivo la implementación y configuración de ownCloud en un entorno empresarial, proporcionando una solución de almacenamiento en la nube segura, flexible y eficiente. ownCloud es una plataforma de código abierto que permite a las empresas almacenar, sincronizar y compartir archivos mientras mantienen el control total sobre sus datos. La necesidad de un almacenamiento en la nube seguro y controlado es crítica en los entornos empresariales modernos, donde los servicios comerciales pueden no cumplir con los estándares de seguridad y privacidad requeridos.
+Este proyecto tiene como objetivo la implementación y configuración de ownCloud en un pequeño entorno empresarial, proporcionando una solución de almacenamiento en una nube privada segura, flexible y eficiente. ownCloud es una plataforma de código abierto que permite a las empresas almacenar, sincronizar y compartir archivos mientras mantienen el control total sobre sus datos. La necesidad de un almacenamiento seguro y controlado es crítica en los entornos empresariales modernos, donde los servicios comerciales pueden no cumplir con los estándares de seguridad y privacidad requeridos.
 
-El proyecto abarca desde la instalación de ownCloud en un servidor Linux utilizando tecnologías de virtualización y contenedores Docker, hasta la configuración de un servidor LDAP para la autenticación de usuarios y un servidor DNS con BIND para la resolución de nombres dentro de la red local. Se enfoca en asegurar la integridad y seguridad de los datos mediante políticas robustas de seguridad, cifrado de datos y conexiones SSL/TLS. Además, se incluyen medidas de respaldo y recuperación para garantizar la disponibilidad continua de la información.
+El proyecto abarca desde la instalación de ownCloud en un servidor Linux utilizando tecnologías de virtualización y contenedores Docker, hasta la configuración de un servidor LDAP para la autenticación de usuarios y un servidor DNS con BIND para la resolución de nombres dentro de la red. Se enfoca en asegurar la integridad y seguridad de los datos mediante políticas robustas de seguridad, cifrado de datos y conexiones SSL/TLS. Además, se incluyen medidas de respaldo y recuperación para garantizar la disponibilidad continua de la información.
 
 El desarrollo de este proyecto no solo cubre una necesidad empresarial fundamental, sino que también abre oportunidades de negocio, ofreciendo una solución personalizable que puede ser comercializada a empresas que buscan mejorar su gestión de datos. Se realizarán pruebas exhaustivas para asegurar el correcto funcionamiento del sistema, y se proporcionará documentación detallada y capacitación al personal para una correcta adopción y uso de la plataforma.
 
 ## Instalación / Puesta en marcha
 
-Para poner en marcha el sistema, se requiere un servidor Ubuntu Server,en mi caso sin interfaz gráfica y con conexión a internet. La instalación y puesta en marcha de este proyecto comienza con la preparación de un servidor Ubuntu Server sin interfaz gráfica. También será necesario disponer de conexión a internet. Seguidamente se instala Docker para facilitar la gestión de contenedores, los cuales se configurarán para ownCloud y OpenLDAP utilizando Dockerfiles.
+Para poner en marcha el sistema, se requiere un servidor Ubuntu Server,en este caso no inclye interfaz gráfica y debe dsiponer de conexión a internet para la realización de algunas instalaciones. Lo principal para poner en marcha el proyecto es instalar Docker para facilitar la gestión de contenedores, los cuales se configurarán para ownCloud y OpenLDAP utilizando Dockerfiles. Y ya posteriormente se realizará la implementación del servicio de DNS.
 
 ## Uso
 
@@ -37,7 +37,7 @@ El uso del sistema ownCloud se centra en proporcionar a los empleados una plataf
 
     - Iniciar sesión en ownCloud mediante sus credenciales LDAP.
 
-    - Acceder a sus archivos desde cualquier dispositivo conectado a la red local o a través de una conexión segura.
+    - Acceder a sus archivos desde cualquier dispositivo conectado a la red privada, que disponga de DNS configurado correctamente.
 
 2. Gestión de archivos:
 
@@ -53,9 +53,9 @@ El uso del sistema ownCloud se centra en proporcionar a los empleados una plataf
 
 4. Seguridad:
 
-    - Beneficiarse del cifrado de datos y las políticas de seguridad establecidas.
+    - Beneficiarse del cifrado de datos y las políticas de seguridad establecidas por ownCloud.
 
-    - Realizar copias de seguridad y restaurar archivos según sea necesario.
+    - Posibilidad de implementación de copias de seguridad y restaurar archivos según sea necesario. Además de opciones de recuperación ofrecidas por ownCloud.
 
 ## Sobre el autor
 
@@ -96,5 +96,9 @@ Desarrollando nuevas interfaces y plugins para ampliar la funcionalidad del proy
 [Manual de docker](https://docs.docker.com/manuals/)
 
 [Manual ownCloud](https://doc.owncloud.com/)
+
+[Manual openLDAP](https://www.openldap.org/doc/admin26/)
+
+[Manual BIND](https://bind9.readthedocs.io/en/v9.18.27/)
 
 [GNU Free Documentation License Version 1.3](https://www.gnu.org/licenses/fdl-1.3.en.html#license-text)
