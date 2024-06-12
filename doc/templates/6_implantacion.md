@@ -567,7 +567,40 @@ Cuando se realiza la copia obtendremos estes archivos:
 
 En el caso de querer restaurar las copias de seguridad si se produjese algún fallo utilizariamos los siguientes comandos: 
 
+1. Detener los contenedores: 
 
+  `$ docker stop owncloud_server ldap_openldap_1 owncloud_mariadb`
+
+
+2. Restaurar los volúmenes desde los archivos de copia de seguridad
+
+- LDAP:
+
+  `$ tar -xzf /home/oscar/backups/ldap_backup_YYYY-MM-DD.tar.gz -C /var/lib/docker/volumes/ldap_openldap_data/_data/`
+
+- ownCloud Files:
+
+  `$ tar -xzf /home/oscar/backups/owncloud_files_backup_YYYY-MM-DD.tar.gz -C /var/lib/docker/volumes/owncloud_files/_data/`
+
+- ownCloud Server:
+
+  `$ tar -xzf /home/oscar/backups/owncloud_server_backup_YYYY-MM-DD.tar.gz -C /var/lib/docker/volumes/owncloud_server/_data/`
+
+Nota! Debemos cambiar la fecha por la correspondiente a esa copia de seguridad.
+
+- Restaurar Base de Datos: 
+
+  Iniciar contenedor: 
+
+  `$ docker start owncloud_mariadb`
+
+  Restauración Base de Datos: 
+
+  `$ cat /home/oscar/backups/owncloud_mysql_backup_YYYY-MM-DD.sql | docker exec -i owncloud_mariadb /usr/bin/mysql -u root --password=owncloud owncloud`
+
+3. Reiniciar contenedores: 
+
+`$ docker start owncloud_server ldap_openldap_1 owncloud_mariadb`
 
 ## Manual de Usuario para ownCloud
 
