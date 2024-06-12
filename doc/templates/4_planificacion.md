@@ -118,7 +118,7 @@ Recursos hardware/software: Servidor, software de scripting.
 
 Recursos humanos: Especialista en seguridad informática.
 
-Duración: 3 días.
+Duración: 1 semana.
 
 #### Tarea 4: Desarrollo de documentación
 
