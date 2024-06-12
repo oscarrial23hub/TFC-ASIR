@@ -487,16 +487,6 @@ Por último comprobaremos la validez de la configuración, haciendo click en Tes
 
 Este manual está diseñado para ayudar a los usuarios a familiarizarse con ownCloud, un sistema de almacenamiento y sincronización de archivos en la nube. Aquí aprenderás a realizar tareas básicas como subir y compartir archivos, colaborar con otros usuarios y configurar la seguridad de tus datos.
 
-### Requisitos previos
-
-Configuraremos de la siguiente forma el archivo /etc/hosts: 
-
-`$ sudo nano /etc/hosts`
-
-![hosts-cliente1](/doc/img/hosts-cliente1.png)
-
-Añadiendo la ip del servidor y el nombre de este ( 192.168.56.50 owncloud.empresa.local )
-
 ### Acceso a ownCloud 
 
 Abriremos el navegador y introducimos la URL de ownCloud: 
