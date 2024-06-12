@@ -2,11 +2,13 @@
 
 ## Arquitectura
 
-La arquitectura de este proyecto está diseñada alrededor de un núcleo central dentro de la red interna de la empresa. En este núcleo se encuentra el servidor principal, que aloja dos contenedores esenciales: uno para ownCloud y otro para LDAP. Estos contenedores actúan como los pilares fundamentales del sistema, proporcionando almacenamiento en la nube y autenticación de usuarios respectivamente.
+La arquitectura de este proyecto está diseñada alrededor de un núcleo central dentro de la red interna de la empresa. En este núcleo se encuentra el servidor principal, que aloja dos contenedores esenciales: uno para ownCloud y otro para LDAP. Estos contenedores actúan como los pilares fundamentales del sistema, proporcionando almacenamiento en la nube privada y autenticación de usuarios respectivamente.
 
 El servidor ownCloud es accesible para los clientes dentro de la oficina, lo que les permite almacenar, sincronizar y compartir archivos de manera eficiente. Este componente centraliza la gestión de datos, ofreciendo a los usuarios un acceso fácil y seguro a sus archivos desde cualquier dispositivo dentro de la red interna.
 
-Por otro lado, el servidor LDAP desempeña un papel crucial en la autenticación de usuarios. Este verifica las credenciales de acceso de los usuarios antes de permitirles acceder al servidor ownCloud. Esto garantiza un nivel adicional de seguridad y control sobre quién puede acceder a los datos almacenados en la nube.
+Por otro lado, el servidor LDAP desempeña un papel crucial en la autenticación de usuarios. Este verifica las credenciales de acceso de los usuarios antes de permitirles acceder al servidor ownCloud. Esto garantiza un nivel adicional de seguridad y control sobre quién puede acceder a los datos almacenados en la nube privada.
+
+Y también contamos con el servidor DNS, el cual se encargará de traducir los nombres de dominio en IPs , para que lo identifiquen los equipos de la red.
 
 
 ![Servidor](/doc/img/Servidor.png)
@@ -40,7 +42,7 @@ Y esta es la interfaz que nos permite administrar LDAP:
 
 > **ownCloud**
 
-OwnCloud ofrece una interfaz web intuitiva para el acceso y la gestión de los archivos en la nube.
+OwnCloud ofrece una interfaz web intuitiva para el acceso y la gestión de los archivos en la nube privada.
 
 Nos proporciona diferentes vistas y herramientas tanto para administradores como para usuarios finales. Los administradores pueden gestionar permisos, usuarios y configuraciones del sistema, mientras que los usuarios pueden subir, descargar y compartir archivos.
 
@@ -64,7 +66,7 @@ Interfaz usuario final:
 **Interfaz de Linea de Comandos (CLI)**
 > **PuTTY**
 
-PuTTY es un cliente de terminal que nos permite la conexión remota al servidor mediante el protocolo SSH. 
+PuTTY es un cliente de terminal que nos permite la conexión remota al servidor mediante el protocolo SSH, este es mu utilizado para Windows, existen otros softwares similares como Remmina para Linux. 
 
 Lo utilizaremos para poder acceder a nuestra máquina, resulta una herramienta cómoda si trabajas con servidores Ubuntu desde Windows como es mi caso, y desde el gestionaremos Docker y lo configuraremos.
 
