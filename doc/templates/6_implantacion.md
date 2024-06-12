@@ -305,6 +305,15 @@ Crea el directorio para las zonas si no existe y luego crea y edita el archivo d
 
 Este archivo define los registros DNS específicos para la zona "empresa.local". Incluye el registro SOA, que es crucial para la zona, y define registros A (dirección) para el dominio raíz, el servidor de nombres y un subdominio llamado "owncloud".
 
+**Opcionalmente** configuraremos el archivo named.conf.options. (Nosotros no contamos con salida a internet, por lo que no va a cambiar nada del funcionamiento)
+
+Configuramos los forwarders, ya que cuando un servidor DNS configurado con forwarders recibe una consulta para la que no tiene una respuesta en su propia base de datos (o cache), reenviará esa consulta a uno o más servidores DNS externos especificados como forwarders. En la siguiente imagen se puede ver como indicamos los DNS de google. 
+
+`$ sudo nano named.conf.options `
+
+![named.conf.options](/doc/img/named.conf.options.png)
+
+
 **4. Reiniciar y Verificar BIND**
 
 Reiniciamos el servicio de BIND para aplicar los cambios y verificar su estado.
