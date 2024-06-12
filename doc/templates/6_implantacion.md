@@ -377,7 +377,6 @@ De esta forma verificamos el correcto funcionamiento:
 ![comprobacion-dig](/doc/img/comprobacion-dig.png)
 
 
-
 ### Asignación de IP estática
 
 **1. Configuración de red en VirtualBox:**
@@ -601,6 +600,7 @@ Nota! Debemos cambiar la fecha por la correspondiente a esa copia de seguridad.
 **5. Reiniciar contenedores:**
 
 `$ docker start owncloud_server ldap_openldap_1 owncloud_mariadb`
+
 
 
 ## Manual de Usuario para ownCloud
@@ -842,6 +842,62 @@ Estas funcionalidades que hemos visto en el manual de usuario son algunas de las
 
 [10.8_ownCloud_User_Manual](src/10.8_ownCloud_User_Manual.pdf)
 
+
+### Añadir la Aplicación de Escritorio de ownCloud
+
+Disponiendo de conexión a Internet descargaremos la aplicación.
+
+**1. Descargar la Aplicación: **
+
+- Visita la página oficial de descargas de ownCloud: [ownCloud Desktop Client](https://owncloud.com/desktop-app/).
+
+- Selecciona el instalador correspondiente a tu sistema operativo (Windows, macOS, Linux). Y descargamos AppImage 
+
+![descarga-owncloud](/doc/img/descarga-owncloud.png)
+
+**2. Instalar la Aplicación:**
+
+Abrimos un terminal y introducimos los siguientes comandos: 
+
+`$ wget -nv https://download.owncloud.com/desktop/ownCloud/stable/latest/linux/Ubuntu_23.10/Release.key -O - | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/owncloud-client.gpg > /dev/null`
+
+`$ sudo apt update`
+
+`$ sudo apt install apt-transport-https`
+
+`echo 'deb https://download.owncloud.com/desktop/ownCloud/stable/latest/linux/Ubuntu_23.10/ /' | sudo tee -a /etc/apt/sources.list.d/owncloud-client.list`
+
+`$ sudo apt update`
+
+`$ sudo apt install owncloud-client`
+
+![owncloud-desktop](/doc/img/owncloud-desktop.png)
+
+- Abrimos la aplicación de ownCloud.
+
+- Ingresamos la URL del servidor ownCloud.
+
+En este caso lo realizaremos con http en vez de https, ya que no tenemos configurado un certificado.
+
+Cuando nos salga una ventana de advertencia, aceptaremos y continuaremos.
+
+![direccion-server](/doc/img/direccion-server.png)
+
+- Proporcionar credenciales de usuario.
+
+![credenciales-app](/doc/img/credenciales-app.png)
+
+- Seleccionar las carpetas que deseas sincronizar entre tu dispositivo y el servidor ownCloud.
+
+![user1config-avanzada](/doc/img/user1config-avanzada.png)
+
+Tras finalizar, tendremos sincronizados los archivos, de forma que cualquier cambio lo tendremos tanto en la nube como en local.
+
+![archivos-sincronizados](/doc/img/archivos-sincronizados.png)
+
+Cualquier nuevo archivo, se sincroniza de forma que podemos acceder a el desde la nube también.
+
+![archivos-sincronizados-2](/doc/img/archivos-sincronizados-2.png)
 
 ## Manual de Administrador
 
