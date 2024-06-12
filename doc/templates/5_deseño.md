@@ -9,7 +9,7 @@ El servidor ownCloud es accesible para los clientes dentro de la oficina, lo que
 Por otro lado, el servidor LDAP desempeña un papel crucial en la autenticación de usuarios. Este verifica las credenciales de acceso de los usuarios antes de permitirles acceder al servidor ownCloud. Esto garantiza un nivel adicional de seguridad y control sobre quién puede acceder a los datos almacenados en la nube.
 
 
-![Arquitectura](/doc/img/Arquitectura.png)
+![Servidor](/doc/img/Servidor.png)
 
 ## Casos de uso 
 
