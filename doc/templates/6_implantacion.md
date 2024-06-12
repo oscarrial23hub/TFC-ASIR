@@ -490,6 +490,29 @@ Por último comprobaremos la validez de la configuración, haciendo click en Tes
 - En el apartado “Expert”, añadiremos el atributo UUID para los usuarios: “entryuuid”, y comprobaremos la configuración, si los pasos se han realizado correctamente, en este punto ya tendríamos finalizada la configuración.
 
 
+### Configuración de copias de seguridad
+
+**Introducción**
+
+Utilizamos un script de Bash diseñado para realizar copias de seguridad de los volúmenes de Docker utilizados por los contenedores de ownCloud y LDAP. La copia de seguridad incluye los datos almacenados en los volúmenes de Docker y un volcado de la base de datos MySQL.
+
+**Pasos para la configuración y ejecución de copias de seguridad**
+
+**1. Crear el directorio de copias de seguridad:**
+
+Asegúrate de que el directorio donde se almacenarán las copias de seguridad existe. Si no, créalo:
+
+`$ mkdir -p /home/oscar/backups`
+
+**2. Configurar el script de copia de seguridad:**
+
+Crea un archivo de script con el siguiente contenido y guárdalo.
+
+`$ nano backup_script.sh`
+
+![seguridad-script](/doc/img/seguridad-script.png
+)
+
 ## Manual de Usuario para ownCloud
 
 ### Introducción
