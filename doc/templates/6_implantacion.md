@@ -510,8 +510,26 @@ Crea un archivo de script con el siguiente contenido y guárdalo.
 
 `$ nano backup_script.sh`
 
-![seguridad-script](/doc/img/seguridad-script.png
-)
+![seguridad-script](/doc/img/seguridad-script.png)
+
+**3. Asignar permisos de ejecución al script:**
+
+`$ chmod +x backup_script.sh`
+
+**4. Programar la ejecución del script:**
+
+Para programar la ejecución automática del script, utilizamos cron. Abre el archivo crontab con sudo (para los comandos de docker si fuera necesario) para editar:
+
+`$ sudo crontab -e`
+
+Añade la siguiente línea para que el script se ejecute los sabados a las 2 de la mañana:
+
+`0 2 * * 6 /home/oscar/backup_script.sh`
+
+![crontab](/doc/img/crontab.png)
+
+# CONTINUAR AQUÍ
+
 
 ## Manual de Usuario para ownCloud
 
