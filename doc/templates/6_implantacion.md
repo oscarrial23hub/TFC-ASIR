@@ -787,7 +787,7 @@ Podemos compartir archivos y carpetas con el grupo desde la vista principal de a
 
 - Contamos con diferentes opciones en cuanto a permisos a la hora de compartirlas, al igual que para las carpetas y archivos.
 
-  ![carpetas-grupos-1](/doc/img/carpetas-grupos-1.png)
+  ![carpetas-grupos-2](/doc/img/carpetas-grupos-2.png)
 
   - Permisos para compartir.
 
@@ -1084,6 +1084,10 @@ Los grupos permiten:
 
 - Repetiremos estes pasos para todos los usuarios que querramos añadir.
 
-Con estos pasos ya tendríamos a los usuarios en sus grupos.
+Con estos pasos ya tendríamos a los usuarios en sus grupos y como administradores podríamos compartir carpetas con los grupos:
+
+![carpetas-grupos-1](/doc/img/carpetas-grupos-1.png)
+
+ O permitir que lo hagan los propios usuarios.
 
 
