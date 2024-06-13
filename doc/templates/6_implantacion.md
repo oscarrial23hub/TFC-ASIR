@@ -1025,3 +1025,36 @@ Haciendo click en el botón “Delete” eliminamos el usuario deseado, solo ten
 
 ![eliminar-usu-01](/doc/img/eliminar-usu-01.png)
 
+### Creación y gestión de grupos
+
+La gestión de grupos en ownCloud permite organizar usuarios en categorías específicas, facilitando la administración y el control de permisos y accesos. 
+
+Crear y gestionar grupos es especialmente útil en entornos colaborativos, como el nuestro, donde se necesita asignar permisos y compartir archivos o carpetas entre varios usuarios de manera eficiente. 
+
+Los grupos permiten:
+
+- Compartir archivos y carpetas con todos los miembros del grupo de una sola vez.
+
+- Facilitar la administración de usuarios, aunque nuestros clientes objetivo sean pequeñas empresas.
+
+**Pasos para Crear Grupos en ownCloud**
+
+**1. Acceder a la Interfaz de Administración:**
+
+- Iniciamos sesión en ownCloud con la cuenta de administrador.
+
+- Hacemos click en el icono del perfil en la esquina superior derecha y seleccionamos "Users".
+
+  ![users-groups](/doc/img/users-groups.png)
+
+**2. Crear un Nuevo Grupo:**
+
+- En la barra lateral izquierda, en el botón "Add Grupos", al hacer click encontraremos un campo de texto para añadir un nuevo grupo.
+
+- Escribimos el nombre del nuevo grupo y presionamos "Enter" o hacemos click en el botón de añadir "+".
+
+- El grupo recién creado aparecerá en la lista de grupos.
+
+  ![crear-grupo](/doc/img/crear-grupo.png)
+
+
