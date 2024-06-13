@@ -763,7 +763,7 @@ Al igual que para compartir archivos, disponemos de diferentes opciones y permis
 
 - Permisos para compartir la carpeta.
 
-- Permisos para editar la carpeta.
+- Permisos para editar.
 
 - Permisos para crear dentro de la carpeta.
 
@@ -779,6 +779,25 @@ Para comprobarlo, desde el “user2”, iniciamos sesión.
 
 ![carpeta-shared-user2-comprobacion](/doc/img/carpeta-shared-user2-comprobacion.png)
 
+### Compartir Carpetas con Grupos
+
+Podemos compartir archivos y carpetas con el grupo desde la vista principal de archivos:
+
+- Seleccionamos el archivo o carpeta que deseamos compartir, hacemos click en el icono de compartir.
+
+- Contamos con diferentes opciones en cuanto a permisos a la hora de compartirlas, al igual que para las carpetas y archivos.
+
+  ![carpetas-grupos](/doc/img/carpetas-grupos.png)
+
+  - Permisos para compartir.
+
+  - Permisos para editar.
+
+  - Permisos para crear dentro de la carpeta.
+
+  - Permisos para hacer cambios dentro de la carpeta.
+
+  - Permisos para eliminar.
 
 
 ### Compartir archivos/carpetas mediante Link Público 
@@ -1056,5 +1075,15 @@ Los grupos permiten:
 - El grupo recién creado aparecerá en la lista de grupos.
 
   ![crear-grupo](/doc/img/crear-grupo.png)
+
+**3. Añadir Usuarios al Grupo:**
+
+- Haremos click en el desplegable Groups, junto al nombre del usuario y seleccionamos el grupo al que queremos añadirlo.
+
+  ![desplegable-groups](/doc/img/desplegable-groups.png)
+
+- Repetiremos estes pasos para todos los usuarios que querramos añadir.
+
+Con estos pasos ya tendríamos a los usuarios en sus grupos.
 
 
