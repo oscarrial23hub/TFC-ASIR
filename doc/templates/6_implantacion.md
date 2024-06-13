@@ -787,7 +787,7 @@ Podemos compartir archivos y carpetas con el grupo desde la vista principal de a
 
 - Contamos con diferentes opciones en cuanto a permisos a la hora de compartirlas, al igual que para las carpetas y archivos.
 
-  ![carpetas-grupos-1](/doc/img/carpetas-1.png)
+  ![carpetas-grupos-1](/doc/img/carpetas-grupos-1.png)
 
   - Permisos para compartir.
 
