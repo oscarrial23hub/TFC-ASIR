@@ -139,8 +139,9 @@ Duración: 6 semanas.
 | **MATERIALES**| **COSTE** |
 |--|--|
 |Dell PowerEdge T150 Intel Xeon E-2314/8G/1TB |789€|
+|SAI - Woxter 650 VA |49.00€|
 |Mano de Obra|5.500€|
-| **COSTE TOTAL**| **6.289€**|
+| **COSTE TOTAL**| **6.338**|
 
 ### WEBGRAFÍA
 Guía para a elaboración de proyectos. Gobierno Vasco.
