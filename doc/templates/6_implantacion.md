@@ -1090,4 +1090,28 @@ Con estos pasos ya tendríamos a los usuarios en sus grupos y como administrador
 
  O permitir que lo hagan los propios usuarios.
 
+### Configuración de Cuotas
 
+Las cuotas de usuario en ownCloud permiten a los administradores limitar la cantidad de almacenamiento que cada usuario puede utilizar. Esta funcionalidad es crucial para gestionar eficientemente los recursos del servidor y asegurarse de que ningún usuario acapare más espacio del asignado, afectando así la disponibilidad de recursos para otros usuarios.
+
+**Pasos para Configurar Cuotas de Usuario en ownCloud**
+
+**1. Acceder a la Interfaz de Administración:**
+
+- Iniciamos sesión como administradores.
+
+- Hacemos click en el icono del perfil en la esquina superior derecha y seleccionamos "Users".
+
+**2. Asignar una Cuota de Almacenamiento:**
+
+- Junto al nombre de usuario veremos una columna llamada "Quota".
+
+- Hacemos click en el campo de cuota del usuario deseado.
+
+- Introducimos una de las cantidades que vienen por defecto o una cantidad de espacio personalizada: 
+
+  ![cuota-1](/doc/img/cuota-1.png)
+
+- Tras esto ya quedaría asignada. Cuando el usuario agote el espacio disponible o intente subir archivos y no dispongo del espacio suficiente recibirá mensajes similares al siguiente: 
+
+  ![non-espacio](/doc/img/non-espacio.png)
