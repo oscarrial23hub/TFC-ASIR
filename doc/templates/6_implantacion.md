@@ -537,26 +537,26 @@ Añade la siguiente línea para que el script se ejecute los sabados a las 2 de 
 
 **2. Detener los contenedores:**
 
-- 'docker stop owncloud_server ldap_openldap_1 owncloud_mariadb': 
+**docker stop owncloud_server ldap_openldap_1 owncloud_mariadb**
 
   Detiene los contenedores de Docker owncloud_server, ldap_openldap_1 y owncloud_mariadb para asegurar la consistencia de los datos durante la copia de seguridad.
 
 **3. Crear copias de seguridad de los volúmenes:**
 
-- 'tar -czf "$BACKUP_DIR/ldap_backup_$DATE.tar.gz" -C /var/lib/docker/volumes/ldap_openldap_data/ .':
+**tar -czf "$BACKUP_DIR/ldap_backup_$DATE.tar.gz" -C /var/lib/docker/volumes/ldap_openldap_data/ .**
 
    Crea un archivo comprimido (tar.gz) del volumen de datos de LDAP y lo guarda en el directorio de copias de seguridad.
    Y lo mismo ocurre para el volumen de archivos y del servidor de ownCloud.
 
 **4. Crear copia de seguridad de la base de datos MySQL:**
 
-- 'docker exec owncloud_mariadb /usr/bin/mysqldump -u root --password=owncloud owncloud > "$BACKUP_DIR/owncloud_mysql_backup_$DATE.sql" ':
+**docker exec owncloud_mariadb /usr/bin/mysqldump -u root --password=owncloud owncloud > "$BACKUP_DIR/owncloud_mysql_backup_$DATE.sql"**
 
   Realiza un volcado de la base de datos owncloud y guarda el archivo resultante en el directorio de copias de seguridad.
 
 **5. Reanudar los contenedores:**
 
-- ' docker start owncloud_server ldap_openldap_1 owncloud_mariadb ': 
+**docker start owncloud_server ldap_openldap_1 owncloud_mariadb**
 
   Reinicia los contenedores detenidos para que los servicios vuelvan a estar operativos.
 
